@@ -3822,7 +3822,7 @@
 	)
 	(text "40M/30M"
 		(exclude_from_sim no)
-		(at 272.542 53.34 0)
+		(at 268.224 48.514 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -3924,12 +3924,6 @@
 		(uuid "1ae93679-3f47-4941-a4dd-c72367254e8a")
 	)
 	(junction
-		(at 270.51 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "22579264-b719-4949-b53f-8a69957f4e12")
-	)
-	(junction
 		(at 243.84 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3996,6 +3990,12 @@
 		(uuid "34019486-712e-4b2d-add3-5444f2c7fd83")
 	)
 	(junction
+		(at 257.81 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35f4c84a-0de5-40d3-a520-264d7dd41efe")
+	)
+	(junction
 		(at 104.14 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4024,6 +4024,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4cc02a75-2194-48e3-bfc2-c69081af1608")
+	)
+	(junction
+		(at 257.81 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cc222ac-f58e-47e6-9396-418c6116efed")
 	)
 	(junction
 		(at 257.81 59.69)
@@ -4074,12 +4080,6 @@
 		(uuid "6319bcb8-c1c3-40b1-b260-05ad94af64af")
 	)
 	(junction
-		(at 284.48 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68aa083f-3ed2-4a94-805b-67b38f178975")
-	)
-	(junction
 		(at 295.91 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4114,12 +4114,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d5665a4-3ac5-4ede-aaef-95a1104055e5")
-	)
-	(junction
-		(at 270.51 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6dd810f3-6c6e-4dd3-a0f1-a4beffc12dae")
 	)
 	(junction
 		(at 339.09 73.66)
@@ -4212,12 +4206,6 @@
 		(uuid "93ce5755-bd0c-443c-8497-d3e4de468271")
 	)
 	(junction
-		(at 269.24 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "95fa6dd2-58c0-4c95-920b-727649244463")
-	)
-	(junction
 		(at 292.1 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4236,12 +4224,6 @@
 		(uuid "9835c555-3ac8-4728-b676-f053dbd9c9df")
 	)
 	(junction
-		(at 283.21 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9a93ba7c-5392-47f7-b8ce-4fb55d80342d")
-	)
-	(junction
 		(at 120.65 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4252,6 +4234,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9af2f981-8fe9-41c5-8b55-78c2edf0b7cd")
+	)
+	(junction
+		(at 256.54 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b33cc27-ac1f-453a-9c41-8f5e0ba2c906")
 	)
 	(junction
 		(at 349.25 149.86)
@@ -4306,12 +4294,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c842eea9-cefd-4a51-b2c9-1f9d59e9f93e")
-	)
-	(junction
-		(at 284.48 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cfd8a03b-34d2-486c-adcd-75cc7140289d")
 	)
 	(junction
 		(at 214.63 69.85)
@@ -4553,6 +4535,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 54.61) (xy 270.51 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08842a05-b68e-430a-b914-46a9f1c2f22a")
+	)
+	(wire
+		(pts
 			(xy 163.83 214.63) (xy 170.18 214.63)
 		)
 		(stroke
@@ -4610,16 +4602,6 @@
 			(type default)
 		)
 		(uuid "0ce379b8-22a3-4ee9-a19a-de3b3ab5e08d")
-	)
-	(wire
-		(pts
-			(xy 280.67 148.59) (xy 284.48 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d9c1705-614e-4984-a238-c1ea10ca7496")
 	)
 	(wire
 		(pts
@@ -4690,6 +4672,16 @@
 			(type default)
 		)
 		(uuid "16ad8e84-045f-46ee-9284-bed4f1399118")
+	)
+	(wire
+		(pts
+			(xy 269.24 100.33) (xy 269.24 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1807b7d3-6976-4c86-a581-a4d1346fe34f")
 	)
 	(wire
 		(pts
@@ -4770,6 +4762,16 @@
 			(type default)
 		)
 		(uuid "1eaaf742-2967-4a6f-a790-f43195b2c78d")
+	)
+	(wire
+		(pts
+			(xy 245.11 100.33) (xy 243.84 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f029e5b-b626-4e5d-8234-518ca9021e86")
 	)
 	(wire
 		(pts
@@ -4873,7 +4875,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 148.59) (xy 273.05 148.59)
+			(xy 270.51 148.59) (xy 288.29 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4990,6 +4992,16 @@
 			(type default)
 		)
 		(uuid "331b49b5-bc50-4f67-b65c-78780f70d6ce")
+	)
+	(wire
+		(pts
+			(xy 245.11 143.51) (xy 245.11 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33998eb7-9567-4040-9765-035bfbd3ba61")
 	)
 	(wire
 		(pts
@@ -5133,16 +5145,6 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 72.39) (xy 288.29 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fc854c9-93db-471b-910b-58746f4ff3bd")
-	)
-	(wire
-		(pts
 			(xy 222.25 115.57) (xy 214.63 115.57)
 		)
 		(stroke
@@ -5263,16 +5265,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 163.83) (xy 284.48 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47a95f48-e00f-4e9b-8b2d-0271b2527a4d")
-	)
-	(wire
-		(pts
 			(xy 149.86 88.9) (xy 154.94 88.9)
 		)
 		(stroke
@@ -5390,16 +5382,6 @@
 			(type default)
 		)
 		(uuid "50251122-51cd-405c-bcc9-7b5f24ceb8e7")
-	)
-	(wire
-		(pts
-			(xy 270.51 74.93) (xy 284.48 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5055d677-9bf0-45d7-a85c-06a0102c08d4")
 	)
 	(wire
 		(pts
@@ -5543,6 +5525,26 @@
 	)
 	(wire
 		(pts
+			(xy 279.4 72.39) (xy 279.4 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5745920d-270e-4cb0-b1b0-21abd6e4a540")
+	)
+	(wire
+		(pts
+			(xy 266.7 100.33) (xy 269.24 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "578fa419-c223-49a8-86e5-818cf8587b42")
+	)
+	(wire
+		(pts
 			(xy 146.05 199.39) (xy 146.05 186.69)
 		)
 		(stroke
@@ -5573,23 +5575,13 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 115.57) (xy 283.21 120.65)
+			(xy 257.81 54.61) (xy 261.62 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5afb1172-3340-423c-8769-0f49f4d92789")
-	)
-	(wire
-		(pts
-			(xy 284.48 69.85) (xy 284.48 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c44e4ad-afd1-435c-a433-440d90ca4b20")
+		(uuid "59b5f74b-5cd3-4ef7-80e1-c802c4223933")
 	)
 	(wire
 		(pts
@@ -5600,16 +5592,6 @@
 			(type default)
 		)
 		(uuid "5c614632-c054-479b-b4e1-67bd312c4d31")
-	)
-	(wire
-		(pts
-			(xy 280.67 59.69) (xy 284.48 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ce67984-277c-4522-8910-8435c4eebbc6")
 	)
 	(wire
 		(pts
@@ -5683,6 +5665,36 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 143.51) (xy 260.35 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f51524f-7ce9-446f-adce-354ba853b894")
+	)
+	(wire
+		(pts
+			(xy 256.54 100.33) (xy 256.54 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60ca8d00-a175-4456-8ae5-fc41b210ad32")
+	)
+	(wire
+		(pts
+			(xy 237.49 72.39) (xy 279.4 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6138ebe1-f532-4c2b-a565-3109f7e70bf4")
+	)
+	(wire
+		(pts
 			(xy 146.05 199.39) (xy 151.13 199.39)
 		)
 		(stroke
@@ -5753,7 +5765,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 105.41) (xy 271.78 105.41)
+			(xy 269.24 105.41) (xy 279.4 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5770,6 +5782,16 @@
 			(type default)
 		)
 		(uuid "669f9078-0139-4dfd-a3eb-f025a3af47cc")
+	)
+	(wire
+		(pts
+			(xy 270.51 143.51) (xy 270.51 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68027a11-bf65-4daf-b0a1-5db7994540ee")
 	)
 	(wire
 		(pts
@@ -5790,6 +5812,16 @@
 			(type default)
 		)
 		(uuid "696f0f6f-7ee3-4294-bdee-32fd490927be")
+	)
+	(wire
+		(pts
+			(xy 254 143.51) (xy 257.81 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b36f8fe-a826-4fb0-8409-3167f44fcf44")
 	)
 	(wire
 		(pts
@@ -5833,7 +5865,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 118.11) (xy 287.02 118.11)
+			(xy 237.49 118.11) (xy 279.4 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5900,16 +5932,6 @@
 			(type default)
 		)
 		(uuid "7357e995-bd76-4370-a6d9-a5ecba9e757c")
-	)
-	(wire
-		(pts
-			(xy 279.4 105.41) (xy 283.21 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74ddc04c-1a2e-4ffd-8d4b-b57b057fc07b")
 	)
 	(wire
 		(pts
@@ -6043,6 +6065,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 54.61) (xy 257.81 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f634079-b0e6-42a4-8c40-8498877245b2")
+	)
+	(wire
+		(pts
 			(xy 160.02 123.19) (xy 149.86 123.19)
 		)
 		(stroke
@@ -6120,6 +6152,16 @@
 			(type default)
 		)
 		(uuid "8239ed0e-5b34-4b1f-aaf9-d29c67e33d9b")
+	)
+	(wire
+		(pts
+			(xy 255.27 54.61) (xy 257.81 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82cf7ccc-8608-417d-946e-c32a01a63efe")
 	)
 	(wire
 		(pts
@@ -6220,16 +6262,6 @@
 			(type default)
 		)
 		(uuid "892fb182-5df0-4f26-a4be-e0a76746f8c5")
-	)
-	(wire
-		(pts
-			(xy 284.48 59.69) (xy 284.48 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8958883a-59ba-4351-b31d-1e67caedbeaa")
 	)
 	(wire
 		(pts
@@ -6563,6 +6595,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 143.51) (xy 245.11 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1635b8a-094b-4fd9-9ebb-cde1da4ebb85")
+	)
+	(wire
+		(pts
 			(xy 95.25 118.11) (xy 120.65 118.11)
 		)
 		(stroke
@@ -6610,6 +6652,26 @@
 			(type default)
 		)
 		(uuid "a47a3da0-a4be-4d15-a133-b44a54036522")
+	)
+	(wire
+		(pts
+			(xy 257.81 143.51) (xy 257.81 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a51e0187-5907-491a-b90a-5fef43203298")
+	)
+	(wire
+		(pts
+			(xy 247.65 54.61) (xy 245.11 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a56534d6-6885-485f-a98d-1680ce8ca5e1")
 	)
 	(wire
 		(pts
@@ -6753,6 +6815,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 100.33) (xy 259.08 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1bf723c-328c-47f7-95ef-de10bf0fc4e4")
+	)
+	(wire
+		(pts
 			(xy 144.78 91.44) (xy 147.32 91.44)
 		)
 		(stroke
@@ -6770,16 +6842,6 @@
 			(type default)
 		)
 		(uuid "b23f601d-be78-47bc-8949-1fdae1ddfcc6")
-	)
-	(wire
-		(pts
-			(xy 284.48 148.59) (xy 284.48 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2c00b26-d6b6-408a-a581-85e4eb4f756b")
 	)
 	(wire
 		(pts
@@ -6913,6 +6975,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 100.33) (xy 243.84 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc0e0365-a16c-44e8-9f69-0ebf53e4a83d")
+	)
+	(wire
+		(pts
 			(xy 142.24 149.86) (xy 151.13 149.86)
 		)
 		(stroke
@@ -6923,7 +6995,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 59.69) (xy 273.05 59.69)
+			(xy 270.51 59.69) (xy 279.4 59.69)
 		)
 		(stroke
 			(width 0)
@@ -6983,13 +7055,23 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 158.75) (xy 284.48 163.83)
+			(xy 252.73 100.33) (xy 256.54 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c2d28ba8-5455-4789-9b3c-6af7000a09e8")
+		(uuid "c443ba57-7895-455a-b30e-644a4d93e43c")
+	)
+	(wire
+		(pts
+			(xy 270.51 54.61) (xy 270.51 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c47b3ad8-7876-44fc-9ab9-7908c32961f6")
 	)
 	(wire
 		(pts
@@ -7083,7 +7165,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 118.11) (xy 287.02 105.41)
+			(xy 279.4 118.11) (xy 279.4 105.41)
 		)
 		(stroke
 			(width 0)
@@ -7140,16 +7222,6 @@
 			(type default)
 		)
 		(uuid "d3148188-7cdb-4abe-880a-0d6e0fb1fe67")
-	)
-	(wire
-		(pts
-			(xy 237.49 72.39) (xy 288.29 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3a7fa3d-4d63-4af4-9eda-2aa115a33637")
 	)
 	(wire
 		(pts
@@ -7220,26 +7292,6 @@
 			(type default)
 		)
 		(uuid "d7196c21-bab6-465f-bbf0-b631789bfaf1")
-	)
-	(wire
-		(pts
-			(xy 288.29 148.59) (xy 284.48 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9ffed89-69be-468b-a3d0-057e83ade9f9")
-	)
-	(wire
-		(pts
-			(xy 269.24 120.65) (xy 283.21 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da1756e2-f99e-41a8-b0ce-e1ad010ad475")
 	)
 	(wire
 		(pts
@@ -7360,16 +7412,6 @@
 			(type default)
 		)
 		(uuid "e772503c-e460-4196-b1a0-961d6a0da826")
-	)
-	(wire
-		(pts
-			(xy 283.21 105.41) (xy 283.21 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e853ec10-b576-4ac8-a547-fb86384a6086")
 	)
 	(wire
 		(pts
@@ -7553,13 +7595,13 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 105.41) (xy 283.21 105.41)
+			(xy 245.11 54.61) (xy 245.11 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f26c62d7-3ec5-48d5-be81-44f2a88e0b18")
+		(uuid "f2cb19e3-85ff-4c9a-8103-935565c0b3ab")
 	)
 	(wire
 		(pts
@@ -7643,16 +7685,6 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 59.69) (xy 284.48 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa2cb873-ac85-4a20-b400-643f1dd3aae5")
-	)
-	(wire
-		(pts
 			(xy 95.25 63.5) (xy 95.25 118.11)
 		)
 		(stroke
@@ -7710,6 +7742,16 @@
 			(type default)
 		)
 		(uuid "fe87037c-c0b6-41b1-a659-3a5875a144aa")
+	)
+	(wire
+		(pts
+			(xy 267.97 143.51) (xy 270.51 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe925608-ef48-45ab-984c-6b18c1f53e06")
 	)
 	(wire
 		(pts
@@ -8283,7 +8325,7 @@
 				)
 			)
 		)
-		(property "Value" "936nH"
+		(property "Value" "423nH"
 			(at 262.89 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8771,7 +8813,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 283.21 111.76 0)
+		(at 270.51 154.94 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8779,9 +8821,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0bbc100c-b5be-42ba-8a57-1a51f110c179")
-		(property "Reference" "C39"
-			(at 279.146 109.22 0)
+		(uuid "0f85d671-2312-429b-93f4-400c28717e83")
+		(property "Reference" "C196"
+			(at 269.494 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8791,8 +8833,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "82pF"
-			(at 277.368 114.3 0)
+		(property "Value" "220pF"
+			(at 269.494 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8802,8 +8844,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 284.1752 115.57 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 269.5448 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8814,7 +8856,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 283.21 111.76 0)
+			(at 270.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8825,7 +8867,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 283.21 111.76 0)
+			(at 270.51 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8835,7 +8877,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 283.21 111.76 0)
+			(at 270.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8846,7 +8888,7 @@
 			)
 		)
 		(property "MouserPN" ""
-			(at 283.21 111.76 0)
+			(at 270.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8856,8 +8898,8 @@
 				)
 			)
 		)
-		(property "jlcpcb" "C3909792"
-			(at 283.21 111.76 0)
+		(property "jlcpcb" "C113879"
+			(at 270.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8867,8 +8909,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C3909792"
-			(at 283.21 111.76 0)
+		(property "LCSC" "C113879"
+			(at 270.51 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8879,15 +8921,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "bf6c045a-4893-4767-8db7-01d3819acfa3")
+			(uuid "3f624505-440e-4303-800a-f719a64c1bc7")
 		)
 		(pin "2"
-			(uuid "d6417bf4-6a31-43c1-b2d7-a135df148124")
+			(uuid "a564f434-56a7-4d73-a4b0-02b665c9b933")
 		)
 		(instances
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C39")
+					(reference "C196")
 					(unit 1)
 				)
 			)
@@ -9207,6 +9249,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 265.43 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13e7ccde-bae3-4dd1-827d-4fc6533685ba")
+		(property "Reference" "C176"
+			(at 263.652 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220pF"
+			(at 272.796 53.086 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 269.24 53.6448 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 265.43 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C113879"
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C113879"
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9aa0f2bd-8999-4e6d-b320-111e9a46d328")
+		)
+		(pin "2"
+			(uuid "485b609c-7990-40e3-b027-b60f1c753160")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
+					(reference "C176")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 251.46 59.69 90)
 		(unit 1)
@@ -9227,7 +9393,7 @@
 				)
 			)
 		)
-		(property "Value" "1.2uH"
+		(property "Value" "683nH"
 			(at 251.46 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9482,130 +9648,6 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 270.51 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "177ecd15-8f91-4ccd-9d54-2cf4acdf2b0b")
-		(property "Reference" "C38"
-			(at 266.7 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "270pF"
-			(at 264.16 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 271.4752 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 270.51 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MouserPN" ""
-			(at 270.51 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlcpcb" "C107106"
-			(at 270.51 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C107106"
-			(at 270.51 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cab80b2e-a693-4b87-910d-817bd0ce301c")
-		)
-		(pin "2"
-			(uuid "9a371294-b212-4003-9a62-170aed81fcfe")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -9997,130 +10039,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 243.84 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "211f457b-2bec-4837-a594-03bf24a3b10a")
-		(property "Reference" "C30"
-			(at 239.776 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "82pF"
-			(at 237.998 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 244.8052 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 243.84 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 243.84 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MouserPN" ""
-			(at 243.84 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlcpcb" "C3909792"
-			(at 243.84 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C3909792"
-			(at 243.84 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "130811c0-7b01-4bc1-b55b-43e9e8571f36")
-		)
-		(pin "2"
-			(uuid "cd9be909-f9ec-4194-ad4f-553872348bc1")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Relay:G6SU-2")
 		(at 229.87 107.95 90)
 		(mirror x)
@@ -10258,6 +10176,130 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "K2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 245.11 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "255c547a-0c3c-410a-bdef-edc5be9885ea")
+		(property "Reference" "C41"
+			(at 241.3 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "270pF"
+			(at 238.76 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 246.0752 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 245.11 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 245.11 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 245.11 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C2172159"
+			(at 245.11 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2172159"
+			(at 245.11 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09b5216a-71cb-40f5-acae-90af17f60373")
+		)
+		(pin "2"
+			(uuid "ffe98e21-0f5e-4f21-9ff2-f9704a75fea5")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -10516,6 +10558,130 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 269.24 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2c11903f-55db-40ac-985b-08c5dde4436a")
+		(property "Reference" "C36"
+			(at 265.43 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330pF"
+			(at 262.89 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 270.2052 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 269.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 269.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C527285"
+			(at 269.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C527285"
+			(at 269.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7dcf7654-5460-40a1-bbe9-f6ba714eef62")
+		)
+		(pin "2"
+			(uuid "14f0f814-f2d6-4b43-bf01-4283d43490b0")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -10836,6 +11002,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 248.92 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39bde3cc-bf81-474c-8f34-63a967c74fb8")
+		(property "Reference" "C192"
+			(at 247.142 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47pF"
+			(at 255.016 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 252.73 99.3648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 248.92 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 248.92 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C2178139"
+			(at 248.92 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2178139"
+			(at 248.92 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1588e85-18c7-4650-a34d-d833a7826f20")
+		)
+		(pin "2"
+			(uuid "bc6a37a5-d3f2-4a13-a20b-d6d966983303")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
+					(reference "C192")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "GND_1")
 		(lib_id "power:GND")
 		(at 176.53 119.38 0)
@@ -10992,84 +11282,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 276.86 148.59 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3f884147-7a9b-47b9-927f-636556da56f8")
-		(property "Reference" "L13"
-			(at 276.86 146.558 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470nH"
-			(at 276.86 149.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
-			(at 276.86 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 276.86 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4da84648-a6cf-415d-a27c-e6cff523e755")
-		)
-		(pin "2"
-			(uuid "76931c7d-6017-4b1b-865d-12f82a334392")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "L13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Relay:G6SU-2")
 		(at 316.23 60.96 90)
 		(mirror x)
@@ -11207,130 +11419,6 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "K5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 284.48 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4277722d-1b15-4bf8-a6ba-df55cc72e642")
-		(property "Reference" "C41"
-			(at 280.416 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "150pF"
-			(at 278.638 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 285.4452 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 284.48 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 284.48 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MouserPN" ""
-			(at 284.48 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlcpcb" "C576916"
-			(at 284.48 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C576916"
-			(at 284.48 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7096bf1e-b8b0-42a6-84cf-ccfb483f1e14")
-		)
-		(pin "2"
-			(uuid "86c27937-3435-4a1d-a36e-39b442c4a7e2")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -11599,7 +11687,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 269.24 111.76 0)
+		(at 256.54 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11607,9 +11695,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "48c49676-e6c8-4e0d-94fb-4ba71079d4e4")
-		(property "Reference" "C36"
-			(at 265.43 109.22 0)
+		(uuid "470787bc-5b7e-44ca-bf4b-10efd891cc7c")
+		(property "Reference" "C33"
+			(at 252.476 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11619,8 +11707,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330pF"
-			(at 262.89 114.3 0)
+		(property "Value" "510pF"
+			(at 250.698 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11630,8 +11718,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 270.2052 115.57 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 257.5052 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11642,7 +11730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 111.76 0)
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11653,7 +11741,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 269.24 111.76 0)
+			(at 256.54 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11663,7 +11751,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 269.24 111.76 0)
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11674,7 +11762,7 @@
 			)
 		)
 		(property "MouserPN" ""
-			(at 269.24 111.76 0)
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11684,8 +11772,8 @@
 				)
 			)
 		)
-		(property "jlcpcb" "C113820"
-			(at 269.24 111.76 0)
+		(property "jlcpcb" "C1854321"
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11695,8 +11783,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C113820"
-			(at 269.24 111.76 0)
+		(property "LCSC" "C1854321"
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11707,15 +11795,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c1e1735-685a-45d6-a395-96fa382311ed")
+			(uuid "48acff5a-44b5-487a-bd0a-0022ce47cd65")
 		)
 		(pin "2"
-			(uuid "eb27286c-2c06-4933-bb76-dfa6ecc37686")
+			(uuid "540f8b41-3a57-49cd-947f-a29d6b05b524")
 		)
 		(instances
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C36")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -12304,7 +12392,7 @@
 				)
 			)
 		)
-		(property "Value" "620nH"
+		(property "Value" "252nH"
 			(at 264.16 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12338,6 +12426,17 @@
 		)
 		(property "Description" ""
 			(at 264.16 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 264.16 148.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12441,7 +12540,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 284.48 66.04 0)
+		(at 262.89 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12449,9 +12548,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5e30b0db-5876-4d38-89ee-186e8dd0054d")
-		(property "Reference" "C40"
-			(at 280.416 63.5 0)
+		(uuid "6622abbb-dcfe-49cd-8eac-81a1c247c084")
+		(property "Reference" "C193"
+			(at 261.112 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12461,8 +12560,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "390pF"
-			(at 278.638 68.58 0)
+		(property "Value" "120pF"
+			(at 270.256 98.806 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12472,8 +12571,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 285.4452 69.85 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 266.7 99.3648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12484,7 +12583,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 66.04 0)
+			(at 262.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12495,7 +12594,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 284.48 66.04 0)
+			(at 262.89 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12505,7 +12604,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 284.48 66.04 0)
+			(at 262.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12516,7 +12615,7 @@
 			)
 		)
 		(property "MouserPN" ""
-			(at 284.48 66.04 0)
+			(at 262.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12526,8 +12625,8 @@
 				)
 			)
 		)
-		(property "jlcpcb" "C527206"
-			(at 284.48 66.04 0)
+		(property "jlcpcb" "C2177384"
+			(at 262.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12537,8 +12636,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C527206"
-			(at 284.48 66.04 0)
+		(property "LCSC" "C2177384"
+			(at 262.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12549,15 +12648,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3045d5e0-a4c1-43a4-836f-1c809f8a0579")
+			(uuid "758709dd-7e61-46b6-ae6a-161ba0159137")
 		)
 		(pin "2"
-			(uuid "df874f2e-f3f7-4e6d-9291-9a96ff4e5076")
+			(uuid "5df39116-2485-4e48-910c-7f5af0940360")
 		)
 		(instances
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C40")
+					(reference "C193")
 					(unit 1)
 				)
 			)
@@ -12643,7 +12742,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 245.11 154.94 0)
+		(at 257.81 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12651,9 +12750,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "68062ef2-96e5-4270-a494-c1499b943d98")
-		(property "Reference" "C32"
-			(at 241.046 152.4 0)
+		(uuid "6a5c5656-f962-4099-aa3f-43494f09af60")
+		(property "Reference" "C38"
+			(at 254 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12663,8 +12762,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150pF"
-			(at 239.268 157.48 0)
+		(property "Value" "330pF"
+			(at 251.46 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12674,8 +12773,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 246.0752 158.75 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 258.7752 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12686,7 +12785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 154.94 0)
+			(at 257.81 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12697,7 +12796,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 245.11 154.94 0)
+			(at 257.81 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12707,7 +12806,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 245.11 154.94 0)
+			(at 257.81 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12718,7 +12817,7 @@
 			)
 		)
 		(property "MouserPN" ""
-			(at 245.11 154.94 0)
+			(at 257.81 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12728,8 +12827,8 @@
 				)
 			)
 		)
-		(property "jlcpcb" "C576916"
-			(at 245.11 154.94 0)
+		(property "jlcpcb" "C527285"
+			(at 257.81 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12739,8 +12838,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C576916"
-			(at 245.11 154.94 0)
+		(property "LCSC" "C527285"
+			(at 257.81 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12751,15 +12850,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "74f052cd-3dba-47ad-a2ce-de0f7a96eba4")
+			(uuid "62b4d0d8-f601-4338-8dea-9d56baa4e61d")
 		)
 		(pin "2"
-			(uuid "c2164c0f-351b-414e-aabf-a8cf47b251fb")
+			(uuid "00fc9c95-35be-4134-b491-42c3c0710363")
 		)
 		(instances
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C32")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -12922,7 +13021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 258.7752 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -12976,7 +13075,7 @@
 				)
 			)
 		)
-		(property "jlcpcb" "C513601"
+		(property "jlcpcb" "C344183"
 			(at 257.81 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -12987,7 +13086,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C513601"
+		(property "LCSC" "C344183"
 			(at 257.81 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13857,106 +13956,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 275.59 105.41 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d6ee90f-8e76-4862-a4bc-40878e2546d2")
-		(property "Reference" "L11"
-			(at 275.59 103.378 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "585nF"
-			(at 275.59 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
-			(at 275.59 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 275.59 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 275.59 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 275.59 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MouserPN" ""
-			(at 275.59 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1ed99deb-de5f-4e05-8be5-5b9e8d411bad")
-		)
-		(pin "2"
-			(uuid "d75ab3e2-d2af-473d-b055-b894ca91ec95")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "L11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
 		(at 245.11 74.93 0)
@@ -14029,130 +14028,6 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 256.54 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "80d339ea-0eea-42fd-9dfc-67287d186685")
-		(property "Reference" "C33"
-			(at 252.73 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330pF"
-			(at 250.19 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 257.5052 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 256.54 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 256.54 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MouserPN" ""
-			(at 256.54 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlcpcb" "C113820"
-			(at 256.54 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C113820"
-			(at 256.54 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fd28d164-06f3-4d0a-9e8d-1ef5fceec258")
-		)
-		(pin "2"
-			(uuid "8e73d00e-ab69-45ce-a832-dd3aeb00a372")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -15786,6 +15661,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 243.84 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "981dacc4-4705-4a2b-bf87-37dfbf6520e9")
+		(property "Reference" "C39"
+			(at 240.03 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "390pF"
+			(at 237.49 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 244.8052 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 243.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 243.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C527288"
+			(at 243.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C527288"
+			(at 243.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "deacb28c-5ba2-40d3-97bd-499cd299b1e1")
+		)
+		(pin "2"
+			(uuid "d1944d11-9ebe-481c-a15e-e29d98c7ffdf")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
+					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xx:74HCT595")
 		(at 134.62 86.36 0)
 		(unit 1)
@@ -16319,7 +16318,7 @@
 				)
 			)
 		)
-		(property "Value" "585nH"
+		(property "Value" "527nH"
 			(at 250.19 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16533,7 +16532,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "680pF"
+		(property "Value" "390pF"
 			(at 264.16 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16544,7 +16543,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 271.4752 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -16598,7 +16597,7 @@
 				)
 			)
 		)
-		(property "jlcpcb" "C513601"
+		(property "jlcpcb" "C527288"
 			(at 270.51 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16609,7 +16608,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C513601"
+		(property "LCSC" "C527288"
 			(at 270.51 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16656,7 +16655,7 @@
 				)
 			)
 		)
-		(property "Value" "1.2uH"
+		(property "Value" "507nH"
 			(at 264.16 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16988,6 +16987,130 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 264.16 143.51 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba8e681e-b67a-4d66-bff4-66fbedd74dcf")
+		(property "Reference" "C195"
+			(at 262.382 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100pF"
+			(at 271.526 141.986 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 267.97 142.5448 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 264.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 264.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C309499"
+			(at 264.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C309499"
+			(at 264.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec0587af-af5f-4db2-bbab-d1828030dbd9")
+		)
+		(pin "2"
+			(uuid "c0f07492-3459-408e-94e7-5ccf9f2628a8")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
+					(reference "C195")
 					(unit 1)
 				)
 			)
@@ -17593,7 +17716,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "390pF"
+		(property "Value" "510pF"
 			(at 239.268 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17604,7 +17727,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 246.0752 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -17658,7 +17781,7 @@
 				)
 			)
 		)
-		(property "jlcpcb" "C527206"
+		(property "jlcpcb" "C1854321"
 			(at 245.11 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17669,7 +17792,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C527206"
+		(property "LCSC" "C1854321"
 			(at 245.11 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -18118,38 +18241,40 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 276.86 59.69 90)
+		(lib_id "Device:C")
+		(at 251.46 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d60d638c-e324-4294-824c-6d1e1108fb4c")
-		(property "Reference" "L12"
-			(at 276.86 57.658 90)
+		(uuid "da63cfee-cf31-49af-baff-14eb58b285d0")
+		(property "Reference" "C40"
+			(at 249.682 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1.2uH"
-			(at 276.86 60.96 90)
+		(property "Value" "82pF"
+			(at 257.556 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
-			(at 276.86 59.69 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 255.27 53.6448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18160,7 +18285,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.86 59.69 0)
+			(at 251.46 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18171,7 +18296,51 @@
 			)
 		)
 		(property "Description" ""
-			(at 276.86 59.69 0)
+			(at 251.46 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 251.46 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 251.46 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C527291"
+			(at 251.46 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C527291"
+			(at 251.46 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18181,15 +18350,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4649cba6-c601-4bcb-8b14-972278a61d3f")
+			(uuid "d666a08d-a02d-4a84-850b-32704d6cb27a")
 		)
 		(pin "2"
-			(uuid "ec408c92-b825-4f93-bca4-9a4e318caa76")
+			(uuid "ff7a36b4-d5de-44d4-9ff6-acdf873b8026")
 		)
 		(instances
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "L12")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -18553,6 +18722,130 @@
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "U5")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 250.19 143.51 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5c9671e-758c-4cde-b432-846a36b9aca5")
+		(property "Reference" "C194"
+			(at 248.412 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33pF"
+			(at 256.286 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 254 142.5448 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 250.19 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 250.19 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MouserPN" ""
+			(at 250.19 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcpcb" "C527284"
+			(at 250.19 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C527284"
+			(at 250.19 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18bf76d3-5963-4fdb-ae56-fd7d6977d451")
+		)
+		(pin "2"
+			(uuid "582c904c-fd44-4948-a7df-df85e7a215a3")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
+					(reference "C194")
+					(unit 1)
 				)
 			)
 		)
@@ -19039,130 +19332,6 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
 					(reference "K4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 257.81 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f12b7202-2c16-4dc9-a7ac-aef22e6abec3")
-		(property "Reference" "C35"
-			(at 254 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "270pF"
-			(at 251.46 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 258.7752 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 257.81 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 257.81 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MouserPN" ""
-			(at 257.81 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlcpcb" "C107106"
-			(at 257.81 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C107106"
-			(at 257.81 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "faee2d18-f3ba-41cd-9c97-074f55744f57")
-		)
-		(pin "2"
-			(uuid "a5d2e13e-b68f-4f15-9bb2-ece840f563e8")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617/6a8dc824-6730-4320-bf89-77665ebbf86c"
-					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -19913,7 +20082,7 @@
 				)
 			)
 		)
-		(property "Value" "470nH"
+		(property "Value" "332nH"
 			(at 251.46 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19947,6 +20116,17 @@
 		)
 		(property "Description" ""
 			(at 251.46 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 251.46 148.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
