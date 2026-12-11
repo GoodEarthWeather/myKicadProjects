@@ -1578,7 +1578,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 77.47) (xy 240.03 77.47)
+			(xy 271.78 74.93) (xy 240.03 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1628,7 +1628,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 77.47) (xy 240.03 95.25)
+			(xy 240.03 74.93) (xy 240.03 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1638,7 +1638,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 72.39) (xy 233.68 85.09)
+			(xy 233.68 69.85) (xy 233.68 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1648,7 +1648,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 74.93) (xy 236.22 74.93)
+			(xy 271.78 72.39) (xy 236.22 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1738,7 +1738,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 72.39) (xy 233.68 72.39)
+			(xy 271.78 69.85) (xy 233.68 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1778,7 +1778,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 74.93) (xy 236.22 90.17)
+			(xy 236.22 72.39) (xy 236.22 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2631,7 +2631,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 250.19 74.93 0)
+		(at 276.86 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2642,7 +2642,7 @@
 		(fields_autoplaced yes)
 		(uuid "75a76cd5-95bd-4efd-b8f7-6396b0cdc414")
 		(property "Reference" "J16"
-			(at 252.73 73.6599 0)
+			(at 279.4 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2653,7 +2653,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 252.73 76.1999 0)
+			(at 279.4 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2664,7 +2664,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 250.19 74.93 0)
+			(at 276.86 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2675,7 +2675,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 74.93 0)
+			(at 276.86 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2686,7 +2686,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 250.19 74.93 0)
+			(at 276.86 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6228,6 +6228,14 @@
 		(uuid "fd3a74b4-30f3-4b07-9290-31d35e93f640")
 	)
 	(no_connect
+		(at 388.62 214.63)
+		(uuid "403e7d62-2402-467c-8110-428cc2871dc4")
+	)
+	(no_connect
+		(at 388.62 217.17)
+		(uuid "51de175d-dee2-405c-b752-b45d747d8708")
+	)
+	(no_connect
 		(at 120.65 41.91)
 		(uuid "65d141ec-f4a3-42be-80b9-5a47f32dd668")
 	)
