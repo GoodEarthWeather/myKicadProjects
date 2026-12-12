@@ -7,7 +7,7 @@
 		(at 2.1 -4.2 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "aa6fe4c5-63ee-4a1a-b682-0450a720e8e5")
+		(uuid "5346f57e-5246-4292-b328-ac2e15527d46")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "40caaff6-8f73-43a5-b7e3-6e3f70139adf")
+		(uuid "e3785286-9cfd-4733-b6eb-bae6b1c54235")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "af1c28e4-befb-4652-8de1-771aded243d6")
+		(uuid "54f0ae2f-5616-41ea-b0e4-fae560b9bdc2")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9f6d5869-5d73-4c4f-adcf-1e1061d85a53")
+		(uuid "05ea53d5-5332-4a5f-a8a7-fa995da3e92e")
 		(effects
 			(font
 				(size 1 1)
@@ -55,16 +55,65 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
-	(fp_rect
+	(fp_line
 		(start -3.55 -3.3)
+		(end 3.55 -3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5256ca8e-f92e-471d-b728-9f094518a6de")
+	)
+	(fp_line
+		(start -3.55 -2)
+		(end -3.55 -3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d65b3be0-cc2a-4a5d-908d-02afbd59d46a")
+	)
+	(fp_line
+		(start -3.55 1.9)
+		(end -3.55 3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2f9edf4b-5480-4b1a-a673-05b0178641db")
+	)
+	(fp_line
+		(start -3.55 3.3)
 		(end 3.55 3.3)
 		(stroke
 			(width 0.1)
-			(type solid)
+			(type default)
 		)
-		(fill no)
 		(layer "F.SilkS")
-		(uuid "6ecdfa52-6e9b-4619-a9ea-1d815b8dd898")
+		(uuid "bb5ea89a-0ea2-450a-8ca9-b5f7f168661b")
+	)
+	(fp_line
+		(start 3.55 -3.3)
+		(end 3.55 -1.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b33e1b23-7cab-4005-a710-e0e129402ebb")
+	)
+	(fp_line
+		(start 3.55 3.3)
+		(end 3.55 1.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "80b29a57-65b6-4b65-b569-87e08de602e3")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)

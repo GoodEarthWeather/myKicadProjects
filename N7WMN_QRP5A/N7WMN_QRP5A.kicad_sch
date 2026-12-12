@@ -927,193 +927,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x10"
 			(pin_names
 				(offset 1.016)
@@ -2188,12 +2001,6 @@
 		(uuid "6f54d41d-8065-4cc6-bf5e-8a69d52a919e")
 	)
 	(junction
-		(at 69.85 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7fb2eeea-a511-4265-8872-70e9ea87b6ae")
-	)
-	(junction
 		(at 116.84 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2449,16 +2256,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 181.61) (xy 69.85 187.325)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b61cedd-6819-4aed-88bc-1c2dbc560e67")
-	)
-	(wire
-		(pts
 			(xy 257.81 139.7) (xy 261.62 139.7)
 		)
 		(stroke
@@ -2626,6 +2423,16 @@
 			(type default)
 		)
 		(uuid "23a3365e-421c-4590-a3a7-532d369af091")
+	)
+	(wire
+		(pts
+			(xy 31.75 177.8) (xy 39.37 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23b78081-48b4-40e3-922e-803aa14061a0")
 	)
 	(wire
 		(pts
@@ -2899,7 +2706,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 177.8) (xy 39.37 181.61)
+			(xy 39.37 177.8) (xy 39.37 184.15)
 		)
 		(stroke
 			(width 0)
@@ -3149,7 +2956,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.755 180.34) (xy 71.755 184.785)
+			(xy 71.755 177.8) (xy 71.755 184.785)
 		)
 		(stroke
 			(width 0)
@@ -3259,7 +3066,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 180.34) (xy 71.755 180.34)
+			(xy 74.93 177.8) (xy 71.755 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3509,16 +3316,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 181.61) (xy 69.85 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81065b11-cb80-41c5-a705-18b61573b9a4")
-	)
-	(wire
-		(pts
 			(xy 256.54 92.71) (xy 256.54 95.25)
 		)
 		(stroke
@@ -3616,16 +3413,6 @@
 			(type default)
 		)
 		(uuid "98e6c2a6-a424-40c7-ac21-a46b6ad548e7")
-	)
-	(wire
-		(pts
-			(xy 31.496 175.26) (xy 41.91 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "996cf119-dba2-4184-95a1-1dc9511b00e9")
 	)
 	(wire
 		(pts
@@ -3799,13 +3586,13 @@
 	)
 	(wire
 		(pts
-			(xy 31.496 177.8) (xy 39.37 177.8)
+			(xy 31.75 175.26) (xy 41.91 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a712348a-d345-4568-91e5-074d3422164e")
+		(uuid "a87ac08f-1874-4e33-8dfd-f14b976f1113")
 	)
 	(wire
 		(pts
@@ -4289,16 +4076,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 177.8) (xy 69.85 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6968268-5073-44e6-8802-5cc6fdfcfdc1")
-	)
-	(wire
-		(pts
 			(xy 148.59 58.42) (xy 221.615 58.42)
 		)
 		(stroke
@@ -4396,16 +4173,6 @@
 			(type default)
 		)
 		(uuid "f266d15d-a515-42a6-91b7-ae1af1aeb257")
-	)
-	(wire
-		(pts
-			(xy 69.85 177.8) (xy 69.85 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2b04ba0-26ec-4664-8396-4adba5822849")
 	)
 	(bus
 		(pts
@@ -5172,7 +4939,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 187.325 0)
+		(at 39.37 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5183,7 +4950,7 @@
 		(fields_autoplaced yes)
 		(uuid "5305ac5b-4124-449c-8176-adae2a4644f5")
 		(property "Reference" "#PWR02"
-			(at 69.85 193.675 0)
+			(at 39.37 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5194,7 +4961,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 191.77 0)
+			(at 39.37 188.595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5204,7 +4971,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 187.325 0)
+			(at 39.37 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5215,7 +4982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 187.325 0)
+			(at 39.37 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5226,7 +4993,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 187.325 0)
+			(at 39.37 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5410,6 +5177,88 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 80.01 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6aee088d-3559-44f6-8560-bd5a4378ec81")
+		(property "Reference" "J2"
+			(at 82.55 175.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 82.55 177.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm"
+			(at 80.01 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 80.01 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58acc14e-bd28-405a-b6cf-fc36443c5b3a")
+		)
+		(pin "2"
+			(uuid "b50a9137-ea6e-4098-99a5-07a30b59ad21")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -6118,102 +5967,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 80.01 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e0666297-6f85-494e-8568-db8a7e9ce0d7")
-		(property "Reference" "J3"
-			(at 79.375 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x03"
-			(at 82.55 179.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x03_P4.8mm_D1.25mm_OD2.3mm"
-			(at 80.01 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 80.01 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90cbb2ea-e0de-48b5-8096-4fbd77a794f7")
-		)
-		(pin "2"
-			(uuid "5ea0e318-fa00-488b-9791-2df3c98609d4")
-		)
-		(pin "3"
-			(uuid "b14da8ac-4364-44d9-b9d4-259555453d5f")
-		)
-		(instances
-			(project "N7WMN_QRP5A"
-				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 26.416 175.26 0)
+		(at 26.67 175.26 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e794c110-c4a9-4e2a-aed9-80c45d77d453")
-		(property "Reference" "J1"
-			(at 23.876 175.26 0)
+		(uuid "f44abd34-d38a-460e-b491-6af75104d644")
+		(property "Reference" "J3"
+			(at 24.13 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6224,7 +5990,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 23.876 177.8 0)
+			(at 24.13 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6234,8 +6000,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 26.416 175.26 0)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm"
+			(at 26.67 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6246,7 +6012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.416 175.26 0)
+			(at 26.67 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,18 +6022,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 26.416 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 26.416 175.26 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 26.67 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6276,17 +6032,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "1203d53c-7b81-449b-b688-02a31beb2c67")
 		)
 		(pin "1"
-			(uuid "b3e39740-d53f-4fdd-ac08-5c64350b2ccf")
+			(uuid "45575fe7-e504-4d72-b037-1f3da85b907d")
+		)
+		(pin "2"
+			(uuid "685d4114-568f-4c66-bbbc-0721e103d494")
 		)
 		(instances
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
-					(reference "J1")
+					(reference "J3")
 					(unit 1)
 				)
 			)
