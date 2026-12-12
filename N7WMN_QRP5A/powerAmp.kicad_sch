@@ -21011,7 +21011,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Transformer_THT:Transformer_Toroid_Horizontal_D14.0mm_Amidon-T50"
+		(property "Footprint" "DaveLibrary:Z_1to4_XFMR"
 			(at 289.56 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -25572,7 +25572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Transformer_THT:Transformer_Toroid_Horizontal_D14.0mm_Amidon-T50"
+		(property "Footprint" "DaveLibrary:balun"
 			(at 317.5 176.53 0)
 			(hide yes)
 			(show_name no)

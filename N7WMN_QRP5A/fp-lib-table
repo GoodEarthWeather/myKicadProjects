@@ -4,4 +4,5 @@
 	(lib (name "DiodesInc_library") (type "KiCad") (uri "/home/david/Documents/kicad_projects/myKicadProjects/QEX_PowerAmp_Experiment/DiodesInc_library.pretty") (options "") (descr ""))
 	(lib (name "DaveLibrary") (type "KiCad") (uri "${KIPRJMOD}/DaveLibrary.pretty") (options "") (descr ""))
 	(lib (name "DaveLibrary") (type "KiCad") (uri "${KIPRJMOD}/DaveLibrary.pretty") (options "") (descr ""))
+	(lib (name "DaveLibrary") (type "KiCad") (uri "${KIPRJMOD}/DaveLibrary.pretty") (options "") (descr ""))
 )

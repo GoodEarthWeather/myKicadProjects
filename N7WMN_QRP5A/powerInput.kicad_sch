@@ -2266,7 +2266,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
 			(at 110.49 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2309,7 +2309,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2575"
+		(property "JLCPCB" "C33903"
 			(at 113.03 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -2320,7 +2320,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2575"
+		(property "LCSC" "C33903"
 			(at 113.03 128.27 90)
 			(hide yes)
 			(show_name no)
