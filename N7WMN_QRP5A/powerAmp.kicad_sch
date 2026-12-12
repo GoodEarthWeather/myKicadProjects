@@ -12458,7 +12458,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 166.37) (xy 252.73 166.37)
+			(xy 238.76 166.37) (xy 241.3 166.37)
 		)
 		(stroke
 			(width 0)
@@ -12668,17 +12668,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 193.04) (xy 198.12 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "246ff517-b262-42a7-9993-ccc01d1a3a96")
-	)
-	(wire
-		(pts
-			(xy 198.12 179.07) (xy 198.12 173.99)
+			(xy 198.12 173.99) (xy 198.12 193.04)
 		)
 		(stroke
 			(width 0)
@@ -13348,7 +13338,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 185.42) (xy 252.73 185.42)
+			(xy 238.76 185.42) (xy 241.3 185.42)
 		)
 		(stroke
 			(width 0)
@@ -13565,6 +13555,16 @@
 			(type default)
 		)
 		(uuid "671cde6d-c92c-4800-951d-b672c339fca0")
+	)
+	(wire
+		(pts
+			(xy 248.92 185.42) (xy 252.73 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "693db85f-525a-4ac0-a0be-0de645b87a2c")
 	)
 	(wire
 		(pts
@@ -13815,16 +13815,6 @@
 			(type default)
 		)
 		(uuid "78d5ba4f-52ba-4e7c-8ba4-61caae38cd97")
-	)
-	(wire
-		(pts
-			(xy 201.93 168.91) (xy 213.36 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "791c45db-fcb1-424e-b633-eb264644d21d")
 	)
 	(wire
 		(pts
@@ -14458,6 +14448,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 166.37) (xy 252.73 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab88b3d9-12ea-419f-bc24-93aaa0eacaf6")
+	)
+	(wire
+		(pts
 			(xy 287.02 181.61) (xy 289.56 181.61)
 		)
 		(stroke
@@ -14928,7 +14928,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 168.91) (xy 194.31 168.91)
+			(xy 182.88 168.91) (xy 213.36 168.91)
 		)
 		(stroke
 			(width 0)
@@ -15667,7 +15667,7 @@
 		(uuid "3d918635-1b9e-4c9c-8abf-99826c5d2772")
 	)
 	(label "G2"
-		(at 245.11 185.42 0)
+		(at 250.19 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15717,7 +15717,7 @@
 		(uuid "8eda1253-3cee-44fa-b41e-00435296a4e2")
 	)
 	(label "G1"
-		(at 245.11 166.37 0)
+		(at 251.46 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25693,7 +25693,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,0Ω")
-		(at 198.12 182.88 180)
+		(at 245.11 185.42 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25703,7 +25703,7 @@
 		(dnp no)
 		(uuid "7d720578-5c41-4539-bed5-569e76e61fb7")
 		(property "Reference" "R191"
-			(at 195.58 179.07 0)
+			(at 245.11 183.134 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25713,7 +25713,7 @@
 			)
 		)
 		(property "Value" "0Ω"
-			(at 198.12 182.88 90)
+			(at 245.11 185.42 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -25723,7 +25723,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 199.898 182.88 90)
+			(at 245.11 183.642 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25734,7 +25734,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF0000T5E_C21189.pdf"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25745,7 +25745,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±1% 0Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25756,7 +25756,7 @@
 			)
 		)
 		(property "LCSC" "C21189"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25767,7 +25767,7 @@
 			)
 		)
 		(property "Stock" "7706573"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25778,7 +25778,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25789,7 +25789,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25800,7 +25800,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25811,7 +25811,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25822,7 +25822,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25833,7 +25833,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25844,7 +25844,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25855,7 +25855,7 @@
 			)
 		)
 		(property "Part" "0603WAF0000T5E"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25866,7 +25866,7 @@
 			)
 		)
 		(property "Resistance" "0Ω"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25877,7 +25877,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25888,7 +25888,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25899,7 +25899,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25910,7 +25910,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25921,7 +25921,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25932,7 +25932,7 @@
 			)
 		)
 		(property "JLCPCB" ""
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25943,7 +25943,7 @@
 			)
 		)
 		(property "Mouser" ""
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25954,7 +25954,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25965,7 +25965,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 198.12 182.88 0)
+			(at 245.11 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33244,7 +33244,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,0Ω")
-		(at 198.12 168.91 270)
+		(at 245.11 166.37 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33254,7 +33254,7 @@
 		(dnp no)
 		(uuid "d4982d12-c0b4-47ad-baeb-5d1cdf17ab9d")
 		(property "Reference" "R190"
-			(at 198.12 166.116 90)
+			(at 245.11 163.576 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33264,7 +33264,7 @@
 			)
 		)
 		(property "Value" "0Ω"
-			(at 198.12 168.91 90)
+			(at 245.11 166.37 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -33274,7 +33274,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 198.12 167.132 90)
+			(at 245.11 164.592 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33285,7 +33285,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF0000T5E_C21189.pdf"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33296,7 +33296,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±1% 0Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33307,7 +33307,7 @@
 			)
 		)
 		(property "LCSC" "C21189"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33318,7 +33318,7 @@
 			)
 		)
 		(property "Stock" "7706573"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33329,7 +33329,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33340,7 +33340,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33351,7 +33351,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33362,7 +33362,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33373,7 +33373,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33384,7 +33384,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33395,7 +33395,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33406,7 +33406,7 @@
 			)
 		)
 		(property "Part" "0603WAF0000T5E"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33417,7 +33417,7 @@
 			)
 		)
 		(property "Resistance" "0Ω"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33428,7 +33428,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33439,7 +33439,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33450,7 +33450,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33461,7 +33461,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33472,7 +33472,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33483,7 +33483,7 @@
 			)
 		)
 		(property "JLCPCB" ""
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33494,7 +33494,7 @@
 			)
 		)
 		(property "Mouser" ""
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33505,7 +33505,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33516,7 +33516,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 198.12 168.91 0)
+			(at 245.11 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
