@@ -2308,6 +2308,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C3000"
+			(at 113.03 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "a1c64929-e5c1-453a-a631-48a38c97e705")
 		)

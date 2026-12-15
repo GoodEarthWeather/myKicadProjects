@@ -22650,6 +22650,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5248838"
+			(at 257.81 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "a87bac76-0aeb-4f45-b771-312c2bd01238")
 		)
@@ -35035,6 +35046,17 @@
 			)
 		)
 		(property "Mouser Part Number" ""
+			(at 257.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5248838"
 			(at 257.81 166.37 0)
 			(hide yes)
 			(show_name no)

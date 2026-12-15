@@ -6146,7 +6146,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6271,6 +6271,17 @@
 			)
 		)
 		(property "JLCPCB" "C706600"
+			(at 311.15 137.795 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C706600"
 			(at 311.15 137.795 90)
 			(hide yes)
 			(show_name no)
@@ -7181,7 +7192,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7263,6 +7274,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C305268"
+			(at 265.43 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3f90242e-5f0b-4a6d-b089-297eaf4125c6")
 		)
@@ -7284,7 +7306,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7363,6 +7385,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1945"
+			(at 234.95 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6841d373-3483-4460-97d0-c8e69f2008ca")
 		)
@@ -7390,7 +7423,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7459,6 +7492,17 @@
 			)
 		)
 		(property "JLCPCB" "C1945"
+			(at 317.5 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1945"
 			(at 317.5 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -8252,7 +8296,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8376,6 +8420,17 @@
 		)
 		(property "JLCPCB" "C706600"
 			(at 217.17 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C706600"
+			(at 217.17 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8760,7 +8815,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8839,6 +8894,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2227865"
+			(at 280.67 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1adea57b-457a-4d1a-849c-81f02eecff56")
 		)
@@ -8860,7 +8926,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8930,6 +8996,17 @@
 		)
 		(property "JLCPCB" "C1945"
 			(at 265.43 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1945"
+			(at 265.43 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10291,6 +10368,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2836064"
+			(at 285.75 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "13b977d0-5ca6-4657-b62d-6136fc0aa86a")
 		)
@@ -10774,7 +10862,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10909,6 +10997,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C706600"
+			(at 299.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "62a78221-450d-4325-afa7-f4abd40b623c")
 		)
@@ -10930,7 +11029,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -11065,6 +11164,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C706600"
+			(at 265.43 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "60738210-c096-4474-bef5-23d0a399872f")
 		)
@@ -11086,7 +11196,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -11158,6 +11268,17 @@
 			)
 		)
 		(property "JLCPCB" "C305268"
+			(at 311.15 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C305268"
 			(at 311.15 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12634,6 +12755,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2836064"
+			(at 292.1 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "42a82149-35df-4a21-bb1a-0eca3f36bb96")
 		)
@@ -13199,7 +13331,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13269,6 +13401,17 @@
 		)
 		(property "JLCPCB" "C1945"
 			(at 299.72 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1945"
+			(at 299.72 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

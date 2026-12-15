@@ -6054,7 +6054,7 @@
 		)
 		(uuid "0dd47fa1-123c-4ee2-a1d9-51e4eea4ec56")
 	)
-	(text "Menu Encoder"
+	(text "LED Encoder"
 		(exclude_from_sim no)
 		(at 133.604 80.01 0)
 		(effects
@@ -6064,7 +6064,7 @@
 		)
 		(uuid "13accd4b-e678-4fad-becf-5dc2553fbe66")
 	)
-	(text "Menu Option Encoder"
+	(text "Menu Encoder"
 		(exclude_from_sim no)
 		(at 134.62 56.896 0)
 		(effects
@@ -6443,6 +6443,10 @@
 		(uuid "89f14c17-84b1-44b7-98f1-5ee949763c07")
 	)
 	(no_connect
+		(at 165.1 154.94)
+		(uuid "926bf5d4-5d3e-413e-a13c-f46fecb9aa1e")
+	)
+	(no_connect
 		(at 196.85 30.48)
 		(uuid "97f8c192-91e1-4496-9047-25b849c3d637")
 	)
@@ -6473,6 +6477,10 @@
 	(no_connect
 		(at 245.11 99.06)
 		(uuid "d669b885-776e-4f4a-8207-e5c80ab16c7d")
+	)
+	(no_connect
+		(at 165.1 152.4)
+		(uuid "e2504fe0-dd8b-4b08-8132-03e43c0e07bb")
 	)
 	(no_connect
 		(at 245.11 83.82)
@@ -7750,16 +7758,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 154.94) (xy 165.1 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4744396-55a1-46e1-b440-0be27d840c69")
-	)
-	(wire
-		(pts
 			(xy 86.36 57.15) (xy 86.36 76.2)
 		)
 		(stroke
@@ -8460,16 +8458,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 152.4) (xy 165.1 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f69bc041-692f-46e9-9903-99c0fa7498fe")
-	)
-	(wire
-		(pts
 			(xy 44.45 85.09) (xy 44.45 88.9)
 		)
 		(stroke
@@ -8548,7 +8536,7 @@
 		)
 		(uuid "0529818d-f563-4591-8bcf-73c5e0c8789b")
 	)
-	(label "LED_ENCODER_A"
+	(label "MENU_ENCODER_A"
 		(at 40.64 46.99 0)
 		(effects
 			(font
@@ -8558,7 +8546,7 @@
 		)
 		(uuid "0aef49ad-b6ff-43a5-bf90-a27f42f14c35")
 	)
-	(label "LED_ENCODER_B"
+	(label "MENU_ENCODER_B"
 		(at 40.64 49.53 0)
 		(effects
 			(font
@@ -8658,7 +8646,7 @@
 		)
 		(uuid "329d6b71-f268-47ae-8bed-19e9d005c348")
 	)
-	(label "MEN_ENCODER_A"
+	(label "LED_ENCODER_A"
 		(at 41.91 57.15 0)
 		(effects
 			(font
@@ -8667,16 +8655,6 @@
 			(justify left bottom)
 		)
 		(uuid "3557b40e-8939-4961-ae37-fe01317d8547")
-	)
-	(label "P2.3"
-		(at 157.48 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "39bb4be2-2665-434a-808d-fef234b7bd4f")
 	)
 	(label "MVol4"
 		(at 254 44.45 90)
@@ -8728,16 +8706,6 @@
 		)
 		(uuid "48941786-6cdb-447b-a4a5-7c7123efefbf")
 	)
-	(label "P3.3"
-		(at 158.75 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4f95c6d4-d02c-4f12-8c88-dea5b04f73c6")
-	)
 	(label "ENCODER_SW"
 		(at 50.8 116.84 0)
 		(effects
@@ -8758,7 +8726,7 @@
 		)
 		(uuid "6b4c9141-db41-4970-b09a-b39ce93829a8")
 	)
-	(label "LED_ENCODER_SW"
+	(label "MENU_ENCODER_SW"
 		(at 40.64 52.07 0)
 		(effects
 			(font
@@ -8838,7 +8806,7 @@
 		)
 		(uuid "b8b6350e-a8b3-4787-8241-e508e03f52a3")
 	)
-	(label "MEN_ENCODER_B"
+	(label "LED_ENCODER_B"
 		(at 41.91 59.69 0)
 		(effects
 			(font
@@ -8848,7 +8816,7 @@
 		)
 		(uuid "bd756c81-e45d-47f7-9e9a-7ff2fa9e6d02")
 	)
-	(label "MEN_ENCODER_SW"
+	(label "LED_ENCODER_SW"
 		(at 40.64 62.23 0)
 		(effects
 			(font
@@ -9855,7 +9823,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "19712284-77b4-406b-9454-b3a1ebd94a39")
 		(property "Reference" "R33"
 			(at 259.588 27.94 90)
@@ -10790,85 +10758,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 134.62 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21562787-c039-41d0-9bdf-86dc98e7f29a")
-		(property "Reference" "TP7"
-			(at 133.35 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 135.382 151.892 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 139.7 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 134.62 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c73217e-afe6-44a8-b091-c2056c6b99a0")
-		)
-		(instances
-			(project "buttonSelector"
-				(path "/35ca5c48-60c6-484d-8abe-d5a56097bace"
-					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,330Ω")
 		(at 107.95 147.32 180)
 		(unit 1)
@@ -11459,7 +11348,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3386C_Horizontal"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical"
 			(at 172.72 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11483,6 +11372,28 @@
 		)
 		(property "Description" ""
 			(at 172.72 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 172.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C116281"
+			(at 172.72 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11873,7 +11784,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4639bcd5-d13c-4c2d-b152-57a0cc45bdf6")
 		(property "Reference" "R30"
 			(at 239.268 27.94 90)
@@ -12116,6 +12027,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 241.3 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
 			(at 241.3 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -12594,85 +12516,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 137.16 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5bb894d3-f5f4-47cd-9619-f03fbbda0ffa")
-		(property "Reference" "TP6"
-			(at 135.89 147.574 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 137.922 149.352 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 142.24 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 137.16 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aae27fbb-c2ef-4776-92e5-4d3982699033")
-		)
-		(instances
-			(project "buttonSelector"
-				(path "/35ca5c48-60c6-484d-8abe-d5a56097bace"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "GND_1")
 		(lib_id "power:GND")
 		(at 245.11 40.64 0)
@@ -12864,7 +12707,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "6cfde609-e7fa-46d6-9235-2259c02f0201")
 		(property "Reference" "R31"
 			(at 246.888 27.94 90)
@@ -14757,7 +14600,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "910d0299-7599-4e0b-a4e1-2a8d8e794578")
 		(property "Reference" "R32"
 			(at 251.968 27.94 90)
@@ -15000,6 +14843,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 254 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
 			(at 254 27.94 0)
 			(hide yes)
 			(show_name no)
