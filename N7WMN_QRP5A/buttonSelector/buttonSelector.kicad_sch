@@ -11124,7 +11124,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Potentiometer_PVT111"
+		(property "Value" "PTV111-4420A-C503"
 			(at 186.69 25.5268 90)
 			(hide yes)
 			(show_name no)
@@ -11201,7 +11201,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "652-PTV111-4420AB502 "
+		(property "Mouser Part Number" "652-PTV111-4420AC503"
 			(at 171.45 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -15727,7 +15727,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Potentiometer_PVT111"
+		(property "Value" "PTV111-4420A-C503"
 			(at 213.36 24.2568 90)
 			(hide yes)
 			(show_name no)
@@ -15804,7 +15804,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "652-PTV111-4420AB503 "
+		(property "Mouser Part Number" "652-PTV111-4420AC503"
 			(at 198.12 26.67 0)
 			(hide yes)
 			(show_name no)
