@@ -6074,16 +6074,6 @@
 		)
 		(uuid "45ada5b9-a265-4d3e-a738-b95dda805087")
 	)
-	(text "BNC In/Out"
-		(exclude_from_sim no)
-		(at 55.118 91.186 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "66465ac7-c41b-4d03-82d4-c2128558b233")
-	)
 	(text "Sidetone Volume"
 		(exclude_from_sim no)
 		(at 221.488 16.51 0)
@@ -6429,10 +6419,6 @@
 	(no_connect
 		(at 245.11 81.28)
 		(uuid "6d6bd5b3-7dde-44e7-93d8-517a66962344")
-	)
-	(no_connect
-		(at 55.88 87.63)
-		(uuid "700de167-7b73-42ae-b7e3-5e1629fb4bac")
 	)
 	(no_connect
 		(at 245.11 106.68)
@@ -7668,26 +7654,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 158.75) (xy 132.08 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97dd60ce-c5ba-4c2e-9ca6-e78798953500")
-	)
-	(wire
-		(pts
-			(xy 165.1 157.48) (xy 165.1 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97e4448c-289d-4ad6-8d40-456704670c72")
-	)
-	(wire
-		(pts
 			(xy 156.21 73.66) (xy 156.21 81.28)
 		)
 		(stroke
@@ -7895,16 +7861,6 @@
 			(type default)
 		)
 		(uuid "ae8e3480-3095-4fcc-9ce7-c540e679a027")
-	)
-	(wire
-		(pts
-			(xy 55.88 85.09) (xy 44.45 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae967845-a26b-4370-875c-5aa7febe8151")
 	)
 	(wire
 		(pts
@@ -8218,7 +8174,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 158.75) (xy 165.1 158.75)
+			(xy 156.21 157.48) (xy 165.1 157.48)
 		)
 		(stroke
 			(width 0)
@@ -8458,16 +8414,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 85.09) (xy 44.45 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9524164-011b-428a-947f-c1b70e36580a")
-	)
-	(wire
-		(pts
 			(xy 212.09 86.36) (xy 190.5 86.36)
 		)
 		(stroke
@@ -8557,7 +8503,7 @@
 		(uuid "0c5ae65d-b4d3-459d-a174-caf5289a8aa0")
 	)
 	(label "GND"
-		(at 158.75 158.75 0)
+		(at 158.75 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10674,84 +10620,6 @@
 			(project "buttonSelector"
 				(path "/35ca5c48-60c6-484d-8abe-d5a56097bace"
 					(reference "D25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "main-eagle-import:GND")
-		(at 44.45 91.44 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21415784-0851-48be-81ad-0c3545b4ce88")
-		(property "Reference" "#SUPPLY022"
-			(at 44.45 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 46.355 94.615 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "main:"
-			(at 44.45 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 44.45 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "260d8a30-d436-4570-a7e1-d5f78e201f8b")
-		)
-		(instances
-			(project "buttonSelector"
-				(path "/35ca5c48-60c6-484d-8abe-d5a56097bace"
-					(reference "#SUPPLY022")
 					(unit 1)
 				)
 			)
@@ -13455,7 +13323,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 132.08 157.48 0)
+		(at 156.21 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13465,7 +13333,7 @@
 		(dnp no)
 		(uuid "7a784fec-1653-43b4-821a-31635698b90b")
 		(property "Reference" "TP8"
-			(at 130.81 152.654 0)
+			(at 154.94 152.654 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13476,7 +13344,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 132.842 154.432 0)
+			(at 156.972 154.432 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13488,7 +13356,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 137.16 157.48 0)
+			(at 161.29 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13499,7 +13367,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 157.48 0)
+			(at 161.29 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13510,7 +13378,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 132.08 157.48 0)
+			(at 156.21 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16068,98 +15936,6 @@
 			(project "buttonSelector"
 				(path "/35ca5c48-60c6-484d-8abe-d5a56097bace"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 60.96 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ede704ae-9cde-4fcc-a9dd-c6589b484e87")
-		(property "Reference" "J2"
-			(at 63.5 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 63.5 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 60.96 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 60.96 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 60.96 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2c965322-0fb4-41d2-962a-539af6d62717")
-		)
-		(pin "1"
-			(uuid "24593b54-a194-491e-b627-60e05a1a8da1")
-		)
-		(instances
-			(project "buttonSelector"
-				(path "/35ca5c48-60c6-484d-8abe-d5a56097bace"
-					(reference "J2")
 					(unit 1)
 				)
 			)
