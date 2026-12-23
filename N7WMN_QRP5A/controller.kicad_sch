@@ -10209,6 +10209,16 @@
 		)
 		(uuid "42edb4b5-fe69-4830-8988-2648784fd1dc")
 	)
+	(label "TX_OUT"
+		(at 381 214.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53d84509-cc76-487c-bca1-a2a99a7b5157")
+	)
 	(label "P3.4"
 		(at 381 212.09 0)
 		(effects
@@ -10258,6 +10268,16 @@
 			(justify left bottom)
 		)
 		(uuid "6ef3a5b8-88aa-4762-bfb7-4fce9327f15b")
+	)
+	(label "RX_IN"
+		(at 381 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78c04ae2-454c-4fe9-9e0d-2c856c67cef6")
 	)
 	(label "TX_OUT"
 		(at 309.88 227.33 0)
