@@ -3396,6 +3396,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 162.56) (xy 255.27 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5287e973-5c93-4a1b-8374-9975e3c66ffc")
+	)
+	(wire
+		(pts
 			(xy 163.83 45.72) (xy 162.56 45.72)
 		)
 		(stroke
@@ -4736,6 +4746,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 109.22) (xy 224.79 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c96b6247-1f23-4cad-bf1c-626478916a3d")
+	)
+	(wire
+		(pts
 			(xy 269.24 45.72) (xy 265.43 45.72)
 		)
 		(stroke
@@ -5328,6 +5348,17 @@
 			(justify right)
 		)
 		(uuid "a01061b9-9310-43fd-9a7c-d92c4e6e3393")
+	)
+	(hierarchical_label "SERIAL_DATA_OUT"
+		(shape output)
+		(at 255.27 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f26981b5-a8f5-4a90-907d-aafff9a41531")
 	)
 	(hierarchical_label "SERIAL_DATA"
 		(shape input)

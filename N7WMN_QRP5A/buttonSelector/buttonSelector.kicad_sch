@@ -6727,6 +6727,12 @@
 		(uuid "6848facb-5f39-444f-b9c2-f2bc9f15a222")
 	)
 	(junction
+		(at 162.56 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68dc255d-59a8-4ac2-9a9e-eff547a0d8c6")
+	)
+	(junction
 		(at 212.09 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7262,6 +7268,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 139.7) (xy 193.04 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c582924-2cf6-411e-b7c5-074266294f09")
+	)
+	(wire
+		(pts
 			(xy 172.72 104.14) (xy 176.53 104.14)
 		)
 		(stroke
@@ -7562,6 +7578,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 59.69) (xy 142.24 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b6d2b4c-a974-4d8f-88eb-6eeb414667ed")
+	)
+	(wire
+		(pts
 			(xy 90.17 60.96) (xy 120.65 60.96)
 		)
 		(stroke
@@ -7839,6 +7865,16 @@
 			(type default)
 		)
 		(uuid "64821401-cba2-4f02-a6da-a86c29a54554")
+	)
+	(wire
+		(pts
+			(xy 168.91 48.26) (xy 168.91 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64b56664-25b5-4910-b67d-0cadd366d272")
 	)
 	(wire
 		(pts
@@ -8232,6 +8268,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 48.26) (xy 168.91 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "921a0ebf-3e32-47c9-b986-fdeb31b69f2f")
+	)
+	(wire
+		(pts
 			(xy 77.47 158.75) (xy 87.63 158.75)
 		)
 		(stroke
@@ -8289,6 +8335,16 @@
 			(type default)
 		)
 		(uuid "98ba0948-8e92-4c05-a5bd-d065c263b3fe")
+	)
+	(wire
+		(pts
+			(xy 168.91 59.69) (xy 142.24 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99db753b-1363-4f42-9285-828e8c0fb0cf")
 	)
 	(wire
 		(pts
@@ -8729,16 +8785,6 @@
 			(type default)
 		)
 		(uuid "c4d6bbb9-4c69-4815-b450-e99003a4b524")
-	)
-	(wire
-		(pts
-			(xy 176.53 139.7) (xy 193.04 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c52097c7-6cc2-4e32-8c60-eedb1de3d887")
 	)
 	(wire
 		(pts
@@ -9349,6 +9395,16 @@
 			(justify left bottom)
 		)
 		(uuid "53b6e699-67b4-450b-b0b1-b5a7b31eb50b")
+	)
+	(label "SERIAL_DATA_OUT"
+		(at 176.53 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66bd4a2b-27a0-482b-827f-1eca6daa77f7")
 	)
 	(label "GND"
 		(at 44.45 34.29 0)
@@ -11592,7 +11648,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 176.53 139.7 0)
+		(at 162.56 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11602,7 +11658,7 @@
 		(dnp no)
 		(uuid "24ccadd7-1dea-4a25-8d2b-e819e1ae84de")
 		(property "Reference" "TP2"
-			(at 175.26 134.874 0)
+			(at 161.29 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11613,7 +11669,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 177.292 136.652 0)
+			(at 163.322 136.652 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11625,7 +11681,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 181.61 139.7 0)
+			(at 167.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11636,7 +11692,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 139.7 0)
+			(at 167.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11647,7 +11703,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 176.53 139.7 0)
+			(at 162.56 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15532,7 +15588,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9fdcb996-f7f5-4f2f-94ac-e74b5f2fea75")
 		(property "Reference" "U4"
 			(at 152.654 186.944 0)
@@ -15554,7 +15610,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Adafruit CP2102N Friend-import-fps:CP2102N_Module"
 			(at 139.7 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15577,6 +15633,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 139.7 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
 			(at 139.7 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -17307,7 +17374,7 @@
 	)
 	(sheet
 		(at 142.24 33.02)
-		(size 16.51 17.78)
+		(size 20.32 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -17371,6 +17438,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "SERIAL_DATA_OUT" output
+			(at 162.56 48.26 0)
+			(uuid "d99400d6-5249-4a40-bc99-31dcd190019a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
