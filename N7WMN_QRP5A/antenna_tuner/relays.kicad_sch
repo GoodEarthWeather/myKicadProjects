@@ -1,0 +1,9266 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3551488a-282d-4bf1-a4c3-cdc6e1508b32")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Relay:G6SK-2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K"
+				(at 21.59 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "G6SK-2"
+				(at 21.59 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Miniature Relay Dual Pole DPDT Omron"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Relay*DPDT*Omron*G6SK?2*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "G6SK-2_0_0"
+				(text "S:+"
+					(at -11.303 2.921 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "S:-"
+					(at -11.303 -2.921 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "R:+"
+					(at 13.843 2.921 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "R:-"
+					(at 13.843 -2.921 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "G6SK-2_0_1"
+				(rectangle
+					(start -17.78 5.08)
+					(end 20.32 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -15.875 1.905)
+					(end -9.525 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -15.24 -1.905) (xy -10.16 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -12.7 5.08) (xy -12.7 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -12.7 -5.08) (xy -12.7 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -9.525 0) (xy -8.89 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -8.255 0) (xy -7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.985 0) (xy -6.35 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.715 0) (xy -5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -5.08 2.54) (xy -4.445 3.175) (xy -5.08 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.445 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -4.445 3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08) (xy 0 2.54) (xy -0.635 3.175) (xy 0 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 2.54) (xy 5.715 3.175) (xy 5.08 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.715 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.985 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 5.715 3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 7.62 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.255 0) (xy 8.89 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 0) (xy 10.16 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 5.08) (xy 10.16 2.54) (xy 9.525 3.175) (xy 10.16 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.795 0) (xy 11.43 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 12.065 1.905)
+					(end 18.415 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -1.905) (xy 17.78 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 15.24 5.08) (xy 15.24 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 15.24 -5.08) (xy 15.24 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "G6SK-2_1_1"
+				(pin passive line
+					(at -12.7 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 175.26 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04206368-47a6-49f3-8f2b-03fb5ff45103")
+	)
+	(junction
+		(at 121.92 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04e1c4a8-8444-403e-98ed-78be867f19e6")
+	)
+	(junction
+		(at 246.38 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a57cdfb-346f-4b21-8838-544c8c1bb4a8")
+	)
+	(junction
+		(at 64.77 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0af9ecc0-e60f-4a7f-9dce-3e23b413d134")
+	)
+	(junction
+		(at 236.22 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c94a265-8526-479c-98a9-c8fb5b2a8d5b")
+	)
+	(junction
+		(at 64.77 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10043a3b-3347-4fda-bc4d-32cc8b32a14c")
+	)
+	(junction
+		(at 135.89 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "106db5d0-0e0c-42ac-bd63-52484409a844")
+	)
+	(junction
+		(at 64.77 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16248ac9-5fbb-475e-a65a-969a49f42b14")
+	)
+	(junction
+		(at 271.78 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16eae1d3-b3c0-4cd1-b00d-3e34abaa45a3")
+	)
+	(junction
+		(at 135.89 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17b1e217-13c7-4eff-b72e-511911bb9fc9")
+	)
+	(junction
+		(at 259.08 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e103b10-327e-442f-9f31-66f95349531d")
+	)
+	(junction
+		(at 121.92 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21054773-b550-4777-8a7a-00cdc9448edd")
+	)
+	(junction
+		(at 81.28 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24ac6942-3c82-418a-a5c1-22dc767a525e")
+	)
+	(junction
+		(at 259.08 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24d2dd1d-eae3-4af4-9c27-504d50732657")
+	)
+	(junction
+		(at 172.72 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e2aa615-994d-40a4-a6b8-b40e6b1cfff0")
+	)
+	(junction
+		(at 213.36 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e764560-b3c9-4580-9c21-8392699a2620")
+	)
+	(junction
+		(at 68.58 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32be2f69-bf5f-424c-8f7a-b309b1224f38")
+	)
+	(junction
+		(at 107.95 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "353a816a-6e34-44f4-bee7-355af50a7983")
+	)
+	(junction
+		(at 271.78 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39c93733-46ee-40f3-8b10-949214d3b4f7")
+	)
+	(junction
+		(at 82.55 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a93716d-4e55-4e19-8b03-6f743410dba7")
+	)
+	(junction
+		(at 29.21 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3da0c976-7926-40fa-8307-eb00e4eb5d65")
+	)
+	(junction
+		(at 247.65 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ec7cad4-001c-4182-a423-9363da0461e3")
+	)
+	(junction
+		(at 121.92 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42e1636e-3ae0-4550-99f6-8087dc2f3c7f")
+	)
+	(junction
+		(at 109.22 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4774fb03-e3f1-4af8-8a04-e1018cc51cd5")
+	)
+	(junction
+		(at 35.56 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a68059b-e7d7-478d-9727-52159f0fd625")
+	)
+	(junction
+		(at 35.56 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50ad2f7b-5686-4955-a616-7939f52e73e5")
+	)
+	(junction
+		(at 35.56 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53b8c187-5df8-4ab7-8e78-0d5f81609212")
+	)
+	(junction
+		(at 177.8 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "548fa8e8-1b3a-467f-8b40-f2734faaa812")
+	)
+	(junction
+		(at 175.26 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55829656-96d0-48d7-82c7-90b0b958aa7b")
+	)
+	(junction
+		(at 252.73 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5df65c49-4191-49cd-8888-cb1650ac4ae3")
+	)
+	(junction
+		(at 29.21 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "662104ea-950e-474e-8579-9a9485b0b502")
+	)
+	(junction
+		(at 64.77 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d41f2ba-be48-428e-81df-0527e1af93d5")
+	)
+	(junction
+		(at 68.58 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71e2c593-464f-496c-a106-466b370ee82d")
+	)
+	(junction
+		(at 81.28 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d698780-4187-4027-9d5c-c98a2ac2b201")
+	)
+	(junction
+		(at 271.78 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7efccc53-5603-471d-bef4-68e8a264ade2")
+	)
+	(junction
+		(at 68.58 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f418f3a-eb7a-4c1b-9561-0b90a6f18c24")
+	)
+	(junction
+		(at 82.55 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f7ddbf0-eca9-4f48-aa1b-00f7486a0f77")
+	)
+	(junction
+		(at 121.92 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80ae59ac-2240-4623-868b-7ae936fd606c")
+	)
+	(junction
+		(at 252.73 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81d09057-97b3-4f2e-aacd-a21bd76d409c")
+	)
+	(junction
+		(at 246.38 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82066af8-1efb-48f6-89b4-0cedda552f30")
+	)
+	(junction
+		(at 68.58 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8531cd2b-3209-43e1-879b-7d6ce30dae6b")
+	)
+	(junction
+		(at 121.92 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85531897-6c85-4991-8def-0577533b781c")
+	)
+	(junction
+		(at 107.95 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87018d19-3323-4d82-b290-7714a63a71de")
+	)
+	(junction
+		(at 35.56 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87021e95-0cb6-4735-a78b-864fd537fbf9")
+	)
+	(junction
+		(at 121.92 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8954bcef-e89b-46cd-93e8-ea7e540b82b0")
+	)
+	(junction
+		(at 68.58 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "925a26bd-8e94-4c42-a58f-4cf7e7f8680d")
+	)
+	(junction
+		(at 135.89 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96aa0c82-08a5-4150-8ca5-35457e342dcc")
+	)
+	(junction
+		(at 35.56 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99406b88-3a80-4dba-bfbb-0dddeda6a5ed")
+	)
+	(junction
+		(at 109.22 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c0a4404-9f79-4032-945d-8c43efe62310")
+	)
+	(junction
+		(at 236.22 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e7bea03-d680-43bb-9241-4bb88c59c9df")
+	)
+	(junction
+		(at 213.36 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a05bf9cd-624c-4033-b637-4d71a28d9879")
+	)
+	(junction
+		(at 213.36 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aaceb38a-9e33-4f70-89a2-4cd99feb99b2")
+	)
+	(junction
+		(at 107.95 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac8792a8-13a7-4f31-89ea-7f59856c7c44")
+	)
+	(junction
+		(at 175.26 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad88c8f6-6393-4532-a82c-69b39308923c")
+	)
+	(junction
+		(at 246.38 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af4e784f-38b6-4961-b8be-c0c62fa72c1f")
+	)
+	(junction
+		(at 35.56 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b004a1ab-fd0d-457c-a079-350bf863ce1b")
+	)
+	(junction
+		(at 213.36 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0c46d32-3399-4f26-b92b-137ab117f4bb")
+	)
+	(junction
+		(at 121.92 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2c1d468-ec9c-4735-955f-039f5059cffc")
+	)
+	(junction
+		(at 35.56 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b591ac32-3b21-4a16-8c5f-b9e18254c73e")
+	)
+	(junction
+		(at 64.77 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b788027f-694e-4af0-a0cb-d140f1e7aeb0")
+	)
+	(junction
+		(at 135.89 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7a3971a-2d07-463f-b30e-65557a8f1d36")
+	)
+	(junction
+		(at 68.58 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8c7a005-8f12-4dbc-83f2-b490170211a5")
+	)
+	(junction
+		(at 81.28 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba4de1e3-fb38-43ec-9568-11968a1acf9c")
+	)
+	(junction
+		(at 271.78 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb9f4ed6-4dca-4ef7-a421-d079e31a4ffd")
+	)
+	(junction
+		(at 64.77 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc9df504-b16d-40bf-a683-bf2a13fceaeb")
+	)
+	(junction
+		(at 81.28 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1608865-9e42-4550-8cb4-2a8a5e1487a9")
+	)
+	(junction
+		(at 237.49 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1fadbf3-8171-41d6-9561-b495a1f540c3")
+	)
+	(junction
+		(at 64.77 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c22dd110-7f40-44d8-af72-3e979f59063e")
+	)
+	(junction
+		(at 246.38 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3d3910e-c48b-4bb8-bda8-832985b86c22")
+	)
+	(junction
+		(at 252.73 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c44d00f1-fc20-4568-8bff-2e8474e81f6b")
+	)
+	(junction
+		(at 29.21 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c55234d1-3669-4b0a-bc81-8b5762d2de7e")
+	)
+	(junction
+		(at 29.21 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce0dc304-064b-45f0-8154-9654ad704228")
+	)
+	(junction
+		(at 121.92 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d30efb7a-28b1-4f74-b756-cf6185d10ed1")
+	)
+	(junction
+		(at 121.92 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4a05554-9ba6-443c-9f57-52a72a8ab159")
+	)
+	(junction
+		(at 35.56 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6d64435-379f-4ae5-8fc0-b35cf404224b")
+	)
+	(junction
+		(at 121.92 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcf7cbbe-2149-448e-b089-f07e8655791e")
+	)
+	(junction
+		(at 179.07 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e123a2b5-d10d-44c3-9c96-fd1b4f51220e")
+	)
+	(junction
+		(at 107.95 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e354f78f-a242-4d22-aaef-19b4b16d66e4")
+	)
+	(junction
+		(at 64.77 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e445fc97-1780-48f7-ab5c-563d2544b97b")
+	)
+	(junction
+		(at 81.28 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e53b2c99-01a3-40ee-adef-efc4b70c31b0")
+	)
+	(junction
+		(at 81.28 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e63acd12-dd65-4921-8143-5af640febb66")
+	)
+	(junction
+		(at 213.36 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7aedd61-cb71-4057-a1f3-4e33915755a3")
+	)
+	(junction
+		(at 68.58 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb6a062a-1df4-4633-9076-658dbdac3a3e")
+	)
+	(junction
+		(at 213.36 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebbe02ed-77ea-4017-9236-4e6c3dee1d0c")
+	)
+	(junction
+		(at 121.92 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec99ee90-a699-43d9-bb4f-2a43ff82c7fb")
+	)
+	(junction
+		(at 68.58 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f25eb602-0c71-4913-82a1-3ac64936d615")
+	)
+	(junction
+		(at 271.78 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5978fb2-e754-491a-bdda-3274f4691cf6")
+	)
+	(junction
+		(at 247.65 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7650c04-ef2b-4868-b3e9-4176fae4db9c")
+	)
+	(junction
+		(at 252.73 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7ce0ba2-6047-4bf7-9f40-23141c0ba38e")
+	)
+	(junction
+		(at 109.22 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8b05a06-0a74-40fa-80e8-8bccc4491114")
+	)
+	(junction
+		(at 213.36 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "faba1f9a-aa2b-4456-8fb8-6c61b1c2592a")
+	)
+	(junction
+		(at 109.22 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdeb2c50-5c63-48ed-8442-47eac656c2c5")
+	)
+	(wire
+		(pts
+			(xy 160.02 34.29) (xy 175.26 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00814bae-d43c-4d42-8197-165b1273046b")
+	)
+	(wire
+		(pts
+			(xy 252.73 133.35) (xy 252.73 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "020ca7b4-d630-40f8-94fa-ddf5b82b8e78")
+	)
+	(wire
+		(pts
+			(xy 68.58 15.24) (xy 68.58 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02e1dd84-f044-4a1e-acfc-4edadaab8f08")
+	)
+	(wire
+		(pts
+			(xy 68.58 54.61) (xy 68.58 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "042bc7f6-a2cb-44a3-b5cc-0f96a8514ae6")
+	)
+	(wire
+		(pts
+			(xy 121.92 187.96) (xy 144.78 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04430698-7d9a-4283-af55-8fc8049277dd")
+	)
+	(wire
+		(pts
+			(xy 101.6 162.56) (xy 121.92 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "068b00be-ca8a-48ff-848a-2ebba9127449")
+	)
+	(wire
+		(pts
+			(xy 101.6 182.88) (xy 109.22 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08566319-d8f1-41f3-afaf-43f6ce82d8d2")
+	)
+	(wire
+		(pts
+			(xy 163.83 69.85) (xy 160.02 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "099d1ebe-7df5-486c-be84-5c2c9113d9b8")
+	)
+	(wire
+		(pts
+			(xy 262.89 133.35) (xy 262.89 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0abc7044-60fe-41f1-b948-d75e9879827d")
+	)
+	(wire
+		(pts
+			(xy 82.55 46.99) (xy 82.55 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bc6b763-6032-41c9-81a9-56b6521b9c40")
+	)
+	(wire
+		(pts
+			(xy 179.07 101.6) (xy 190.5 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c5f8c4a-b816-4c2d-812c-0ae1374b89a4")
+	)
+	(wire
+		(pts
+			(xy 121.92 59.69) (xy 121.92 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cf0e8e8-1729-48cc-ab3f-0fa3a92455b4")
+	)
+	(wire
+		(pts
+			(xy 163.83 187.96) (xy 160.02 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d0fcbad-5591-4954-bc8e-67d1973afa11")
+	)
+	(wire
+		(pts
+			(xy 236.22 80.01) (xy 246.38 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d8e5706-61af-4aa9-b36f-b7b5670b0a06")
+	)
+	(wire
+		(pts
+			(xy 209.55 49.53) (xy 217.17 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0de36bf6-760e-4988-a542-f8c4cb6d0d48")
+	)
+	(wire
+		(pts
+			(xy 200.66 59.69) (xy 196.85 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0deac75b-a9e7-4e83-b0a8-3481b3a6f959")
+	)
+	(wire
+		(pts
+			(xy 121.92 69.85) (xy 144.78 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e46ddd5-53b7-46ac-8701-04bb12d41cf0")
+	)
+	(wire
+		(pts
+			(xy 271.78 113.03) (xy 271.78 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed2e389-1cb8-49d1-b866-5084f7cc496b")
+	)
+	(wire
+		(pts
+			(xy 86.36 170.18) (xy 81.28 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f39b6d0-43fa-49fd-bf87-1048c189325b")
+	)
+	(wire
+		(pts
+			(xy 35.56 106.68) (xy 45.72 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "104dd4db-47a5-40e6-b282-7f46c8c36d69")
+	)
+	(wire
+		(pts
+			(xy 196.85 69.85) (xy 213.36 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "111ed511-da44-4089-a466-5ed99ea62e3c")
+	)
+	(wire
+		(pts
+			(xy 237.49 44.45) (xy 237.49 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "118e37d0-3cd7-4e33-8288-efe633c6714d")
+	)
+	(wire
+		(pts
+			(xy 213.36 123.19) (xy 213.36 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "118fafb5-a8d4-4496-810a-667860cbf20f")
+	)
+	(wire
+		(pts
+			(xy 43.18 41.91) (xy 35.56 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11960f2f-8223-4dea-aa1d-0ec4c1d0f217")
+	)
+	(wire
+		(pts
+			(xy 129.54 180.34) (xy 129.54 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12bb0091-01cf-4ff9-98ff-4de8a510d144")
+	)
+	(wire
+		(pts
+			(xy 35.56 90.17) (xy 40.64 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12f9e13e-302f-4157-a250-99252bd60fbf")
+	)
+	(wire
+		(pts
+			(xy 121.92 24.13) (xy 121.92 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "140afc31-00ab-47c7-a221-d6a7ccfac2d9")
+	)
+	(wire
+		(pts
+			(xy 35.56 123.19) (xy 35.56 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "142bd9fe-20a6-4f5c-b1e3-b6e952697852")
+	)
+	(wire
+		(pts
+			(xy 64.77 106.68) (xy 64.77 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1689b5ff-feca-4d4a-aeff-c1b5bca6f3dc")
+	)
+	(wire
+		(pts
+			(xy 163.83 160.02) (xy 160.02 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17383099-8150-45c2-b196-efce5d5083ff")
+	)
+	(wire
+		(pts
+			(xy 101.6 34.29) (xy 107.95 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "179b6d40-743b-40e9-92de-77d023291bbd")
+	)
+	(wire
+		(pts
+			(xy 55.88 115.57) (xy 71.12 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17a781b9-6de0-4601-b97a-4a04ade4fa95")
+	)
+	(wire
+		(pts
+			(xy 163.83 97.79) (xy 160.02 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "182841e4-97cd-469a-b2f6-933a78e15d20")
+	)
+	(wire
+		(pts
+			(xy 271.78 140.97) (xy 232.41 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19c33590-3643-45a4-a9ef-16cf7ec31b6a")
+	)
+	(wire
+		(pts
+			(xy 52.07 152.4) (xy 64.77 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ac285af-fde9-47f9-995b-7c8d0c636061")
+	)
+	(wire
+		(pts
+			(xy 109.22 182.88) (xy 109.22 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b1b955f-d115-47e9-89f0-c56625d9e5bc")
+	)
+	(wire
+		(pts
+			(xy 127 90.17) (xy 127 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b4989bc-8f50-4776-aa23-660ef0b50bc0")
+	)
+	(wire
+		(pts
+			(xy 237.49 34.29) (xy 247.65 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c2434d0-1d48-41db-a351-328a2561a7ca")
+	)
+	(wire
+		(pts
+			(xy 111.76 116.84) (xy 101.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c7e7228-636a-45d5-92c4-db9ccee323f6")
+	)
+	(wire
+		(pts
+			(xy 29.21 52.07) (xy 29.21 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cafe992-ee44-497d-8a28-03b8b5321a02")
+	)
+	(wire
+		(pts
+			(xy 35.56 170.18) (xy 40.64 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d5b5093-bc45-4177-9660-a3c9a8c30f2d")
+	)
+	(wire
+		(pts
+			(xy 121.92 187.96) (xy 121.92 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d8a0fd0-fa5a-4e18-9dec-e4b0d564e495")
+	)
+	(wire
+		(pts
+			(xy 40.64 80.01) (xy 35.56 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e3c554f-88f2-4d6b-9d95-962df8adde39")
+	)
+	(wire
+		(pts
+			(xy 121.92 69.85) (xy 101.6 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f00c16a-0b54-469d-b20f-7b0e27957dbe")
+	)
+	(wire
+		(pts
+			(xy 266.7 80.01) (xy 259.08 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f1d3a53-977d-4284-887f-c282d57ad697")
+	)
+	(wire
+		(pts
+			(xy 24.13 69.85) (xy 40.64 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f309da3-0bb6-4553-9299-5694468f8a56")
+	)
+	(wire
+		(pts
+			(xy 262.89 128.27) (xy 262.89 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "202c8a8b-6b53-478b-adcf-465102290e25")
+	)
+	(wire
+		(pts
+			(xy 35.56 31.75) (xy 43.18 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21efe1bb-fb5b-407f-b529-9c3e0cd7e9ae")
+	)
+	(wire
+		(pts
+			(xy 35.56 195.58) (xy 44.45 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2261ef2b-52ba-405b-8a7c-b3cca78697c3")
+	)
+	(wire
+		(pts
+			(xy 55.88 77.47) (xy 64.77 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23331c60-9c37-440c-b8ca-bc67074c73e2")
+	)
+	(wire
+		(pts
+			(xy 35.56 152.4) (xy 35.56 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23f574be-832f-48fe-8ebf-9c0119631907")
+	)
+	(wire
+		(pts
+			(xy 121.92 115.57) (xy 121.92 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "257e3269-0f9b-4623-864e-111e664b9007")
+	)
+	(wire
+		(pts
+			(xy 135.89 44.45) (xy 135.89 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28a65483-e726-4874-9478-bad28acdf286")
+	)
+	(wire
+		(pts
+			(xy 78.74 69.85) (xy 86.36 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "290efaef-8e92-464c-a3c4-ecd267734d41")
+	)
+	(wire
+		(pts
+			(xy 121.92 15.24) (xy 121.92 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a340f90-9b1c-4f4a-9b41-fcf9a046fec9")
+	)
+	(wire
+		(pts
+			(xy 101.6 134.62) (xy 109.22 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c2e8061-19df-466d-b1d6-1d446c88b464")
+	)
+	(wire
+		(pts
+			(xy 129.54 181.61) (xy 135.89 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d0ae661-f457-4207-87b7-b40e56cb2693")
+	)
+	(wire
+		(pts
+			(xy 121.92 162.56) (xy 121.92 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30158ea0-38cd-4661-bebf-b449a63f01a8")
+	)
+	(wire
+		(pts
+			(xy 121.92 24.13) (xy 144.78 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "311c827a-33af-40fa-9f2c-c9e8c7878e5e")
+	)
+	(wire
+		(pts
+			(xy 44.45 152.4) (xy 35.56 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32b93161-37a4-44b1-8051-27c2e0cefce1")
+	)
+	(wire
+		(pts
+			(xy 76.2 190.5) (xy 86.36 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "335671aa-4ad8-485b-976e-50a01991d100")
+	)
+	(wire
+		(pts
+			(xy 121.92 160.02) (xy 144.78 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3377ac23-e7e7-4f13-9df3-1721fc725946")
+	)
+	(wire
+		(pts
+			(xy 109.22 109.22) (xy 109.22 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "340ded3c-4f33-4b04-80de-8b7aaf84801b")
+	)
+	(wire
+		(pts
+			(xy 163.83 115.57) (xy 160.02 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3620108f-b022-4366-a497-ce9af8e9a0e4")
+	)
+	(wire
+		(pts
+			(xy 58.42 34.29) (xy 64.77 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3636afd9-7d3e-4f6a-94b5-fc49df10c7e3")
+	)
+	(wire
+		(pts
+			(xy 160.02 125.73) (xy 175.26 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "365901f0-75cd-4904-8162-83a26cf486b5")
+	)
+	(wire
+		(pts
+			(xy 254 36.83) (xy 254 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "385d76d2-a5b9-4020-a0be-ade5f0f8cdfd")
+	)
+	(wire
+		(pts
+			(xy 213.36 140.97) (xy 217.17 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393d42c0-c9bd-4bf8-81f8-09540f925768")
+	)
+	(wire
+		(pts
+			(xy 160.02 170.18) (xy 175.26 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a3a7396-4594-470a-b4e1-570419956b8d")
+	)
+	(wire
+		(pts
+			(xy 68.58 26.67) (xy 68.58 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b0b3999-b726-4c03-b5c0-dd65704c315d")
+	)
+	(wire
+		(pts
+			(xy 78.74 97.79) (xy 86.36 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b17efcd-f5cc-45ed-9880-6782daec7850")
+	)
+	(wire
+		(pts
+			(xy 107.95 34.29) (xy 107.95 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b69338d-e004-4ad5-bbd0-5017c2f470af")
+	)
+	(wire
+		(pts
+			(xy 97.79 109.22) (xy 109.22 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c5eb4f2-a184-4149-9b46-9236ab5f80b1")
+	)
+	(wire
+		(pts
+			(xy 175.26 31.75) (xy 175.26 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d95615c-8e9b-42c3-b11d-f4165e4a97f7")
+	)
+	(wire
+		(pts
+			(xy 246.38 88.9) (xy 246.38 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3da22c46-1931-43dc-9168-8de0b9ca55af")
+	)
+	(wire
+		(pts
+			(xy 246.38 133.35) (xy 246.38 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e33dbea-1db5-489d-a256-d28a9d6ddf08")
+	)
+	(wire
+		(pts
+			(xy 213.36 77.47) (xy 217.17 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e5dd69c-7fab-4423-9762-33d7b9b6b469")
+	)
+	(wire
+		(pts
+			(xy 55.88 69.85) (xy 68.58 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e7104cd-63bc-4e63-bd53-b45e386d6361")
+	)
+	(wire
+		(pts
+			(xy 213.36 87.63) (xy 213.36 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e73882c-c18e-4511-a4f8-2d2ed3b6292d")
+	)
+	(wire
+		(pts
+			(xy 35.56 180.34) (xy 35.56 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40443c17-717a-46ab-b5c6-6a3bc692df45")
+	)
+	(wire
+		(pts
+			(xy 262.89 125.73) (xy 252.73 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40b5b6db-55fd-40a5-9d53-52cacef1d078")
+	)
+	(wire
+		(pts
+			(xy 121.92 52.07) (xy 144.78 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "414fc458-08c1-47d8-9b8e-fc0f4962a4d8")
+	)
+	(wire
+		(pts
+			(xy 252.73 125.73) (xy 246.38 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41c2797c-ac91-4a02-ad5e-770bfe573b0f")
+	)
+	(wire
+		(pts
+			(xy 29.21 15.24) (xy 21.59 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41e5a096-d379-4768-ab13-3341dfccfd3a")
+	)
+	(wire
+		(pts
+			(xy 135.89 181.61) (xy 135.89 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "422e4459-391f-43e3-8d88-74863609a3e0")
+	)
+	(wire
+		(pts
+			(xy 68.58 116.84) (xy 68.58 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4388ecac-d905-474c-9b95-c7511be9aad8")
+	)
+	(wire
+		(pts
+			(xy 64.77 87.63) (xy 55.88 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "438d0bb9-327b-45d7-bbc2-1dbe472f4aca")
+	)
+	(wire
+		(pts
+			(xy 101.6 172.72) (xy 109.22 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43901157-31af-4586-a09b-737dd71d1605")
+	)
+	(wire
+		(pts
+			(xy 82.55 19.05) (xy 82.55 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4453486c-66ac-4d38-b403-7b55c6a20d94")
+	)
+	(wire
+		(pts
+			(xy 64.77 152.4) (xy 64.77 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44d1f9fe-47c0-40cd-a5c8-008ca117510f")
+	)
+	(wire
+		(pts
+			(xy 110.49 26.67) (xy 101.6 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44ef64d0-813c-4d6a-af9f-0ae958993ac6")
+	)
+	(wire
+		(pts
+			(xy 53.34 106.68) (xy 64.77 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47673f27-b224-4104-bb3c-a95cc114b3df")
+	)
+	(wire
+		(pts
+			(xy 64.77 44.45) (xy 64.77 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "486d9601-6bce-4e89-bae0-af3eef1b0e0f")
+	)
+	(wire
+		(pts
+			(xy 86.36 77.47) (xy 81.28 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "488efa14-0b25-4c87-ad6f-94d345d13490")
+	)
+	(wire
+		(pts
+			(xy 259.08 80.01) (xy 252.73 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48a0946b-5360-4825-b93a-57c247f00e33")
+	)
+	(wire
+		(pts
+			(xy 77.47 162.56) (xy 86.36 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cf2152b-7f93-4e7f-8d95-f2af24eb73cb")
+	)
+	(wire
+		(pts
+			(xy 86.36 144.78) (xy 68.58 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d0d6e16-ae74-424a-a0a0-bb3b67ad9c9c")
+	)
+	(wire
+		(pts
+			(xy 252.73 128.27) (xy 252.73 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d6a507f-6825-4e46-a1ae-b53e38fa0d97")
+	)
+	(wire
+		(pts
+			(xy 29.21 115.57) (xy 29.21 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f36f758-6210-455c-9fa0-9e94583e06d1")
+	)
+	(wire
+		(pts
+			(xy 64.77 195.58) (xy 81.28 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f405f05-b121-4454-82cb-ecb9f9c3054f")
+	)
+	(wire
+		(pts
+			(xy 232.41 90.17) (xy 236.22 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5094abf9-e2df-4860-bbea-2333a91c96b9")
+	)
+	(wire
+		(pts
+			(xy 246.38 87.63) (xy 246.38 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5133410e-0072-472e-a7f9-f5daf076bcbc")
+	)
+	(wire
+		(pts
+			(xy 135.89 175.26) (xy 135.89 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51878f43-a2ee-4aa0-bed2-564c4e4832b6")
+	)
+	(wire
+		(pts
+			(xy 135.89 180.34) (xy 135.89 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5212a8ac-6bac-443f-9d18-bb72e2e46459")
+	)
+	(wire
+		(pts
+			(xy 209.55 95.25) (xy 217.17 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5285f64e-5a74-427d-a9f5-2e4a815ce792")
+	)
+	(wire
+		(pts
+			(xy 213.36 21.59) (xy 217.17 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53486c19-5f83-4dbe-9d90-8b356c9133a0")
+	)
+	(wire
+		(pts
+			(xy 232.41 44.45) (xy 237.49 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "548bff2b-1903-44cf-83c1-73eca42b4c3d")
+	)
+	(wire
+		(pts
+			(xy 121.92 143.51) (xy 121.92 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55050b56-8685-483b-89c4-33ebd13679fc")
+	)
+	(wire
+		(pts
+			(xy 236.22 90.17) (xy 236.22 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5507370c-5481-4d1c-9032-5380b0ca87b2")
+	)
+	(wire
+		(pts
+			(xy 254 34.29) (xy 247.65 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "555442b9-3eb4-4966-9994-975e536cb990")
+	)
+	(wire
+		(pts
+			(xy 107.95 63.5) (xy 107.95 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "556c6fb5-992e-47de-a0de-eafa010dc2ff")
+	)
+	(wire
+		(pts
+			(xy 175.26 80.01) (xy 160.02 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55da80dc-9556-4e76-a977-8250f8ea7d60")
+	)
+	(wire
+		(pts
+			(xy 29.21 24.13) (xy 43.18 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56098801-045f-4553-9ec7-fe0d8387d871")
+	)
+	(wire
+		(pts
+			(xy 29.21 52.07) (xy 43.18 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "565c2fd7-0ec2-4c61-8477-9dac2605e468")
+	)
+	(wire
+		(pts
+			(xy 101.6 97.79) (xy 121.92 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574fc3dc-35fc-44b1-a0d9-10f8bb4ddc6d")
+	)
+	(wire
+		(pts
+			(xy 213.36 41.91) (xy 217.17 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57982d42-681a-436e-946f-b0f89230eee3")
+	)
+	(wire
+		(pts
+			(xy 107.95 90.17) (xy 107.95 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "579da9ba-eb0d-4bbb-b19f-b542161f4453")
+	)
+	(wire
+		(pts
+			(xy 97.79 19.05) (xy 107.95 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58068fe0-eb52-42b7-8714-e41a99f9dcdc")
+	)
+	(wire
+		(pts
+			(xy 213.36 123.19) (xy 217.17 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58930395-4938-4f0d-a688-a422afc48b2d")
+	)
+	(wire
+		(pts
+			(xy 68.58 116.84) (xy 68.58 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a869c97-202d-4213-8257-fa5eaa759b1b")
+	)
+	(wire
+		(pts
+			(xy 107.95 63.5) (xy 97.79 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b2507cf-6990-4e17-9045-7339034cb32e")
+	)
+	(wire
+		(pts
+			(xy 64.77 87.63) (xy 64.77 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c2977d1-238d-40b1-a7dc-a613942d02b6")
+	)
+	(wire
+		(pts
+			(xy 86.36 127) (xy 81.28 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d261877-270e-48fa-95bb-54412e5639d1")
+	)
+	(wire
+		(pts
+			(xy 262.89 134.62) (xy 252.73 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5db87a5b-2568-4604-8e25-a795f59e63ca")
+	)
+	(wire
+		(pts
+			(xy 64.77 34.29) (xy 64.77 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e1dce07-d2df-45e6-b3b8-158e3599cd8c")
+	)
+	(wire
+		(pts
+			(xy 121.92 59.69) (xy 172.72 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e319d26-eff4-4403-ac38-071211915d1f")
+	)
+	(wire
+		(pts
+			(xy 52.07 195.58) (xy 64.77 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e5cf930-89ef-4186-80b5-0831149f6af2")
+	)
+	(wire
+		(pts
+			(xy 232.41 67.31) (xy 271.78 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e606502-67f3-4e78-93bc-d48498024d96")
+	)
+	(wire
+		(pts
+			(xy 177.8 43.18) (xy 190.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6056d18e-da39-489b-89b6-eec2040d9701")
+	)
+	(wire
+		(pts
+			(xy 82.55 19.05) (xy 90.17 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62445ca7-af7d-49a8-9bd4-3c017cacb8e1")
+	)
+	(wire
+		(pts
+			(xy 213.36 77.47) (xy 213.36 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "624ed835-af4d-404f-8ec6-4c088715f668")
+	)
+	(wire
+		(pts
+			(xy 81.28 109.22) (xy 90.17 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6456a4c6-4429-4ad1-a99a-54f315b750f5")
+	)
+	(wire
+		(pts
+			(xy 109.22 54.61) (xy 101.6 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64932223-ce99-4ad8-a2f1-f8b8f648119a")
+	)
+	(wire
+		(pts
+			(xy 68.58 97.79) (xy 68.58 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64ed3e95-ede8-4a3c-9398-cbcea2b51fdc")
+	)
+	(wire
+		(pts
+			(xy 90.17 154.94) (xy 81.28 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653560fb-9f89-4a2a-9ce2-6f39c4db1e31")
+	)
+	(wire
+		(pts
+			(xy 64.77 27.94) (xy 64.77 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65dd125b-b2f0-4901-b5b0-e55ee4c99275")
+	)
+	(wire
+		(pts
+			(xy 232.41 113.03) (xy 271.78 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66e3780b-f2d0-4f77-abe8-7bb679885112")
+	)
+	(wire
+		(pts
+			(xy 68.58 54.61) (xy 86.36 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67230dc3-f70c-4c1a-af8e-4f4957877715")
+	)
+	(wire
+		(pts
+			(xy 271.78 49.53) (xy 271.78 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67bcf79c-9d2c-4159-9a24-1a68f0988eee")
+	)
+	(wire
+		(pts
+			(xy 35.56 133.35) (xy 40.64 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "698b06d3-7f64-464d-b136-7f3fb129ba16")
+	)
+	(wire
+		(pts
+			(xy 121.92 97.79) (xy 144.78 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aebc574-d62b-4b63-997c-e1b9ec3dec44")
+	)
+	(wire
+		(pts
+			(xy 81.28 154.94) (xy 81.28 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b342737-0a37-4e15-8897-8bd5065cdb05")
+	)
+	(wire
+		(pts
+			(xy 101.6 80.01) (xy 107.95 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b606a92-29e6-447a-bc06-33163ec69247")
+	)
+	(wire
+		(pts
+			(xy 27.94 160.02) (xy 40.64 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cf5a70f-2a64-492b-920e-be7489ee6671")
+	)
+	(wire
+		(pts
+			(xy 29.21 115.57) (xy 40.64 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d1a6e19-d432-4c36-a596-7c595f79c52d")
+	)
+	(wire
+		(pts
+			(xy 196.85 80.01) (xy 213.36 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e9ec9a6-83b9-44ff-82a4-da957aeeff27")
+	)
+	(wire
+		(pts
+			(xy 213.36 80.01) (xy 213.36 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc6368c-657c-4206-be92-28a791ebcf35")
+	)
+	(wire
+		(pts
+			(xy 55.88 187.96) (xy 68.58 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72fdde6b-0a95-4b04-908c-a23e63bd6462")
+	)
+	(wire
+		(pts
+			(xy 179.07 82.55) (xy 181.61 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74b17a9f-6596-4f0c-95d8-39d9e1df5ebb")
+	)
+	(wire
+		(pts
+			(xy 121.92 52.07) (xy 121.92 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "761b9fcc-c599-4aec-bb86-0318bbdaa44d")
+	)
+	(wire
+		(pts
+			(xy 271.78 15.24) (xy 271.78 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76348ff9-2451-44a0-8385-b8f446deba6b")
+	)
+	(wire
+		(pts
+			(xy 101.6 190.5) (xy 121.92 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "777e8c34-d93c-4d55-9954-ee3f41116af0")
+	)
+	(wire
+		(pts
+			(xy 109.22 154.94) (xy 97.79 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a058917-1f5c-4e4f-bd45-2bde0da3624c")
+	)
+	(wire
+		(pts
+			(xy 35.56 41.91) (xy 35.56 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bfbff5f-376b-4dff-8e9d-6e8ab5492c5b")
+	)
+	(wire
+		(pts
+			(xy 213.36 41.91) (xy 213.36 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eea866c-cadc-4055-aa5a-15f59e89c15a")
+	)
+	(wire
+		(pts
+			(xy 135.89 39.37) (xy 135.89 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f45a364-b104-486b-94aa-ff866087a838")
+	)
+	(wire
+		(pts
+			(xy 121.92 143.51) (xy 144.78 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f7bd2ee-6e2c-48f0-bc30-75ded3377808")
+	)
+	(wire
+		(pts
+			(xy 135.89 36.83) (xy 144.78 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fb6b902-fbf7-4172-9861-e9cf4f0deab8")
+	)
+	(wire
+		(pts
+			(xy 135.89 135.89) (xy 135.89 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fe3d357-7bef-4122-983d-92cdcf374609")
+	)
+	(wire
+		(pts
+			(xy 129.54 172.72) (xy 135.89 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "804a19f2-db29-438d-851e-fcd3d19a0df3")
+	)
+	(wire
+		(pts
+			(xy 127 91.44) (xy 135.89 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "806e5f4c-e7ab-4958-b00f-d76dae367596")
+	)
+	(wire
+		(pts
+			(xy 90.17 63.5) (xy 81.28 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d20205-c0c9-4606-b4a1-ad992f240697")
+	)
+	(wire
+		(pts
+			(xy 200.66 87.63) (xy 196.85 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d90d2c-b408-45f4-b3c9-83d7ce6a1204")
+	)
+	(wire
+		(pts
+			(xy 27.94 187.96) (xy 40.64 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "811869ce-70ad-442b-85f3-38327f8c9dd4")
+	)
+	(wire
+		(pts
+			(xy 252.73 88.9) (xy 246.38 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "847ede0d-a740-42b1-b80b-fac4199e65e6")
+	)
+	(wire
+		(pts
+			(xy 259.08 87.63) (xy 259.08 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85ff85eb-7773-4cf4-b44b-a8c9ecbda44a")
+	)
+	(wire
+		(pts
+			(xy 209.55 113.03) (xy 217.17 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "874dfba7-c26e-4618-b48c-801ef0f58eb5")
+	)
+	(wire
+		(pts
+			(xy 109.22 172.72) (xy 109.22 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87601197-3cc6-4288-93cb-51a9c95466a1")
+	)
+	(wire
+		(pts
+			(xy 81.28 63.5) (xy 81.28 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87e53696-4e77-44e0-9995-baf198ad8561")
+	)
+	(wire
+		(pts
+			(xy 101.6 44.45) (xy 107.95 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bdc8d35-4547-439b-bde8-eaa2ac6c4b04")
+	)
+	(wire
+		(pts
+			(xy 81.28 195.58) (xy 81.28 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c592c0d-8004-4f7f-a6eb-b2d7268bf271")
+	)
+	(wire
+		(pts
+			(xy 55.88 167.64) (xy 64.77 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d315a73-53ef-4186-939a-1db0689eaacf")
+	)
+	(wire
+		(pts
+			(xy 232.41 135.89) (xy 236.22 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d8804bc-638b-4729-9973-90e95736cecf")
+	)
+	(wire
+		(pts
+			(xy 236.22 135.89) (xy 236.22 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc9db1c-4b17-4fc2-9414-03988661b835")
+	)
+	(wire
+		(pts
+			(xy 81.28 180.34) (xy 81.28 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ddb9bde-0084-4daa-9844-ced95e5411fc")
+	)
+	(wire
+		(pts
+			(xy 175.26 31.75) (xy 217.17 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90e41059-ca7c-42b4-9483-fb13faf850e5")
+	)
+	(wire
+		(pts
+			(xy 58.42 52.07) (xy 71.12 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91378595-0ede-462a-a0ef-f1a1a33dd9ea")
+	)
+	(wire
+		(pts
+			(xy 252.73 87.63) (xy 252.73 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91b222c6-78c9-4aea-83bd-172f74e15494")
+	)
+	(wire
+		(pts
+			(xy 247.65 43.18) (xy 247.65 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "930f8e6f-2dc8-4b3b-90b2-2523063854a0")
+	)
+	(wire
+		(pts
+			(xy 22.86 27.94) (xy 64.77 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9343a9db-226e-482e-8f46-866bfd17ad60")
+	)
+	(wire
+		(pts
+			(xy 246.38 128.27) (xy 246.38 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9438c20c-8bd8-49b5-ac1b-cd4766ac3774")
+	)
+	(wire
+		(pts
+			(xy 107.95 19.05) (xy 107.95 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "946630db-9369-41a0-ade3-82060cf9eb42")
+	)
+	(wire
+		(pts
+			(xy 135.89 90.17) (xy 135.89 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9702b4d4-38f1-49d6-8c5e-20b7bb9c9889")
+	)
+	(wire
+		(pts
+			(xy 135.89 82.55) (xy 144.78 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97df789a-024d-4873-85eb-5adae401523f")
+	)
+	(wire
+		(pts
+			(xy 71.12 24.13) (xy 58.42 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f962c4-2fe9-4069-9b09-7d8e78f1939c")
+	)
+	(wire
+		(pts
+			(xy 81.28 180.34) (xy 86.36 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9927f055-cb37-4273-a358-0f111b991faf")
+	)
+	(wire
+		(pts
+			(xy 55.88 135.89) (xy 64.77 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a0b1724-7ea3-4835-b931-b3ac9697b87a")
+	)
+	(wire
+		(pts
+			(xy 181.61 77.47) (xy 177.8 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a83dea4-f04b-4ff7-9145-1a980a55f86a")
+	)
+	(wire
+		(pts
+			(xy 86.36 46.99) (xy 82.55 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b14393c-36ad-4045-933a-3466b559d985")
+	)
+	(wire
+		(pts
+			(xy 64.77 177.8) (xy 55.88 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b9ce2d2-01f6-4d69-a433-b576cbe84070")
+	)
+	(wire
+		(pts
+			(xy 121.92 190.5) (xy 121.92 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c3feb0c-2a5d-4992-9601-f073337ea6f9")
+	)
+	(wire
+		(pts
+			(xy 172.72 59.69) (xy 181.61 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cd18d09-c585-44b9-9e4a-5548b6eb24c7")
+	)
+	(wire
+		(pts
+			(xy 181.61 72.39) (xy 179.07 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9df2b433-3f24-46de-9542-acc8213de016")
+	)
+	(wire
+		(pts
+			(xy 179.07 72.39) (xy 179.07 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ee22f51-ab2d-48c0-a5e6-f7cedd083cb7")
+	)
+	(wire
+		(pts
+			(xy 64.77 195.58) (xy 64.77 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f2f8afe-237b-4243-a1b7-d7a24d7269c0")
+	)
+	(wire
+		(pts
+			(xy 177.8 67.31) (xy 181.61 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fea6954-372c-4215-9b90-4d9144323d76")
+	)
+	(wire
+		(pts
+			(xy 107.95 44.45) (xy 107.95 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ce13b2-116d-4e12-b1a6-30717f9fc56e")
+	)
+	(wire
+		(pts
+			(xy 135.89 130.81) (xy 135.89 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a41136ce-32b7-4469-8096-fc1e5e523950")
+	)
+	(wire
+		(pts
+			(xy 246.38 82.55) (xy 246.38 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a55b6ad0-0a18-4b02-9e19-e6e5c44a9d81")
+	)
+	(wire
+		(pts
+			(xy 209.55 67.31) (xy 217.17 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6221d80-47b7-466b-bb4e-f9ef3218a8d1")
+	)
+	(wire
+		(pts
+			(xy 81.28 87.63) (xy 86.36 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a639856a-823c-44d6-9fba-53f6d4557d91")
+	)
+	(wire
+		(pts
+			(xy 121.92 15.24) (xy 271.78 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6abb894-ff6f-4979-9d43-5eb5011c2d5c")
+	)
+	(wire
+		(pts
+			(xy 109.22 124.46) (xy 109.22 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6d175f3-00df-491e-9d26-00b4d92a366e")
+	)
+	(wire
+		(pts
+			(xy 111.76 144.78) (xy 101.6 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72cf90a-f232-4301-82d8-49c30a613f10")
+	)
+	(wire
+		(pts
+			(xy 68.58 15.24) (xy 29.21 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a756368d-56b6-4f91-b984-38b5e6823af7")
+	)
+	(wire
+		(pts
+			(xy 68.58 144.78) (xy 68.58 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a79ae80a-0934-40a2-8b94-d053461d37b9")
+	)
+	(wire
+		(pts
+			(xy 109.22 134.62) (xy 109.22 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8781cbb-ab98-4bda-a6b6-94ad05415828")
+	)
+	(wire
+		(pts
+			(xy 177.8 77.47) (xy 177.8 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a940bfa7-2f55-4ff7-97ba-62b8ac3b5547")
+	)
+	(wire
+		(pts
+			(xy 68.58 15.24) (xy 121.92 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aad32741-4042-44d7-a455-a5babb6ed313")
+	)
+	(wire
+		(pts
+			(xy 101.6 124.46) (xy 109.22 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab486731-ebaf-43ca-8f95-82a237a594c1")
+	)
+	(wire
+		(pts
+			(xy 35.56 180.34) (xy 40.64 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac1f250b-6ef1-4a5a-9879-de7b74b0a10d")
+	)
+	(wire
+		(pts
+			(xy 254 43.18) (xy 247.65 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad8af236-239b-4284-8f15-b06fa0e610d4")
+	)
+	(wire
+		(pts
+			(xy 213.36 77.47) (xy 213.36 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe8fba2-01fc-4a5f-b3db-6801ed2a7ae1")
+	)
+	(wire
+		(pts
+			(xy 266.7 88.9) (xy 259.08 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2125464-09c3-4b2c-8050-066a1498ecfe")
+	)
+	(wire
+		(pts
+			(xy 29.21 52.07) (xy 29.21 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ad319e-99c2-42f7-8052-5d66885ba6e3")
+	)
+	(wire
+		(pts
+			(xy 163.83 143.51) (xy 160.02 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6bcbea0-92a2-4f99-8b08-78600b8a4e21")
+	)
+	(wire
+		(pts
+			(xy 29.21 143.51) (xy 40.64 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7ec549d-a2ca-4485-bc3c-9168d3073f18")
+	)
+	(wire
+		(pts
+			(xy 135.89 172.72) (xy 144.78 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b82fc41a-b61a-488a-85b7-11b8d05e917c")
+	)
+	(wire
+		(pts
+			(xy 121.92 97.79) (xy 121.92 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8938722-6efe-4fce-af81-e1c43c0e65a7")
+	)
+	(wire
+		(pts
+			(xy 127 85.09) (xy 127 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b915fe6c-330b-441f-8fe7-e47942574f13")
+	)
+	(wire
+		(pts
+			(xy 68.58 116.84) (xy 86.36 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa12728-9cd4-4c51-a017-4b0ac0ad0443")
+	)
+	(wire
+		(pts
+			(xy 46.99 60.96) (xy 35.56 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb64f180-9f0d-4ed6-8806-909c65edb7b7")
+	)
+	(wire
+		(pts
+			(xy 58.42 44.45) (xy 64.77 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc740a8b-64ca-47fc-b51c-ec26de48c34e")
+	)
+	(wire
+		(pts
+			(xy 35.56 80.01) (xy 35.56 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c28a19f1-dfde-443b-bdb6-15297ba98fd3")
+	)
+	(wire
+		(pts
+			(xy 135.89 85.09) (xy 135.89 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c35842be-32d2-4034-81a3-f4210a055b3c")
+	)
+	(wire
+		(pts
+			(xy 181.61 87.63) (xy 172.72 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c497294f-9620-4e23-a767-40e8bfa62f06")
+	)
+	(wire
+		(pts
+			(xy 64.77 125.73) (xy 64.77 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5618a56-8b97-4891-9505-30497dc4d379")
+	)
+	(wire
+		(pts
+			(xy 81.28 137.16) (xy 81.28 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6ce597c-38bb-437f-962a-5678146236e0")
+	)
+	(wire
+		(pts
+			(xy 232.41 21.59) (xy 271.78 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c74f741d-9c45-44f2-bab4-badc257a3882")
+	)
+	(wire
+		(pts
+			(xy 232.41 34.29) (xy 237.49 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c77cd683-7c0a-4cae-9dde-4b20dcb39ae2")
+	)
+	(wire
+		(pts
+			(xy 175.26 80.01) (xy 175.26 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7903d1b-8ace-44fa-bf65-1c8d79141de8")
+	)
+	(wire
+		(pts
+			(xy 175.26 34.29) (xy 175.26 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7fc1a4e-58ae-47bb-8417-eb877ce29dcf")
+	)
+	(wire
+		(pts
+			(xy 266.7 87.63) (xy 266.7 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8d9ae17-0d69-444d-ac20-89617757a761")
+	)
+	(wire
+		(pts
+			(xy 246.38 134.62) (xy 246.38 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8d9e843-c3ed-4fdd-82dc-03ef42e305d2")
+	)
+	(wire
+		(pts
+			(xy 101.6 90.17) (xy 107.95 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cabe5c41-e5d1-4c22-9062-754d084c1a31")
+	)
+	(wire
+		(pts
+			(xy 163.83 24.13) (xy 160.02 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc1b0646-c992-4f84-9f48-ef1b001ea60e")
+	)
+	(wire
+		(pts
+			(xy 68.58 187.96) (xy 68.58 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd65b122-ba85-454c-9ffa-bc57df1d8992")
+	)
+	(wire
+		(pts
+			(xy 217.17 87.63) (xy 213.36 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd28cf8-fda5-4c19-bc2c-4b1d2b159769")
+	)
+	(wire
+		(pts
+			(xy 254 41.91) (xy 254 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d089fd61-f7ca-4961-8635-75b11e04bbb5")
+	)
+	(wire
+		(pts
+			(xy 64.77 60.96) (xy 54.61 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2defd30-e91b-498d-8d5c-962aa0c158b4")
+	)
+	(wire
+		(pts
+			(xy 55.88 160.02) (xy 68.58 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f2f6ee-1159-4ac2-aca0-063617b97bcd")
+	)
+	(wire
+		(pts
+			(xy 35.56 152.4) (xy 35.56 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3102ce1-1e3d-4f9d-b079-db378a05c56b")
+	)
+	(wire
+		(pts
+			(xy 82.55 36.83) (xy 82.55 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4bef6c7-5faa-44df-99c6-a1f094ba58be")
+	)
+	(wire
+		(pts
+			(xy 135.89 128.27) (xy 144.78 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5c79c73-b14f-46b4-95aa-90c48f18970d")
+	)
+	(wire
+		(pts
+			(xy 259.08 88.9) (xy 252.73 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d609a988-eb21-4111-95d2-98436efdcb88")
+	)
+	(wire
+		(pts
+			(xy 86.36 137.16) (xy 81.28 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6d82f92-b5a9-42cf-8626-dd128eb707ab")
+	)
+	(wire
+		(pts
+			(xy 232.41 49.53) (xy 271.78 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7007201-7beb-4684-851b-f9da416c875f")
+	)
+	(wire
+		(pts
+			(xy 247.65 41.91) (xy 247.65 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d743daa8-22f5-4602-a10d-d33f74f366b0")
+	)
+	(wire
+		(pts
+			(xy 81.28 127) (xy 81.28 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7dbbdf8-02a1-406d-a5d8-442a22867fe1")
+	)
+	(wire
+		(pts
+			(xy 64.77 125.73) (xy 55.88 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d900f1ad-dfe4-467d-a296-1a8386d43350")
+	)
+	(wire
+		(pts
+			(xy 35.56 170.18) (xy 35.56 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da5f0e49-77f3-4ba4-9cac-7343e413f8d9")
+	)
+	(wire
+		(pts
+			(xy 236.22 125.73) (xy 246.38 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daa01021-095b-4ef2-8d50-426dba8234de")
+	)
+	(wire
+		(pts
+			(xy 232.41 95.25) (xy 271.78 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbd95373-5fe5-4e90-991d-ad0144408b5a")
+	)
+	(wire
+		(pts
+			(xy 81.28 77.47) (xy 81.28 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd8a3d05-4023-41fc-b02e-770d93c0ec08")
+	)
+	(wire
+		(pts
+			(xy 259.08 82.55) (xy 259.08 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de619bd9-4046-447f-8901-ac5e1113661f")
+	)
+	(wire
+		(pts
+			(xy 35.56 41.91) (xy 35.56 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfa6e791-a0df-4a57-97c1-cc242e2ab88e")
+	)
+	(wire
+		(pts
+			(xy 135.89 91.44) (xy 135.89 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0ee1eba-e200-4c57-80a6-1ec565b5d299")
+	)
+	(wire
+		(pts
+			(xy 22.86 39.37) (xy 82.55 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2e6988f-cbdb-452d-b71d-f5430e682e9a")
+	)
+	(wire
+		(pts
+			(xy 24.13 97.79) (xy 40.64 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e35bef74-87a1-4a86-af32-8ee79f5edce1")
+	)
+	(wire
+		(pts
+			(xy 127 82.55) (xy 135.89 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3b41b26-0b6d-4c4e-a844-6fbabed0423d")
+	)
+	(wire
+		(pts
+			(xy 68.58 26.67) (xy 86.36 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3d854fd-d49f-4d44-ade7-b644187d4cd1")
+	)
+	(wire
+		(pts
+			(xy 40.64 123.19) (xy 35.56 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e445b400-8c67-4cb3-8889-3e414e870360")
+	)
+	(wire
+		(pts
+			(xy 252.73 82.55) (xy 252.73 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e63a1175-7a7e-4f86-ae1f-76cc4a715730")
+	)
+	(wire
+		(pts
+			(xy 232.41 125.73) (xy 236.22 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e81f9300-3662-4d7e-ae8b-e33b69654506")
+	)
+	(wire
+		(pts
+			(xy 64.77 77.47) (xy 64.77 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e86227e3-875a-4c45-98a1-689ca4f483b9")
+	)
+	(wire
+		(pts
+			(xy 271.78 95.25) (xy 271.78 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e97de17c-4de8-45eb-8334-a158f81195ba")
+	)
+	(wire
+		(pts
+			(xy 213.36 69.85) (xy 213.36 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9f5610e-b90d-457a-981c-3960a64fc57a")
+	)
+	(wire
+		(pts
+			(xy 266.7 82.55) (xy 266.7 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb445a11-616e-440c-a089-6e0df38b6206")
+	)
+	(wire
+		(pts
+			(xy 232.41 80.01) (xy 236.22 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb7d4491-5b71-472d-9bdb-3b130ae16489")
+	)
+	(wire
+		(pts
+			(xy 35.56 90.17) (xy 35.56 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb893cf0-f7dd-4d53-8a26-24fc472d96d6")
+	)
+	(wire
+		(pts
+			(xy 217.17 133.35) (xy 213.36 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebdecb19-13a8-4da9-a487-ffd6def05fd2")
+	)
+	(wire
+		(pts
+			(xy 252.73 80.01) (xy 246.38 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eebe77f3-0130-4b22-9713-935cab41d156")
+	)
+	(wire
+		(pts
+			(xy 29.21 15.24) (xy 29.21 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f074ac71-3d13-471c-8d76-6661765640f3")
+	)
+	(wire
+		(pts
+			(xy 271.78 67.31) (xy 271.78 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d4f902-de88-4043-84f6-399d2679dfda")
+	)
+	(wire
+		(pts
+			(xy 121.92 115.57) (xy 144.78 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2ee9f7f-4934-4c1f-ae02-0b517de73c8e")
+	)
+	(wire
+		(pts
+			(xy 64.77 167.64) (xy 64.77 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f39072a8-a5fa-4b5a-b60e-9cf6df35a37f")
+	)
+	(wire
+		(pts
+			(xy 86.36 36.83) (xy 82.55 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4ba634f-9aa8-4fb4-98b3-da3f0aa88d46")
+	)
+	(wire
+		(pts
+			(xy 177.8 67.31) (xy 177.8 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f52f3c6d-493a-4405-af4c-2a2f13902d3e")
+	)
+	(wire
+		(pts
+			(xy 179.07 82.55) (xy 179.07 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f62fd819-0332-47cf-bf29-05756eafe0aa")
+	)
+	(wire
+		(pts
+			(xy 172.72 87.63) (xy 172.72 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f95cb38a-3f44-4370-993c-147a8efbadac")
+	)
+	(wire
+		(pts
+			(xy 247.65 36.83) (xy 247.65 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9a7ec48-5945-4e3e-a4f7-64416b00eaa1")
+	)
+	(wire
+		(pts
+			(xy 163.83 52.07) (xy 160.02 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa0e14f2-690a-4b51-a0d8-5bf381db86b4")
+	)
+	(wire
+		(pts
+			(xy 71.12 143.51) (xy 55.88 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa84ae31-7ae9-4feb-a10d-0f6c3ecdd63e")
+	)
+	(wire
+		(pts
+			(xy 121.92 160.02) (xy 121.92 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac8225e-1230-44d1-9a0e-64cfc003dbe1")
+	)
+	(wire
+		(pts
+			(xy 35.56 60.96) (xy 35.56 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faf2513b-b9c8-480e-97c5-0a1e31219268")
+	)
+	(wire
+		(pts
+			(xy 271.78 21.59) (xy 271.78 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb09be3a-808e-41ab-a4ab-13e7cba795c0")
+	)
+	(wire
+		(pts
+			(xy 175.26 170.18) (xy 175.26 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc90b6a2-e77c-4cf6-952c-7f2c8cbd2666")
+	)
+	(wire
+		(pts
+			(xy 252.73 134.62) (xy 246.38 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe17098a-46ad-4ff5-96bc-d19f5783b30d")
+	)
+	(wire
+		(pts
+			(xy 55.88 97.79) (xy 68.58 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff7e130b-e4d7-4a5f-b8d8-cd214e9f7a55")
+	)
+	(wire
+		(pts
+			(xy 129.54 175.26) (xy 129.54 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffffa8a4-58fd-499c-87d0-e9116d7aed43")
+	)
+	(label "RF_IN"
+		(at 184.15 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c803c4f6-7839-42b7-9841-1a835c662e6b")
+	)
+	(label "RF_OUT"
+		(at 182.88 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5979043-7912-4154-ade1-ef10295186ed")
+	)
+	(hierarchical_label "k10Reset"
+		(shape input)
+		(at 163.83 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "03795f89-630c-4ae7-bb36-40bf65767c4d")
+	)
+	(hierarchical_label "k14Set"
+		(shape input)
+		(at 209.55 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0675bccb-7112-4104-8250-4cc632ccc836")
+	)
+	(hierarchical_label "k14Reset"
+		(shape input)
+		(at 209.55 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "06cdaf15-cfea-46dc-a4b6-15dede3df783")
+	)
+	(hierarchical_label "k3Set"
+		(shape input)
+		(at 71.12 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f22f196-a56c-4750-bf40-f0f744a97d9c")
+	)
+	(hierarchical_label "k2Reset"
+		(shape input)
+		(at 24.13 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "250389b5-f17a-447d-9775-6c2e5edb3406")
+	)
+	(hierarchical_label "k9Reset"
+		(shape input)
+		(at 163.83 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "321e036c-61d4-4ec0-997e-4ef3dcb4b3b3")
+	)
+	(hierarchical_label "k8Reset"
+		(shape input)
+		(at 110.49 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "37eb106a-b02a-4a3e-8098-d40729f07dfd")
+	)
+	(hierarchical_label "k5Reset"
+		(shape input)
+		(at 77.47 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d5414db-d364-42e9-8ccf-01e564e228eb")
+	)
+	(hierarchical_label "k12Reset"
+		(shape input)
+		(at 163.83 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e9df46a-5e5d-4d9c-b476-84c9edf2103c")
+	)
+	(hierarchical_label "k12Set"
+		(shape input)
+		(at 163.83 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "448a5f48-bebd-4e9e-a1b8-ed6c64d30cd1")
+	)
+	(hierarchical_label "k6Reset"
+		(shape input)
+		(at 111.76 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "47622027-1a5f-437c-9811-b5e378774f04")
+	)
+	(hierarchical_label "k1Reset"
+		(shape input)
+		(at 71.12 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b765009-ed12-4806-b1bb-c746671cbc64")
+	)
+	(hierarchical_label "k8Set"
+		(shape input)
+		(at 109.22 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b6ae5fe-f817-43f6-bc7a-9f18dd3df325")
+	)
+	(hierarchical_label "k7Reset"
+		(shape input)
+		(at 78.74 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5c2c2869-3ee6-43a0-bdb0-e92eb92cc718")
+	)
+	(hierarchical_label "k16Reset"
+		(shape input)
+		(at 200.66 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5eaa9abb-abc0-4b3e-8f4f-b3fd4f802691")
+	)
+	(hierarchical_label "k6Set"
+		(shape input)
+		(at 111.76 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b825b61-3c5a-4156-b2fc-4a3e665afffb")
+	)
+	(hierarchical_label "k2Set"
+		(shape input)
+		(at 24.13 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "78bb185a-db3c-45fc-adef-1d1bd342f5ff")
+	)
+	(hierarchical_label "k4Reset"
+		(shape input)
+		(at 27.94 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "79b7d25c-698e-4af6-a288-1f32942721ae")
+	)
+	(hierarchical_label "k3Reset"
+		(shape input)
+		(at 71.12 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83b36553-7c6d-4d97-ba4f-4e8f4a1cd258")
+	)
+	(hierarchical_label "RF_IN"
+		(shape input)
+		(at 22.86 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8b95b362-d50e-42b7-b142-1f7dbd0c9aa2")
+	)
+	(hierarchical_label "k9Set"
+		(shape input)
+		(at 163.83 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "94c9c3fb-c85b-4553-8b77-a0915365a38c")
+	)
+	(hierarchical_label "k1Set"
+		(shape input)
+		(at 71.12 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b034fe25-9c51-4a82-953b-c45a49e34ccc")
+	)
+	(hierarchical_label "k16Set"
+		(shape input)
+		(at 200.66 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b1da3df0-5bfe-4d3f-bbc6-b45ad9fb8f76")
+	)
+	(hierarchical_label "RF_OUT"
+		(shape output)
+		(at 22.86 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b6d7de2f-e4df-418a-bfea-646db7bf7e2a")
+	)
+	(hierarchical_label "k10Set"
+		(shape input)
+		(at 163.83 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b80b8ec0-622a-4340-92d6-b32bfc569a11")
+	)
+	(hierarchical_label "k11Set"
+		(shape input)
+		(at 163.83 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba418c31-007f-4a58-8cd2-dad14f5c4574")
+	)
+	(hierarchical_label "k15Set"
+		(shape input)
+		(at 209.55 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bfb2bf35-95ea-45d3-a9fe-d624d910df98")
+	)
+	(hierarchical_label "k7Set"
+		(shape input)
+		(at 78.74 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d681e6f4-bd86-419d-9323-26b43aee64a1")
+	)
+	(hierarchical_label "k13Set"
+		(shape input)
+		(at 213.36 21.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d72221ee-9534-4397-b50c-33faeba6af48")
+	)
+	(hierarchical_label "k13Reset"
+		(shape input)
+		(at 209.55 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dbaf797b-e097-41ba-a5d1-7c13023917fe")
+	)
+	(hierarchical_label "k5Set"
+		(shape input)
+		(at 76.2 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dee27d58-79de-4578-980a-423dc259353f")
+	)
+	(hierarchical_label "+5V"
+		(shape input)
+		(at 21.59 15.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "df306362-d2c8-4b6f-8898-90d4ab1bf165")
+	)
+	(hierarchical_label "k15Reset"
+		(shape input)
+		(at 213.36 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eac56555-9c0a-454c-9361-346bcbac024a")
+	)
+	(hierarchical_label "k4Set"
+		(shape input)
+		(at 27.94 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7445664-ef00-4c62-a871-fdb8c7e4dcc2")
+	)
+	(hierarchical_label "k11Reset"
+		(shape input)
+		(at 163.83 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa2ecd4d-2d9c-403e-8a37-93e82fa8baaf")
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 152.4 36.83 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "00ae59d8-d773-4b0b-a8f9-e233b9257cfd")
+		(property "Reference" "K9"
+			(at 160.528 19.304 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 161.798 21.082 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 152.4 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 152.4 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 152.4 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "a47e1795-cf1d-490d-99c0-0852c5c306a7")
+		)
+		(pin "12"
+			(uuid "e688ea7f-8e18-4c4f-8e4c-079acb77ca87")
+		)
+		(pin "10"
+			(uuid "6717c58f-ab3e-4213-a6d6-a37efdd225a3")
+		)
+		(pin "7"
+			(uuid "de826b57-caf1-4a92-b0d0-e7083004b87e")
+		)
+		(pin "8"
+			(uuid "73fc2d0d-afe3-4e23-94f9-650e4fbefa31")
+		)
+		(pin "5"
+			(uuid "4cef6edb-9077-4d40-a35b-328e7b23d2d9")
+		)
+		(pin "1"
+			(uuid "290e2fbd-50d3-467d-9d6d-aa4f07605c7c")
+		)
+		(pin "4"
+			(uuid "1a76f178-0052-489b-9bce-f4e6f4cfc243")
+		)
+		(pin "3"
+			(uuid "07d58c9e-971b-40d5-9011-dac75f593a21")
+		)
+		(pin "6"
+			(uuid "08ae8b59-8ff0-4731-92b6-b0dadefbc002")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 48.26 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "074aeee6-658c-40a4-844d-4db06af495ab")
+		(property "Reference" "K1"
+			(at 55.88 64.516 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 58.166 66.802 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 48.26 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 48.26 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 48.26 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "e49a2477-e82b-45b9-9b37-5a318a371d83")
+		)
+		(pin "12"
+			(uuid "503ed28a-0917-4261-8974-619c7e3c6ce7")
+		)
+		(pin "10"
+			(uuid "111b8177-85f6-498a-ab67-b4661758b27c")
+		)
+		(pin "7"
+			(uuid "1af1805e-ef95-4dbf-8177-8d6704ae59a5")
+		)
+		(pin "8"
+			(uuid "c3321420-6817-43f1-bdb4-0b85182e7d3b")
+		)
+		(pin "5"
+			(uuid "afb08572-fea8-4b09-b6c0-b8cfb5bbbaf3")
+		)
+		(pin "1"
+			(uuid "90929f92-59c3-4569-954f-4f6b47531453")
+		)
+		(pin "4"
+			(uuid "bc1ee779-3984-4df9-8081-9058cc9221f2")
+		)
+		(pin "3"
+			(uuid "d14b91a1-5857-4efd-856b-07df964c8808")
+		)
+		(pin "6"
+			(uuid "bea34d0f-5b04-4efe-9747-022f4f264fd1")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 135.89 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "095214fc-986b-4b1a-8138-ee785b090b25")
+		(property "Reference" "C1"
+			(at 138.43 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10pF"
+			(at 138.43 43.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 135.89 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 135.89 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C107172"
+			(at 135.89 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fece6862-f877-4edd-9dcd-8fdc7c0842bf")
+		)
+		(pin "1"
+			(uuid "49914142-445b-436a-8e5f-51911a47b639")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 93.98 19.05 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b89cc02-ebcc-4c89-bf8a-bfff26deb2d2")
+		(property "Reference" "L5"
+			(at 90.17 16.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.1uH"
+			(at 97.536 17.018 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 93.98 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 93.98 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a041c0a7-7de8-44b3-aac0-398c0e8616f8")
+		)
+		(pin "2"
+			(uuid "8f854ec0-18e9-401c-af9f-773d1dda6ea4")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 247.65 44.45 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "107b34f5-8dbd-46da-acf7-158a14afc2c6")
+		(property "Reference" "#PWR013"
+			(at 247.65 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 249.682 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 247.65 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f02761e0-0177-495c-b268-ff9a5c097454")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 49.53 106.68 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17609ea8-c644-4f13-a3ca-4d2c392dbb2b")
+		(property "Reference" "L3"
+			(at 44.958 105.664 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "48nH"
+			(at 54.61 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 49.53 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 49.53 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42789a03-d7ca-45da-962d-938c3e0fdbcf")
+		)
+		(pin "2"
+			(uuid "2d2f96f3-da41-4547-ba89-eee08cd7deb9")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 224.79 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b522c13-4dac-4604-8e7a-db5e20fde344")
+		(property "Reference" "K16"
+			(at 232.664 107.442 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 234.696 109.728 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 224.79 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 224.79 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 224.79 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "22508bf7-c639-4099-a7ee-6fb18783f16f")
+		)
+		(pin "12"
+			(uuid "c2c7a6d6-a594-4ffc-8f9b-a3f8c07128bd")
+		)
+		(pin "10"
+			(uuid "f910e8e9-dd1f-46ad-819c-90009ce900f3")
+		)
+		(pin "7"
+			(uuid "4ca5ce3c-9016-4437-9de0-c520c4b938ce")
+		)
+		(pin "8"
+			(uuid "edf3d999-562e-4634-a153-0fc9b9fe0cbe")
+		)
+		(pin "5"
+			(uuid "11cbe4c5-bace-430e-8137-0dd4e81e3c68")
+		)
+		(pin "1"
+			(uuid "44c0b0f2-a240-4cb5-9133-aaae1ccd9efa")
+		)
+		(pin "4"
+			(uuid "6cf5ee82-7a55-4420-948a-c32cb5e4c9fc")
+		)
+		(pin "3"
+			(uuid "f0f0c49e-a177-41da-a97e-ee707a224872")
+		)
+		(pin "6"
+			(uuid "65a31d81-b018-4bcb-b58b-b1d8b4314c37")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 93.98 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21b530c1-f849-4e73-9448-ad07e6f84d51")
+		(property "Reference" "L6"
+			(at 90.17 61.722 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.6uH"
+			(at 97.282 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 93.98 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 93.98 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7b4a6ef-690f-4b15-96be-717889169f5e")
+		)
+		(pin "2"
+			(uuid "0ee28773-cede-4f32-98f9-901b66327084")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 152.4 128.27 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21bba98f-c2da-467d-acde-c0f7ace0d81e")
+		(property "Reference" "K11"
+			(at 162.052 109.474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 162.052 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 152.4 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 152.4 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 152.4 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "9cb2d383-6282-43cc-a317-0873e6a1e785")
+		)
+		(pin "12"
+			(uuid "fb14b66c-b687-4b74-b317-9f1da0ec1580")
+		)
+		(pin "10"
+			(uuid "a922fef9-937f-494e-845d-86069a4d321a")
+		)
+		(pin "7"
+			(uuid "014d8ff7-2d5d-4e8a-970f-91d626852e2b")
+		)
+		(pin "8"
+			(uuid "dd575e0f-532f-4aee-acad-04ced99e6f73")
+		)
+		(pin "5"
+			(uuid "93912e62-a237-4604-a1b2-56dbda2a000a")
+		)
+		(pin "1"
+			(uuid "a33bae18-1be8-4f2d-9424-f9e542bfd397")
+		)
+		(pin "4"
+			(uuid "ec27de52-0f20-494f-a587-e86bf4058cd3")
+		)
+		(pin "3"
+			(uuid "f33ad83d-4837-4b34-8803-cca9af5dea13")
+		)
+		(pin "6"
+			(uuid "66dbe70c-6712-4d91-83fd-3e1ec5ade9aa")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 266.7 85.09 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22605e38-fed0-478c-aa1e-e117de493e51")
+		(property "Reference" "C6A4"
+			(at 266.7 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "82pF"
+			(at 266.446 86.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 266.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 266.7 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C513610"
+			(at 266.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f7573091-45ce-4700-8f88-4a9c3ecbb641")
+		)
+		(pin "1"
+			(uuid "01fca53d-f4ca-44a4-9e34-37856cf31dff")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C6A4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 135.89 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2710effa-850a-4c69-8656-1425dabf09fb")
+		(property "Reference" "#PWR010"
+			(at 135.89 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.858 183.388 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 135.89 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91757bea-7fa7-463a-b17a-ab3f8bb1e724")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 93.98 177.8 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28e2d569-b8ea-4836-b0f7-4971914bb55b")
+		(property "Reference" "K8"
+			(at 101.6 156.972 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 103.378 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 93.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 93.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 93.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "ee62c1ff-66dd-4279-ac61-ec5f16168879")
+		)
+		(pin "12"
+			(uuid "0323ded3-bb1d-46c1-8942-0b57fd9c1478")
+		)
+		(pin "10"
+			(uuid "78c9fab7-9d78-4a1f-94ca-c179379b4600")
+		)
+		(pin "7"
+			(uuid "4b7db114-a925-48b5-8d98-c0aa5dbf3f35")
+		)
+		(pin "8"
+			(uuid "f969ae1b-7b37-45b4-ab02-38c500fbde9e")
+		)
+		(pin "5"
+			(uuid "0c80f35c-c2b4-479f-8c9a-98fb7c20ab40")
+		)
+		(pin "1"
+			(uuid "ae166da5-6b75-4c87-b7e6-651b78bf0cd4")
+		)
+		(pin "4"
+			(uuid "834e850c-6fc8-446c-bda8-9983a6c09a68")
+		)
+		(pin "3"
+			(uuid "62a16fad-63bf-4b04-80c1-1cc3736b9240")
+		)
+		(pin "6"
+			(uuid "cf6ad5d2-085b-4405-b01e-1c34482f2bef")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 127 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3807c195-3ea0-49b4-be30-ff7e886b5edb")
+		(property "Reference" "C2A1"
+			(at 129.54 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10pF"
+			(at 129.54 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 127 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 127 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C107172"
+			(at 127 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "df538244-44f9-4832-9167-b802d88ce14e")
+		)
+		(pin "1"
+			(uuid "36cd5a97-a018-44fb-aef8-af2bfe2feb63")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C2A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 93.98 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "437167ec-06b1-4b99-a326-0cade989cc2f")
+		(property "Reference" "L7"
+			(at 90.678 107.442 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "780nH"
+			(at 97.79 107.696 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 93.98 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 93.98 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf49bf6b-ded3-425e-9dd4-86b43389e7cf")
+		)
+		(pin "2"
+			(uuid "53291dff-1d42-4f30-b68f-1c3e3fa5565a")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 252.73 85.09 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4db725a1-ee53-4ae7-823d-05a2120628c3")
+		(property "Reference" "C6A2"
+			(at 252.73 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "82pF"
+			(at 252.476 86.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 252.73 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 252.73 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C513610"
+			(at 252.73 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c2d0f214-f124-41f4-b94c-f397f5a2eb1d")
+		)
+		(pin "1"
+			(uuid "20b78d7b-773d-4743-8b57-f29401a28bec")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C6A2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 246.38 130.81 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "520da5e9-1f49-41db-88a0-d4e1c98f295c")
+		(property "Reference" "C7A1"
+			(at 250.19 129.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220pF"
+			(at 246.126 132.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 246.38 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 246.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C107175"
+			(at 246.38 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d1a92659-8590-4c2f-8b22-5844ade34394")
+		)
+		(pin "1"
+			(uuid "a1f49436-ca55-4049-aa2f-bb2ea95a6f33")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C7A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 252.73 130.81 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56515a6d-1b3e-432f-ac88-30ce6332c30d")
+		(property "Reference" "C7A2"
+			(at 256.54 129.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220pF"
+			(at 252.476 132.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 252.73 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 252.73 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C107175"
+			(at 252.73 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "39e2abd8-6a08-446a-99a5-b8f49d9d7f1b")
+		)
+		(pin "1"
+			(uuid "9e13f5b5-0b04-4b0f-a2c2-c27613e84371")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C7A2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 224.79 80.01 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57362fef-8bd5-4abc-9f82-64dde87c50c4")
+		(property "Reference" "K15"
+			(at 233.426 61.976 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 235.204 64.262 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 224.79 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 224.79 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 224.79 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "784e5d55-35fb-4b31-b6b1-5d683e23f33c")
+		)
+		(pin "12"
+			(uuid "48116db8-8688-4c46-b3e5-017c0d6198d5")
+		)
+		(pin "10"
+			(uuid "1d10607a-73b4-4826-a575-2ce9c7e0aed1")
+		)
+		(pin "7"
+			(uuid "26987930-dc83-46fa-89c1-376758d02d20")
+		)
+		(pin "8"
+			(uuid "46595be9-6e56-4c3b-8f7a-63c76a71fa77")
+		)
+		(pin "5"
+			(uuid "6b2d3fd7-7f06-4b23-a20e-286fd557a193")
+		)
+		(pin "1"
+			(uuid "dd538521-6d87-4145-b79a-829a31000808")
+		)
+		(pin "4"
+			(uuid "a8eb4ed4-04f9-4a7e-8eb8-27cc61a779c3")
+		)
+		(pin "3"
+			(uuid "ad5f6c6f-c5ce-428b-bad9-9462c4015dbb")
+		)
+		(pin "6"
+			(uuid "274f0518-3e5e-40f7-b112-7c5d2b5ed0ae")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 129.54 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57b07729-5204-47fa-8f5d-9b76a0b71b75")
+		(property "Reference" "C4B1"
+			(at 125.476 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39pF"
+			(at 124.46 179.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 129.54 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 129.54 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C326958"
+			(at 129.54 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "716f3d12-caf7-4468-b82e-24b4a6e45738")
+		)
+		(pin "1"
+			(uuid "6a394adb-15b3-424b-b017-a8829edf271b")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C4B1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 93.98 85.09 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c2b8a57-e0ce-456d-bb5c-ff703e6625a1")
+		(property "Reference" "K6"
+			(at 102.362 65.024 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 103.632 66.548 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "577d53c2-95c1-4cf2-b91c-006672003f20")
+		)
+		(pin "12"
+			(uuid "2bf83893-b465-4f95-9875-ac89c037bd80")
+		)
+		(pin "10"
+			(uuid "f3908704-5361-47f0-badc-a7fb2bccde40")
+		)
+		(pin "7"
+			(uuid "ce44cfec-3a52-4471-8e19-aa27246688dd")
+		)
+		(pin "8"
+			(uuid "e6e88597-073d-431e-86a8-209ffa5db312")
+		)
+		(pin "5"
+			(uuid "c12774df-6720-4ad6-8d62-c9e1502d2fd3")
+		)
+		(pin "1"
+			(uuid "8f9ca1ca-290e-45f1-9fc0-9f9ed9035494")
+		)
+		(pin "4"
+			(uuid "4f7c67fc-6da1-4b51-a836-a82322efc619")
+		)
+		(pin "3"
+			(uuid "4ba3b4d0-aca7-4045-8493-b0664d834ad2")
+		)
+		(pin "6"
+			(uuid "4b4908d7-3239-45b4-80db-978f45b87b25")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 246.38 85.09 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c9051cf-bb6d-4927-bce1-f1ab4c8c68bc")
+		(property "Reference" "C6A1"
+			(at 246.38 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "82pF"
+			(at 246.126 86.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 246.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 246.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C513610"
+			(at 246.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b50b0e46-7da1-453b-bffa-47c7c4ee16f1")
+		)
+		(pin "1"
+			(uuid "14a5b260-818a-4ba2-af54-41768be8f4d4")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C6A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 224.79 34.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6448c0a2-2e6e-4e77-b204-4f8366387635")
+		(property "Reference" "K14"
+			(at 232.918 16.764 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 234.95 19.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 224.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 224.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 224.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "4e969835-4c05-45c0-abc0-1bc44b98fe19")
+		)
+		(pin "12"
+			(uuid "5a4e03e8-4592-478a-ba6b-d106be055432")
+		)
+		(pin "10"
+			(uuid "6442d2c9-c0a8-4f85-90d9-ca6d214c0022")
+		)
+		(pin "7"
+			(uuid "0b3ef9e3-7e09-4054-bcd5-d40692423d19")
+		)
+		(pin "8"
+			(uuid "c3200cad-4246-4867-9f84-17f3e4438087")
+		)
+		(pin "5"
+			(uuid "60ef3eb7-048f-4c3c-932e-a1da67aa149a")
+		)
+		(pin "1"
+			(uuid "78a04d1e-6de7-43e0-8ce1-44d2aa1e4254")
+		)
+		(pin "4"
+			(uuid "c00dcec4-c982-49a1-aed7-e4324324e2e6")
+		)
+		(pin "3"
+			(uuid "f089724f-9a52-42c8-81b0-98a0618b4865")
+		)
+		(pin "6"
+			(uuid "541974b7-ae4e-4446-9202-240377d3f749")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 247.65 39.37 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79c16f42-bbf1-48a1-9ce4-f6e04857fbf1")
+		(property "Reference" "C5A1"
+			(at 247.65 37.592 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "82pF"
+			(at 247.396 41.148 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 247.65 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 247.65 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C513610"
+			(at 247.65 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "acdbffc1-9c21-4010-b2bf-0f5bbc6468d6")
+		)
+		(pin "1"
+			(uuid "e934b1d5-99b8-411f-b45a-c2278ac1b5e7")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C5A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 48.26 195.58 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c8d307d-bb92-4fa0-94d5-e843ab4fff74")
+		(property "Reference" "L2"
+			(at 44.704 194.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200nH"
+			(at 51.562 194.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 48.26 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 48.26 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "143e9a9a-74cb-45aa-b1dd-d3eeed737b89")
+		)
+		(pin "2"
+			(uuid "4c6626f9-7941-429c-b24c-d4320635462d")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 50.8 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ed865c0-2272-41f8-a362-cd36e6828245")
+		(property "Reference" "L4"
+			(at 46.99 59.436 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "24nH"
+			(at 54.61 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 50.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 50.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d7b7611-009d-493c-b90a-47634b9217e9")
+		)
+		(pin "2"
+			(uuid "0271fe65-e493-47cb-90d2-292170b91e6e")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 135.89 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "800a91f3-9f02-450f-b878-07a6c71c1671")
+		(property "Reference" "C2"
+			(at 138.43 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10pF"
+			(at 138.43 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 135.89 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 135.89 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C107172"
+			(at 135.89 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ef8a622a-2356-4ec4-a150-28d99a2e7e00")
+		)
+		(pin "1"
+			(uuid "530a714b-8b91-4720-986e-c64611a2a7a5")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 93.98 154.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84d69f2b-35f5-4466-ad30-2fc0596fb3ce")
+		(property "Reference" "L8"
+			(at 91.44 152.908 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "400nH"
+			(at 97.79 153.162 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 93.98 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 93.98 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c1aa402-993e-458c-af11-cfb5c0827d52")
+		)
+		(pin "2"
+			(uuid "ed9fc08b-5c18-4c4b-9ae7-cc4dab88a779")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 135.89 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "992485cc-7676-48db-bb64-6d1cf511907b")
+		(property "Reference" "C3"
+			(at 138.43 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39pF"
+			(at 138.43 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 135.89 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 135.89 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C326958"
+			(at 135.89 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d5b3b75a-127b-41c2-84a5-eaf825d6e5e5")
+		)
+		(pin "1"
+			(uuid "059728d8-a94a-48e2-a903-28b79bba2b61")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 135.89 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3e5eb13-2a99-44b0-b23c-a701c5d9a58e")
+		(property "Reference" "#PWR012"
+			(at 246.38 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.412 136.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec68f95e-cba9-4055-a0a9-72daec161601")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 254 39.37 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a44e783a-84bc-4e88-891a-02a1a84ece52")
+		(property "Reference" "C5A2"
+			(at 254 37.592 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "82pF"
+			(at 253.746 41.148 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 254 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 254 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C513610"
+			(at 254 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "89e365ec-6e91-400c-9083-27ebef3d5f2d")
+		)
+		(pin "1"
+			(uuid "4a779ed1-8adb-4963-bdd2-2284eac81337")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C5A2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 262.89 130.81 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5779c4f-c7bb-4c4b-b377-66f9da109aae")
+		(property "Reference" "C7A3"
+			(at 266.7 129.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220pF"
+			(at 262.636 132.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 262.89 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 262.89 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C107175"
+			(at 262.89 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e575451b-0d14-4028-b0b9-deb07f9fa897")
+		)
+		(pin "1"
+			(uuid "e7aa81be-ffa1-40b8-8f34-d4022d6801a1")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C7A3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 189.23 72.39 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4b138ac-6d74-4ca4-af3a-902375968eaf")
+		(property "Reference" "K13"
+			(at 189.23 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 189.23 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 189.23 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 189.23 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 189.23 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "e0669b22-9eba-438d-8121-6319fece7410")
+		)
+		(pin "12"
+			(uuid "146e56fe-84af-4f8d-aa04-be5e7f3d1c78")
+		)
+		(pin "10"
+			(uuid "db93c684-3fa7-4c4b-abb2-41ff8e143710")
+		)
+		(pin "7"
+			(uuid "a1bbd6d8-d657-4eb7-98c9-cb4b8203302e")
+		)
+		(pin "8"
+			(uuid "76133517-868d-40ba-ba6c-1afa302519b0")
+		)
+		(pin "5"
+			(uuid "430a634a-f2d8-4bfb-995d-cae382ff3dec")
+		)
+		(pin "1"
+			(uuid "d62f1af7-6bfe-4e20-83e5-c38407a0a754")
+		)
+		(pin "4"
+			(uuid "6bccf0d0-e436-44d8-aa4e-af1c6d92a7a2")
+		)
+		(pin "3"
+			(uuid "57e64b19-c4ab-4d98-a895-be5d58dde043")
+		)
+		(pin "6"
+			(uuid "eb4eaf05-0b64-40e9-89fc-ef9a01ed31bd")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 135.89 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbf8ac7d-7563-4282-91a0-0afd1cf33bc6")
+		(property "Reference" "C4A1"
+			(at 132.08 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39pF"
+			(at 131.318 179.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 135.89 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 135.89 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C326958"
+			(at 135.89 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "09a7978d-d2cd-4aa8-ac5e-976268908533")
+		)
+		(pin "1"
+			(uuid "e7dea38a-ca6f-449c-bcdc-fcdc2586e7b8")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C4A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 48.26 172.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8fcf9bd-3378-4420-9ba7-67ccdc76e124")
+		(property "Reference" "K3"
+			(at 55.118 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 57.404 156.718 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 48.26 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 48.26 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 48.26 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "0be62f8d-74bc-4772-85bd-474f29b246ef")
+		)
+		(pin "12"
+			(uuid "6406546a-1db4-47b0-9319-9edcb8afd3d0")
+		)
+		(pin "10"
+			(uuid "4299cfb8-0d4c-4ed0-b446-cbfb6f51589c")
+		)
+		(pin "7"
+			(uuid "ddacd64c-6547-4fd8-838c-8c60bff9736a")
+		)
+		(pin "8"
+			(uuid "96b468b0-2441-4818-9e2b-7f9b4cf27b2f")
+		)
+		(pin "5"
+			(uuid "f14a0800-40b0-4c85-97fb-e9be91735928")
+		)
+		(pin "1"
+			(uuid "3a7276c5-1b7b-48c2-b81a-bdef760bbc41")
+		)
+		(pin "4"
+			(uuid "8aaf35ab-3bfc-4d33-b959-f1f5a52e911e")
+		)
+		(pin "3"
+			(uuid "49c2fb89-31a2-481c-891f-0b5c2a03f630")
+		)
+		(pin "6"
+			(uuid "8c78081e-9368-46d7-888f-3a483c56e587")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 152.4 82.55 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca51997e-1647-4406-ba09-59e1be9a22f0")
+		(property "Reference" "K10"
+			(at 159.512 64.262 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 162.052 66.294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 152.4 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 152.4 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 152.4 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "6d0c24d5-41a7-4266-8dff-15f4b86aa805")
+		)
+		(pin "12"
+			(uuid "d56d462f-5b93-4ee3-9052-70558bfd0a15")
+		)
+		(pin "10"
+			(uuid "0c1d2342-7147-4bc8-9267-5f54c638defc")
+		)
+		(pin "7"
+			(uuid "94946e88-7c3a-4739-adce-cacac91041eb")
+		)
+		(pin "8"
+			(uuid "162780aa-451e-4f0c-b83a-edcbc94a3ef9")
+		)
+		(pin "5"
+			(uuid "9dacdeed-173e-4af6-bed8-6e886e8cb087")
+		)
+		(pin "1"
+			(uuid "7bec449c-0a0d-493d-bbc0-91c621994e30")
+		)
+		(pin "4"
+			(uuid "159024b6-d84b-4a93-bc99-08d7213cf720")
+		)
+		(pin "3"
+			(uuid "8cf11370-14e7-437c-a02e-795de64e355e")
+		)
+		(pin "6"
+			(uuid "6bf605fd-885a-4047-9b2b-77a93dbe4e98")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 93.98 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf20504c-8ae4-40bb-8c4e-59efbdfae8e9")
+		(property "Reference" "K7"
+			(at 102.87 112.014 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 103.886 113.792 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 93.98 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 93.98 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 93.98 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "4f480487-f4fc-4ab2-9fa9-57acf0d9ebb3")
+		)
+		(pin "12"
+			(uuid "75f12236-3c5b-4f20-989e-e9e0b98de856")
+		)
+		(pin "10"
+			(uuid "b937b496-0ad2-44f2-9fa8-3f41e53d1217")
+		)
+		(pin "7"
+			(uuid "d72b270f-268c-4200-a9da-bc2fe0cd2226")
+		)
+		(pin "8"
+			(uuid "6f8b28c6-256c-4bd7-9aca-146f634f661d")
+		)
+		(pin "5"
+			(uuid "97c8a975-1754-4f68-ac0b-b43f6766797f")
+		)
+		(pin "1"
+			(uuid "b51ad2d7-3069-40a6-ab0f-c115fb8ed486")
+		)
+		(pin "4"
+			(uuid "5b73878f-9963-4051-a96a-7bb0a12c4520")
+		)
+		(pin "3"
+			(uuid "f93b6b9d-a437-4bad-aad6-a4876a73f99a")
+		)
+		(pin "6"
+			(uuid "3f815405-cf12-4e0a-939b-5f278cf7a92a")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 135.89 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d010b4d0-9cb7-4874-985d-217e2712384c")
+		(property "Reference" "#PWR09"
+			(at 135.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.858 138.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 135.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba2dad59-ee01-468b-882d-5a49ea551d38")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 48.26 152.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d33e3e37-0d7b-4133-93ce-cdb2b1f99167")
+		(property "Reference" "L1"
+			(at 44.45 150.876 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nH"
+			(at 51.308 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm"
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b1e6275-d925-44b6-ab6c-7bf048bef980")
+		)
+		(pin "2"
+			(uuid "a6793f73-cfb1-4d89-8939-3e6906022a72")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 93.98 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6032612-b869-4aea-9a0f-c6953e741def")
+		(property "Reference" "K5"
+			(at 101.6 21.844 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 103.886 24.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 93.98 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 93.98 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 93.98 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "aad9f6eb-0171-425c-9939-7ef08eb9a9e5")
+		)
+		(pin "12"
+			(uuid "2d804984-da20-418e-a127-9d21461af633")
+		)
+		(pin "10"
+			(uuid "15bd88e4-7b89-425d-b0ad-a7ceec94e875")
+		)
+		(pin "7"
+			(uuid "972077e9-a540-4d45-b8ac-26af5315d06e")
+		)
+		(pin "8"
+			(uuid "7735d8fe-4e1b-486a-b33e-84ebe3d16b01")
+		)
+		(pin "5"
+			(uuid "281e0699-e570-42ba-ad78-5d5d250e600c")
+		)
+		(pin "1"
+			(uuid "393b87c4-4569-43f7-bab2-d8921fb4bbc3")
+		)
+		(pin "4"
+			(uuid "c9c8b836-4097-43e6-bd3f-512c9b6bb2a6")
+		)
+		(pin "3"
+			(uuid "4f1c319d-36b1-416e-9e8a-f2fc724c206d")
+		)
+		(pin "6"
+			(uuid "9be1fdde-9c48-44af-9808-74415933c3f5")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 135.89 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9acc21d-7685-4ee5-96ed-901e6bb2ae78")
+		(property "Reference" "#PWR07"
+			(at 135.89 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.858 47.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 135.89 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0dae730e-90c8-4547-895a-57ec1a6860b8")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 259.08 85.09 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eeac7ac6-1b4d-43f5-bd4d-89d993fda604")
+		(property "Reference" "C6A3"
+			(at 259.08 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "82pF"
+			(at 258.826 86.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 259.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 259.08 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C513610"
+			(at 259.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3aba50e7-3cbd-431f-897a-29626bbc9b9f")
+		)
+		(pin "1"
+			(uuid "23c54827-d2db-469f-ad08-c863a38f967f")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "C6A3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 48.26 128.27 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef7f9044-cb86-4610-a485-c002b8509bb5")
+		(property "Reference" "K2"
+			(at 58.674 110.236 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 57.658 112.014 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 48.26 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 48.26 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 48.26 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "91f88fb5-3f27-42d8-af01-0330d6af501e")
+		)
+		(pin "12"
+			(uuid "2af4cd5f-972a-4ad4-80d0-c11b9a038740")
+		)
+		(pin "10"
+			(uuid "58cb4dea-7242-4037-b05b-9f6531741178")
+		)
+		(pin "7"
+			(uuid "fb09ea00-cfe9-4094-a4a7-90a96585de13")
+		)
+		(pin "8"
+			(uuid "39934c82-d625-488e-acfa-aa0e4727bf30")
+		)
+		(pin "5"
+			(uuid "c2005e50-3006-4552-8b2d-5a23380aefb2")
+		)
+		(pin "1"
+			(uuid "d7fb8cc0-18f5-44ed-82ec-e89cf331d85a")
+		)
+		(pin "4"
+			(uuid "39f93cbd-da51-4c8b-8124-ab2520a623ca")
+		)
+		(pin "3"
+			(uuid "d942b27f-ca2c-4f2a-90e7-3e5bfc6a22cb")
+		)
+		(pin "6"
+			(uuid "ca5f41e5-0131-4ecf-a3e9-718c804c0f58")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 152.4 172.72 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1d41a0c-1527-4b3a-abbf-93bf592ca777")
+		(property "Reference" "K12"
+			(at 160.274 154.686 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 162.56 156.718 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "34a0a8a3-c5ff-46e8-9a03-e897c56e0979")
+		)
+		(pin "12"
+			(uuid "f7c7b86c-50c8-4b91-9dd4-198c8962d099")
+		)
+		(pin "10"
+			(uuid "1117385e-4df0-4b83-a509-793fef48e6ca")
+		)
+		(pin "7"
+			(uuid "136cb11f-2b25-40fe-aabf-5db5715ad917")
+		)
+		(pin "8"
+			(uuid "c6a53d00-f81a-44af-b138-07df8ede9d93")
+		)
+		(pin "5"
+			(uuid "74091cac-f09a-4572-a0fd-8c9de2f8ac1a")
+		)
+		(pin "1"
+			(uuid "98fa28aa-6962-487b-87bc-d7cceac8a5b3")
+		)
+		(pin "4"
+			(uuid "400dd510-1078-4057-85d5-a8e8a6ce2404")
+		)
+		(pin "3"
+			(uuid "4b97523e-19fc-45e6-8aec-1f7042987be6")
+		)
+		(pin "6"
+			(uuid "f37b0cf5-ee43-42e4-8a55-ad30844607f6")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:G6SK-2")
+		(at 50.8 36.83 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f46a621e-44b5-4403-9210-2632f7fcc21e")
+		(property "Reference" "K4"
+			(at 59.436 18.034 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G6SK-2"
+			(at 61.468 20.574 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6SK-2"
+			(at 50.8 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6s.pdf"
+			(at 50.8 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Compact, Industry-Standard 2-pole relay, designed to switch 2A Signal Loads, Double-winding Latching"
+			(at 50.8 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "d4f818c0-8c28-414b-80ae-2ae7c337a46a")
+		)
+		(pin "12"
+			(uuid "bb8050bc-c950-420b-97db-9ce8bcb9783f")
+		)
+		(pin "10"
+			(uuid "b2b06969-0fce-40ac-b227-159d9828f343")
+		)
+		(pin "7"
+			(uuid "06ffe6a8-5f8c-4ecf-9124-7d7785a65154")
+		)
+		(pin "8"
+			(uuid "f13e8ba1-7f64-4164-8b5d-d55fa32d0082")
+		)
+		(pin "5"
+			(uuid "9e9f5787-9be5-4f86-8370-0f8d6782618e")
+		)
+		(pin "1"
+			(uuid "71903679-077b-4e1c-a438-8a1fab4d8c65")
+		)
+		(pin "4"
+			(uuid "7bdcc648-6130-40c4-bd1e-0eebbfb152ee")
+		)
+		(pin "3"
+			(uuid "b51802fa-55a7-4d81-83ac-c1a3a6178c80")
+		)
+		(pin "6"
+			(uuid "a014ff0e-779e-4a2b-a4c8-39caee3835c9")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "K4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 135.89 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5cb97ee-adb4-4215-8743-d2d5b3ce0d9f")
+		(property "Reference" "#PWR08"
+			(at 135.89 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.858 93.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 135.89 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4607fb8-53c3-4d5c-81b6-f0f20002d941")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 90.17 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdf48d97-e7c7-40e8-847e-aad17da9b252")
+		(property "Reference" "#PWR011"
+			(at 246.38 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.412 90.678 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "321eb82e-9ff1-4f2c-8873-de76aeda7771")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
