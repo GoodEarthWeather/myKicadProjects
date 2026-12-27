@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/david/Documents/kicad_projects/myKicadProjects/N7WMN_QRP5A/antenna_tuner/antenna_tuner.kicad_sch")
-		(date "2026-12-26T13:02:55")
+		(date "2026-12-26T14:54:21")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -3321,7 +3321,7 @@
 		(comp
 			(ref "C76")
 			(value "100uF")
-			(footprint "Capacitor_SMD:C_Elec_6.3x5.8")
+			(footprint "Capacitor_SMD:CP_Elec_6.3x5.8")
 			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1240.pdf")
 			(description "capacitor, small US symbol")
 			(fields
@@ -3342,7 +3342,7 @@
 					(name "Sim.Pins")
 				)
 				(field
-					(name "Footprint") "Capacitor_SMD:C_Elec_6.3x5.8")
+					(name "Footprint") "Capacitor_SMD:CP_Elec_6.3x5.8")
 				(field
 					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1240.pdf")
 				(field
@@ -10993,12 +10993,12 @@
 		)
 		(comp
 			(ref "C6A1")
-			(value "220pF")
+			(value "82pF")
 			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "JLCPCB") "C107175")
+					(name "JLCPCB") "C513610")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
@@ -11014,7 +11014,7 @@
 			)
 			(property
 				(name "JLCPCB")
-				(value "C107175")
+				(value "C513610")
 			)
 			(property
 				(name "Sheetname")
@@ -11036,7 +11036,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "95e760a3-5b7d-4148-8ff1-1c3eed6c5a16")
+			(tstamps "5c9051cf-bb6d-4927-bce1-f1ab4c8c68bc")
 			(units
 				(unit
 					(name "A")
@@ -11053,12 +11053,12 @@
 		)
 		(comp
 			(ref "C6A2")
-			(value "100pF")
+			(value "82pF")
 			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "JLCPCB") "C107173")
+					(name "JLCPCB") "C513610")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
@@ -11074,7 +11074,7 @@
 			)
 			(property
 				(name "JLCPCB")
-				(value "C107173")
+				(value "C513610")
 			)
 			(property
 				(name "Sheetname")
@@ -11096,7 +11096,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "6ab5b8a5-5f24-4e57-8717-fdc16050f733")
+			(tstamps "4db725a1-ee53-4ae7-823d-05a2120628c3")
 			(units
 				(unit
 					(name "A")
@@ -11113,12 +11113,12 @@
 		)
 		(comp
 			(ref "C6A3")
-			(value "10pF")
+			(value "82pF")
 			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "JLCPCB") "C107172")
+					(name "JLCPCB") "C513610")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
@@ -11134,7 +11134,7 @@
 			)
 			(property
 				(name "JLCPCB")
-				(value "C107172")
+				(value "C513610")
 			)
 			(property
 				(name "Sheetname")
@@ -11156,7 +11156,67 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "1fed7253-8fb1-48f7-9a8f-4982247ca874")
+			(tstamps "eeac7ac6-1b4d-43f5-bd4d-89d993fda604")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6A4")
+			(value "82pF")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "JLCPCB") "C513610")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "JLCPCB")
+				(value "C513610")
+			)
+			(property
+				(name "Sheetname")
+				(value "relays")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relays.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/relays/")
+				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
+			)
+			(tstamps "22605e38-fed0-478c-aa1e-e117de493e51")
 			(units
 				(unit
 					(name "A")
@@ -11390,7 +11450,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "074aeee6-658c-40a4-844d-4db06af495ab")
+			(tstamps "f46a621e-44b5-4403-9210-2632f7fcc21e")
 			(units
 				(unit
 					(name "A")
@@ -11468,7 +11528,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "ef7f9044-cb86-4610-a485-c002b8509bb5")
+			(tstamps "074aeee6-658c-40a4-844d-4db06af495ab")
 			(units
 				(unit
 					(name "A")
@@ -11546,7 +11606,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "c8fcf9bd-3378-4420-9ba7-67ccdc76e124")
+			(tstamps "ef7f9044-cb86-4610-a485-c002b8509bb5")
 			(units
 				(unit
 					(name "A")
@@ -11624,7 +11684,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "f46a621e-44b5-4403-9210-2632f7fcc21e")
+			(tstamps "c8fcf9bd-3378-4420-9ba7-67ccdc76e124")
 			(units
 				(unit
 					(name "A")
@@ -11702,7 +11762,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "d6032612-b869-4aea-9a0f-c6953e741def")
+			(tstamps "28e2d569-b8ea-4836-b0f7-4971914bb55b")
 			(units
 				(unit
 					(name "A")
@@ -11780,7 +11840,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "5c2b8a57-e0ce-456d-bb5c-ff703e6625a1")
+			(tstamps "cf20504c-8ae4-40bb-8c4e-59efbdfae8e9")
 			(units
 				(unit
 					(name "A")
@@ -11858,7 +11918,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "cf20504c-8ae4-40bb-8c4e-59efbdfae8e9")
+			(tstamps "5c2b8a57-e0ce-456d-bb5c-ff703e6625a1")
 			(units
 				(unit
 					(name "A")
@@ -11936,7 +11996,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "28e2d569-b8ea-4836-b0f7-4971914bb55b")
+			(tstamps "d6032612-b869-4aea-9a0f-c6953e741def")
 			(units
 				(unit
 					(name "A")
@@ -12326,7 +12386,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "b4b138ac-6d74-4ca4-af3a-902375968eaf")
+			(tstamps "6448c0a2-2e6e-4e77-b204-4f8366387635")
 			(units
 				(unit
 					(name "A")
@@ -12404,7 +12464,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "6448c0a2-2e6e-4e77-b204-4f8366387635")
+			(tstamps "57362fef-8bd5-4abc-9f82-64dde87c50c4")
 			(units
 				(unit
 					(name "A")
@@ -12482,7 +12542,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "57362fef-8bd5-4abc-9f82-64dde87c50c4")
+			(tstamps "1b522c13-4dac-4604-8e7a-db5e20fde344")
 			(units
 				(unit
 					(name "A")
@@ -12560,7 +12620,7 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "1b522c13-4dac-4604-8e7a-db5e20fde344")
+			(tstamps "b4b138ac-6d74-4ca4-af3a-902375968eaf")
 			(units
 				(unit
 					(name "A")
@@ -12601,168 +12661,6 @@
 		)
 		(comp
 			(ref "L1")
-			(value "100nH")
-			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-			(description "Inductor")
-			(fields
-				(field
-					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Inductor")
-			)
-			(libsource
-				(lib "Device")
-				(part "L")
-				(description "Inductor")
-			)
-			(property
-				(name "Sheetname")
-				(value "relays")
-			)
-			(property
-				(name "Sheetfile")
-				(value "relays.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "inductor choke coil reactor magnetic")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Choke_* *Coil* Inductor_* L_*")
-			)
-			(sheetpath
-				(names "/relays/")
-				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
-			)
-			(tstamps "d33e3e37-0d7b-4133-93ce-cdb2b1f99167")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "L2")
-			(value "200nH")
-			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-			(description "Inductor")
-			(fields
-				(field
-					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Inductor")
-			)
-			(libsource
-				(lib "Device")
-				(part "L")
-				(description "Inductor")
-			)
-			(property
-				(name "Sheetname")
-				(value "relays")
-			)
-			(property
-				(name "Sheetfile")
-				(value "relays.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "inductor choke coil reactor magnetic")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Choke_* *Coil* Inductor_* L_*")
-			)
-			(sheetpath
-				(names "/relays/")
-				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
-			)
-			(tstamps "7c8d307d-bb92-4fa0-94d5-e843ab4fff74")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "L3")
-			(value "48nH")
-			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-			(description "Inductor")
-			(fields
-				(field
-					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Inductor")
-			)
-			(libsource
-				(lib "Device")
-				(part "L")
-				(description "Inductor")
-			)
-			(property
-				(name "Sheetname")
-				(value "relays")
-			)
-			(property
-				(name "Sheetfile")
-				(value "relays.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "inductor choke coil reactor magnetic")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Choke_* *Coil* Inductor_* L_*")
-			)
-			(sheetpath
-				(names "/relays/")
-				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
-			)
-			(tstamps "17609ea8-c644-4f13-a3ca-4d2c392dbb2b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "L4")
 			(value "24nH")
 			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
 			(description "Inductor")
@@ -12816,8 +12714,8 @@
 			)
 		)
 		(comp
-			(ref "L5")
-			(value "3.1uH")
+			(ref "L2")
+			(value "48nH")
 			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
 			(description "Inductor")
 			(fields
@@ -12854,7 +12752,169 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "0b89cc02-ebcc-4c89-bf8a-bfff26deb2d2")
+			(tstamps "17609ea8-c644-4f13-a3ca-4d2c392dbb2b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L3")
+			(value "100nH")
+			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Sheetname")
+				(value "relays")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relays.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/relays/")
+				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
+			)
+			(tstamps "d33e3e37-0d7b-4133-93ce-cdb2b1f99167")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L4")
+			(value "200nH")
+			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Sheetname")
+				(value "relays")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relays.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/relays/")
+				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
+			)
+			(tstamps "7c8d307d-bb92-4fa0-94d5-e843ab4fff74")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L5")
+			(value "400nH")
+			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Sheetname")
+				(value "relays")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relays.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/relays/")
+				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
+			)
+			(tstamps "84d69f2b-35f5-4466-ad30-2fc0596fb3ce")
 			(units
 				(unit
 					(name "A")
@@ -12871,60 +12931,6 @@
 		)
 		(comp
 			(ref "L6")
-			(value "1.6uH")
-			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-			(description "Inductor")
-			(fields
-				(field
-					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Inductor")
-			)
-			(libsource
-				(lib "Device")
-				(part "L")
-				(description "Inductor")
-			)
-			(property
-				(name "Sheetname")
-				(value "relays")
-			)
-			(property
-				(name "Sheetfile")
-				(value "relays.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "inductor choke coil reactor magnetic")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Choke_* *Coil* Inductor_* L_*")
-			)
-			(sheetpath
-				(names "/relays/")
-				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
-			)
-			(tstamps "21b530c1-f849-4e73-9448-ad07e6f84d51")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "L7")
 			(value "780nH")
 			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
 			(description "Inductor")
@@ -12978,8 +12984,8 @@
 			)
 		)
 		(comp
-			(ref "L8")
-			(value "400nH")
+			(ref "L7")
+			(value "1.6uH")
 			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
 			(description "Inductor")
 			(fields
@@ -13016,7 +13022,61 @@
 				(names "/relays/")
 				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
 			)
-			(tstamps "84d69f2b-35f5-4466-ad30-2fc0596fb3ce")
+			(tstamps "21b530c1-f849-4e73-9448-ad07e6f84d51")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L8")
+			(value "3.1uH")
+			(footprint "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Footprint") "Inductor_THT:L_Toroid_Vertical_L13.0mm_W6.5mm_P5.60mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Sheetname")
+				(value "relays")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relays.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/relays/")
+				(tstamps "/f28b78e6-d841-4581-9fb3-8a5b12c7ede9/")
+			)
+			(tstamps "0b89cc02-ebcc-4c89-bf8a-bfff26deb2d2")
 			(units
 				(unit
 					(name "A")
@@ -14328,27 +14388,27 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "K13")
-				(pin "5")
-				(pintype "passive")
-			)
-			(node
-				(ref "K13")
-				(pin "8")
-				(pintype "passive")
-			)
-			(node
-				(ref "K4")
+				(ref "K1")
 				(pin "4")
 				(pintype "passive")
 			)
 			(node
-				(ref "K4")
+				(ref "K1")
 				(pin "9")
 				(pintype "passive")
 			)
 			(node
-				(ref "L4")
+				(ref "K16")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K16")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
 				(pin "2")
 				(pinfunction "2_2")
 				(pintype "passive")
@@ -14371,27 +14431,27 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "K13")
+				(ref "K16")
 				(pin "10")
 				(pintype "passive")
 			)
 			(node
-				(ref "K13")
+				(ref "K16")
 				(pin "3")
 				(pintype "passive")
 			)
 			(node
-				(ref "K5")
+				(ref "K8")
 				(pin "10")
 				(pintype "passive")
 			)
 			(node
-				(ref "K5")
+				(ref "K8")
 				(pin "3")
 				(pintype "passive")
 			)
 			(node
-				(ref "L5")
+				(ref "L8")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
@@ -14412,7 +14472,7 @@
 			(name "/relays/k1Reset")
 			(class "Default")
 			(node
-				(ref "K4")
+				(ref "K1")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14428,7 +14488,7 @@
 			(name "/relays/k1Set")
 			(class "Default")
 			(node
-				(ref "K4")
+				(ref "K1")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14444,7 +14504,7 @@
 			(name "/relays/k2Reset")
 			(class "Default")
 			(node
-				(ref "K1")
+				(ref "K2")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14460,7 +14520,7 @@
 			(name "/relays/k2Set")
 			(class "Default")
 			(node
-				(ref "K1")
+				(ref "K2")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14476,7 +14536,7 @@
 			(name "/relays/k3Reset")
 			(class "Default")
 			(node
-				(ref "K2")
+				(ref "K3")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14492,7 +14552,7 @@
 			(name "/relays/k3Set")
 			(class "Default")
 			(node
-				(ref "K2")
+				(ref "K3")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14508,7 +14568,7 @@
 			(name "/relays/k4Reset")
 			(class "Default")
 			(node
-				(ref "K3")
+				(ref "K4")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14524,7 +14584,7 @@
 			(name "/relays/k4Set")
 			(class "Default")
 			(node
-				(ref "K3")
+				(ref "K4")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14540,7 +14600,7 @@
 			(name "/relays/k5Reset")
 			(class "Default")
 			(node
-				(ref "K8")
+				(ref "K5")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14556,7 +14616,7 @@
 			(name "/relays/k5Set")
 			(class "Default")
 			(node
-				(ref "K8")
+				(ref "K5")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14572,7 +14632,7 @@
 			(name "/relays/k6Reset")
 			(class "Default")
 			(node
-				(ref "K7")
+				(ref "K6")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14588,7 +14648,7 @@
 			(name "/relays/k6Set")
 			(class "Default")
 			(node
-				(ref "K7")
+				(ref "K6")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14604,7 +14664,7 @@
 			(name "/relays/k7Reset")
 			(class "Default")
 			(node
-				(ref "K6")
+				(ref "K7")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14620,7 +14680,7 @@
 			(name "/relays/k7Set")
 			(class "Default")
 			(node
-				(ref "K6")
+				(ref "K7")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14636,7 +14696,7 @@
 			(name "/relays/k8Reset")
 			(class "Default")
 			(node
-				(ref "K5")
+				(ref "K8")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14652,7 +14712,7 @@
 			(name "/relays/k8Set")
 			(class "Default")
 			(node
-				(ref "K5")
+				(ref "K8")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14796,7 +14856,7 @@
 			(name "/relays/k13Reset")
 			(class "Default")
 			(node
-				(ref "K14")
+				(ref "K13")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14812,7 +14872,7 @@
 			(name "/relays/k13Set")
 			(class "Default")
 			(node
-				(ref "K14")
+				(ref "K13")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14828,7 +14888,7 @@
 			(name "/relays/k14Reset")
 			(class "Default")
 			(node
-				(ref "K15")
+				(ref "K14")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14844,7 +14904,7 @@
 			(name "/relays/k14Set")
 			(class "Default")
 			(node
-				(ref "K15")
+				(ref "K14")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14860,7 +14920,7 @@
 			(name "/relays/k15Reset")
 			(class "Default")
 			(node
-				(ref "K16")
+				(ref "K15")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14876,7 +14936,7 @@
 			(name "/relays/k15Set")
 			(class "Default")
 			(node
-				(ref "K16")
+				(ref "K15")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -14892,7 +14952,7 @@
 			(name "/relays/k16Reset")
 			(class "Default")
 			(node
-				(ref "K13")
+				(ref "K16")
 				(pin "7")
 				(pintype "passive")
 			)
@@ -14908,7 +14968,7 @@
 			(name "/relays/k16Set")
 			(class "Default")
 			(node
-				(ref "K13")
+				(ref "K16")
 				(pin "12")
 				(pintype "passive")
 			)
@@ -15132,6 +15192,11 @@
 			)
 			(node
 				(ref "C6A3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6A4")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -15509,12 +15574,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "K14")
+				(ref "K13")
 				(pin "5")
 				(pintype "passive")
 			)
 			(node
-				(ref "K14")
+				(ref "K13")
 				(pin "8")
 				(pintype "passive")
 			)
@@ -15539,12 +15604,17 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "K15")
+				(ref "C6A4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K14")
 				(pin "5")
 				(pintype "passive")
 			)
 			(node
-				(ref "K15")
+				(ref "K14")
 				(pin "8")
 				(pintype "passive")
 			)
@@ -15569,55 +15639,18 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "K16")
+				(ref "K15")
 				(pin "5")
 				(pintype "passive")
 			)
 			(node
-				(ref "K16")
+				(ref "K15")
 				(pin "8")
 				(pintype "passive")
 			)
 		)
 		(net
 			(code "47")
-			(name "Net-(K1-Pad4)")
-			(class "Default")
-			(node
-				(ref "K1")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K1")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K4")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K4")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "L3")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "L4")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "48")
 			(name "Net-(K1-Pad10)")
 			(class "Default")
 			(node
@@ -15642,19 +15675,19 @@
 			)
 			(node
 				(ref "L1")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "L3")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
 			)
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
 		)
 		(net
-			(code "49")
+			(code "48")
 			(name "Net-(K2-Pad10)")
 			(class "Default")
 			(node
@@ -15678,20 +15711,20 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "L1")
+				(ref "L2")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "L2")
+				(ref "L3")
 				(pin "2")
 				(pinfunction "2_2")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "50")
+			(code "49")
 			(name "Net-(K3-Pad10)")
 			(class "Default")
 			(node
@@ -15705,23 +15738,60 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "K8")
+				(ref "K4")
 				(pin "4")
 				(pintype "passive")
 			)
 			(node
-				(ref "K8")
+				(ref "K4")
 				(pin "9")
 				(pintype "passive")
 			)
 			(node
-				(ref "L2")
+				(ref "L3")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "L8")
+				(ref "L4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(K4-Pad10)")
+			(class "Default")
+			(node
+				(ref "K4")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K5")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K5")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L5")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
@@ -15729,26 +15799,26 @@
 		)
 		(net
 			(code "51")
-			(name "Net-(K5-Pad4)")
+			(name "Net-(K5-Pad10)")
 			(class "Default")
 			(node
 				(ref "K5")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K5")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K6")
 				(pin "10")
 				(pintype "passive")
 			)
 			(node
-				(ref "K6")
+				(ref "K5")
 				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K6")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K6")
+				(pin "9")
 				(pintype "passive")
 			)
 			(node
@@ -15766,26 +15836,26 @@
 		)
 		(net
 			(code "52")
-			(name "Net-(K6-Pad4)")
+			(name "Net-(K6-Pad10)")
 			(class "Default")
 			(node
 				(ref "K6")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K6")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K7")
 				(pin "10")
 				(pintype "passive")
 			)
 			(node
-				(ref "K7")
+				(ref "K6")
 				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K7")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K7")
+				(pin "9")
 				(pintype "passive")
 			)
 			(node
@@ -15803,26 +15873,26 @@
 		)
 		(net
 			(code "53")
-			(name "Net-(K7-Pad4)")
+			(name "Net-(K7-Pad10)")
 			(class "Default")
 			(node
 				(ref "K7")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K7")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K8")
 				(pin "10")
 				(pintype "passive")
 			)
 			(node
-				(ref "K8")
+				(ref "K7")
 				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K8")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K8")
+				(pin "9")
 				(pintype "passive")
 			)
 			(node
@@ -17039,6 +17109,26 @@
 		)
 		(net
 			(code "124")
+			(name "unconnected-(K13-Pad3)")
+			(class "Default")
+			(node
+				(ref "K13")
+				(pin "3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "125")
+			(name "unconnected-(K13-Pad10)")
+			(class "Default")
+			(node
+				(ref "K13")
+				(pin "10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "126")
 			(name "unconnected-(K14-Pad3)")
 			(class "Default")
 			(node
@@ -17048,7 +17138,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "127")
 			(name "unconnected-(K14-Pad10)")
 			(class "Default")
 			(node
@@ -17058,7 +17148,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "128")
 			(name "unconnected-(K15-Pad3)")
 			(class "Default")
 			(node
@@ -17068,31 +17158,11 @@
 			)
 		)
 		(net
-			(code "127")
+			(code "129")
 			(name "unconnected-(K15-Pad10)")
 			(class "Default")
 			(node
 				(ref "K15")
-				(pin "10")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "128")
-			(name "unconnected-(K16-Pad3)")
-			(class "Default")
-			(node
-				(ref "K16")
-				(pin "3")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "129")
-			(name "unconnected-(K16-Pad10)")
-			(class "Default")
-			(node
-				(ref "K16")
 				(pin "10")
 				(pintype "passive")
 			)

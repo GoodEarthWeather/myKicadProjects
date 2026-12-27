@@ -19173,7 +19173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_Elec_6.3x5.8"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 254 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -19262,6 +19262,17 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 254 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
 			(at 254 113.03 0)
 			(hide yes)
 			(show_name no)

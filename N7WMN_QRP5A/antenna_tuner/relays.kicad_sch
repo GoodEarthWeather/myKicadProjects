@@ -1291,6 +1291,12 @@
 		(uuid "3da0c976-7926-40fa-8307-eb00e4eb5d65")
 	)
 	(junction
+		(at 175.26 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e85b16c-ba4b-4407-bed4-17cbf5dc4b82")
+	)
+	(junction
 		(at 247.65 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1481,12 +1487,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac8792a8-13a7-4f31-89ea-7f59856c7c44")
-	)
-	(junction
-		(at 175.26 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad88c8f6-6393-4532-a82c-69b39308923c")
 	)
 	(junction
 		(at 246.38 125.73)
@@ -1716,15 +1716,161 @@
 		(color 0 0 0 0)
 		(uuid "fdeb2c50-5c63-48ed-8442-47eac656c2c5")
 	)
-	(wire
-		(pts
-			(xy 160.02 34.29) (xy 175.26 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00814bae-d43c-4d42-8197-165b1273046b")
+	(no_connect
+		(at 43.18 36.83)
+		(uuid "01b8f106-f30a-4a45-8628-95b242d2330d")
+	)
+	(no_connect
+		(at 55.88 92.71)
+		(uuid "02d6708c-42fe-41c8-88e2-fc55c83e7f4f")
+	)
+	(no_connect
+		(at 144.78 77.47)
+		(uuid "0ebab463-b1e6-4550-abcb-839c2304425b")
+	)
+	(no_connect
+		(at 144.78 177.8)
+		(uuid "2109fef0-0cab-4610-82c6-785551ce1825")
+	)
+	(no_connect
+		(at 101.6 74.93)
+		(uuid "21cf50e4-e8e9-43ae-a24c-8a07ebbb9a1a")
+	)
+	(no_connect
+		(at 232.41 29.21)
+		(uuid "2e9fe8ce-1a89-49dd-9830-ff80f3dbca89")
+	)
+	(no_connect
+		(at 144.78 87.63)
+		(uuid "30b57ee5-1824-4700-8afa-dcb32becac13")
+	)
+	(no_connect
+		(at 86.36 31.75)
+		(uuid "35638559-b655-4a5e-b896-e44c062afd63")
+	)
+	(no_connect
+		(at 144.78 182.88)
+		(uuid "3601ff25-0264-451c-8048-d9cffe68157f")
+	)
+	(no_connect
+		(at 232.41 39.37)
+		(uuid "3e7431f7-f0bb-4574-941c-aff045c082d3")
+	)
+	(no_connect
+		(at 40.64 128.27)
+		(uuid "4c115696-35ce-4ffa-b5f5-8eb4b705efff")
+	)
+	(no_connect
+		(at 160.02 135.89)
+		(uuid "4f5b07f2-0093-4fd0-917b-5f353698193e")
+	)
+	(no_connect
+		(at 55.88 82.55)
+		(uuid "502b5ccc-2f7e-47b1-b8db-bcfa468c1f63")
+	)
+	(no_connect
+		(at 232.41 85.09)
+		(uuid "51d28f6a-1349-497d-906f-5196a49cd8a3")
+	)
+	(no_connect
+		(at 144.78 133.35)
+		(uuid "5cb2a36e-9f7e-40b0-927f-2b27ffad9161")
+	)
+	(no_connect
+		(at 40.64 138.43)
+		(uuid "5e22b049-8935-4a23-8983-a30242c956c7")
+	)
+	(no_connect
+		(at 144.78 92.71)
+		(uuid "5e78b905-4a7f-4103-b8bd-f0d68b110b11")
+	)
+	(no_connect
+		(at 160.02 44.45)
+		(uuid "638f9c2f-acbe-4fc0-b552-336636b4cdca")
+	)
+	(no_connect
+		(at 101.6 85.09)
+		(uuid "6bc92b1e-d8c1-4591-ae4c-b2056399e358")
+	)
+	(no_connect
+		(at 144.78 138.43)
+		(uuid "6c589c2a-1332-431b-b93a-4749251de7ea")
+	)
+	(no_connect
+		(at 144.78 41.91)
+		(uuid "6dc4cd8f-1495-4230-a1d1-42492888b458")
+	)
+	(no_connect
+		(at 232.41 130.81)
+		(uuid "6e2ee5a4-daee-45f0-9d70-9ee4256deb86")
+	)
+	(no_connect
+		(at 86.36 132.08)
+		(uuid "804f3d7d-a671-449d-9242-95d5c50f4043")
+	)
+	(no_connect
+		(at 86.36 121.92)
+		(uuid "868dc049-3c10-45a9-b8a8-e322061f2d44")
+	)
+	(no_connect
+		(at 144.78 36.83)
+		(uuid "887c8469-0d61-4e79-b650-d4ab3c99db1c")
+	)
+	(no_connect
+		(at 86.36 41.91)
+		(uuid "9c09f437-176c-4b92-b6fe-4c19bf234958")
+	)
+	(no_connect
+		(at 144.78 167.64)
+		(uuid "a2ea5c55-dc59-48da-b751-13f55e753101")
+	)
+	(no_connect
+		(at 55.88 182.88)
+		(uuid "a43e0f1f-0099-4659-8303-ac9b22264720")
+	)
+	(no_connect
+		(at 101.6 177.8)
+		(uuid "b2c6f00e-77e1-4c0e-b417-8685b4d4e214")
+	)
+	(no_connect
+		(at 43.18 46.99)
+		(uuid "c5312222-9bc1-4225-85cd-52ee964a5401")
+	)
+	(no_connect
+		(at 144.78 123.19)
+		(uuid "c832542a-5a0f-4fee-a825-df47662167bb")
+	)
+	(no_connect
+		(at 160.02 90.17)
+		(uuid "c8954f98-0116-4329-ac54-87c36cc817f7")
+	)
+	(no_connect
+		(at 160.02 180.34)
+		(uuid "c96a5625-d5e5-4a04-ae80-af73555652be")
+	)
+	(no_connect
+		(at 160.02 34.29)
+		(uuid "d10cb870-ed8a-4f19-8908-497c54bc69b6")
+	)
+	(no_connect
+		(at 101.6 167.64)
+		(uuid "d7082433-4eed-4891-b503-e57df352520b")
+	)
+	(no_connect
+		(at 55.88 172.72)
+		(uuid "e74e8b3e-7c1c-4441-9145-f6987927a823")
+	)
+	(no_connect
+		(at 144.78 31.75)
+		(uuid "f0501792-5a7f-476a-973e-9ea145ded125")
+	)
+	(no_connect
+		(at 232.41 120.65)
+		(uuid "f1f8923e-4aca-4bb9-8edb-35394f2d195e")
+	)
+	(no_connect
+		(at 232.41 74.93)
+		(uuid "f2b0f410-069a-41c4-94ec-829692287006")
 	)
 	(wire
 		(pts
@@ -2348,6 +2494,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 46.99) (xy 140.97 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34bf6c29-853c-46ee-99b7-3ee749fcf2a1")
+	)
+	(wire
+		(pts
 			(xy 163.83 115.57) (xy 160.02 115.57)
 		)
 		(stroke
@@ -2445,16 +2601,6 @@
 			(type default)
 		)
 		(uuid "3c5eb4f2-a184-4149-9b46-9236ab5f80b1")
-	)
-	(wire
-		(pts
-			(xy 175.26 31.75) (xy 175.26 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d95615c-8e9b-42c3-b11d-f4165e4a97f7")
 	)
 	(wire
 		(pts
@@ -3148,6 +3294,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 46.99) (xy 140.97 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c9be7f2-64b5-4d99-aae0-0c078f7352ce")
+	)
+	(wire
+		(pts
 			(xy 27.94 160.02) (xy 40.64 160.02)
 		)
 		(stroke
@@ -3258,6 +3414,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 44.45) (xy 175.26 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7da133dd-156c-44b6-9180-cc6c58123175")
+	)
+	(wire
+		(pts
 			(xy 213.36 41.91) (xy 213.36 31.75)
 		)
 		(stroke
@@ -3285,16 +3451,6 @@
 			(type default)
 		)
 		(uuid "7f7bd2ee-6e2c-48f0-bc30-75ded3377808")
-	)
-	(wire
-		(pts
-			(xy 135.89 36.83) (xy 144.78 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fb6b902-fbf7-4172-9861-e9cf4f0deab8")
 	)
 	(wire
 		(pts
@@ -3408,6 +3564,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 36.83) (xy 135.89 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af73a0a-a6f1-4a40-b83b-9b8cd7b3705f")
+	)
+	(wire
+		(pts
 			(xy 101.6 44.45) (xy 107.95 44.45)
 		)
 		(stroke
@@ -3465,6 +3631,16 @@
 			(type default)
 		)
 		(uuid "8ddb9bde-0084-4daa-9844-ced95e5411fc")
+	)
+	(wire
+		(pts
+			(xy 175.26 44.45) (xy 175.26 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e0cbab9-3872-42c5-a2a5-3e5f192b902b")
 	)
 	(wire
 		(pts
@@ -4028,7 +4204,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 34.29) (xy 175.26 80.01)
+			(xy 175.26 31.75) (xy 175.26 44.45)
 		)
 		(stroke
 			(width 0)
@@ -5137,7 +5313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "074aeee6-658c-40a4-844d-4db06af495ab")
-		(property "Reference" "K1"
+		(property "Reference" "K2"
 			(at 55.88 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5224,7 +5400,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K1")
+					(reference "K2")
 					(unit 1)
 				)
 			)
@@ -5240,10 +5416,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "095214fc-986b-4b1a-8138-ee785b090b25")
 		(property "Reference" "C1"
-			(at 138.43 40.6399 0)
+			(at 132.588 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5254,7 +5429,7 @@
 			)
 		)
 		(property "Value" "10pF"
-			(at 138.43 43.1799 0)
+			(at 130.81 44.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5334,7 +5509,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b89cc02-ebcc-4c89-bf8a-bfff26deb2d2")
-		(property "Reference" "L5"
+		(property "Reference" "L8"
 			(at 90.17 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5396,7 +5571,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L5")
+					(reference "L8")
 					(unit 1)
 				)
 			)
@@ -5492,7 +5667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17609ea8-c644-4f13-a3ca-4d2c392dbb2b")
-		(property "Reference" "L3"
+		(property "Reference" "L2"
 			(at 44.958 105.664 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5554,7 +5729,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L3")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -5571,7 +5746,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b522c13-4dac-4604-8e7a-db5e20fde344")
-		(property "Reference" "K16"
+		(property "Reference" "K15"
 			(at 232.664 107.442 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5658,7 +5833,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K16")
+					(reference "K15")
 					(unit 1)
 				)
 			)
@@ -5675,7 +5850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21b530c1-f849-4e73-9448-ad07e6f84d51")
-		(property "Reference" "L6"
+		(property "Reference" "L7"
 			(at 90.17 61.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5737,7 +5912,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L6")
+					(reference "L7")
 					(unit 1)
 				)
 			)
@@ -6030,7 +6205,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28e2d569-b8ea-4836-b0f7-4971914bb55b")
-		(property "Reference" "K8"
+		(property "Reference" "K5"
 			(at 101.6 156.972 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6117,7 +6292,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K8")
+					(reference "K5")
 					(unit 1)
 				)
 			)
@@ -6227,7 +6402,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "437167ec-06b1-4b99-a326-0cade989cc2f")
-		(property "Reference" "L7"
+		(property "Reference" "L6"
 			(at 90.678 107.442 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6289,7 +6464,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L7")
+					(reference "L6")
 					(unit 1)
 				)
 			)
@@ -6585,7 +6760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57362fef-8bd5-4abc-9f82-64dde87c50c4")
-		(property "Reference" "K15"
+		(property "Reference" "K14"
 			(at 233.426 61.976 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,7 +6847,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K15")
+					(reference "K14")
 					(unit 1)
 				)
 			)
@@ -6782,7 +6957,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c2b8a57-e0ce-456d-bb5c-ff703e6625a1")
-		(property "Reference" "K6"
+		(property "Reference" "K7"
 			(at 102.362 65.024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6869,7 +7044,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K6")
+					(reference "K7")
 					(unit 1)
 				)
 			)
@@ -6979,7 +7154,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6448c0a2-2e6e-4e77-b204-4f8366387635")
-		(property "Reference" "K14"
+		(property "Reference" "K13"
 			(at 232.918 16.764 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7066,7 +7241,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K14")
+					(reference "K13")
 					(unit 1)
 				)
 			)
@@ -7177,7 +7352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c8d307d-bb92-4fa0-94d5-e843ab4fff74")
-		(property "Reference" "L2"
+		(property "Reference" "L4"
 			(at 44.704 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7239,7 +7414,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L2")
+					(reference "L4")
 					(unit 1)
 				)
 			)
@@ -7256,7 +7431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ed865c0-2272-41f8-a362-cd36e6828245")
-		(property "Reference" "L4"
+		(property "Reference" "L1"
 			(at 46.99 59.436 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7318,7 +7493,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L4")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -7428,7 +7603,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84d69f2b-35f5-4466-ad30-2fc0596fb3ce")
-		(property "Reference" "L8"
+		(property "Reference" "L5"
 			(at 91.44 152.908 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7490,7 +7665,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L8")
+					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -7865,7 +8040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4b138ac-6d74-4ca4-af3a-902375968eaf")
-		(property "Reference" "K13"
+		(property "Reference" "K16"
 			(at 189.23 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7952,7 +8127,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K13")
+					(reference "K16")
 					(unit 1)
 				)
 			)
@@ -8061,7 +8236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8fcf9bd-3378-4420-9ba7-67ccdc76e124")
-		(property "Reference" "K3"
+		(property "Reference" "K4"
 			(at 55.118 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8148,7 +8323,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K3")
+					(reference "K4")
 					(unit 1)
 				)
 			)
@@ -8270,7 +8445,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf20504c-8ae4-40bb-8c4e-59efbdfae8e9")
-		(property "Reference" "K7"
+		(property "Reference" "K6"
 			(at 102.87 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8357,7 +8532,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K7")
+					(reference "K6")
 					(unit 1)
 				)
 			)
@@ -8451,7 +8626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d33e3e37-0d7b-4133-93ce-cdb2b1f99167")
-		(property "Reference" "L1"
+		(property "Reference" "L3"
 			(at 44.45 150.876 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8513,7 +8688,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "L1")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -8530,7 +8705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6032612-b869-4aea-9a0f-c6953e741def")
-		(property "Reference" "K5"
+		(property "Reference" "K8"
 			(at 101.6 21.844 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8617,7 +8792,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K5")
+					(reference "K8")
 					(unit 1)
 				)
 			)
@@ -8805,7 +8980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef7f9044-cb86-4610-a485-c002b8509bb5")
-		(property "Reference" "K2"
+		(property "Reference" "K3"
 			(at 58.674 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8892,7 +9067,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K2")
+					(reference "K3")
 					(unit 1)
 				)
 			)
@@ -9015,7 +9190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f46a621e-44b5-4403-9210-2632f7fcc21e")
-		(property "Reference" "K4"
+		(property "Reference" "K1"
 			(at 59.436 18.034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9102,7 +9277,7 @@
 		(instances
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a/f28b78e6-d841-4581-9fb3-8a5b12c7ede9"
-					(reference "K4")
+					(reference "K1")
 					(unit 1)
 				)
 			)

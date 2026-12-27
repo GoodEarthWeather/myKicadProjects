@@ -38468,14 +38468,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_Elec_6.3x5.8"
+	(footprint "Capacitor_SMD:CP_Elec_6.3x5.8"
 		(layer "F.Cu")
 		(uuid "2dc11786-22ec-4d24-b78b-020c919fe312")
 		(at 85.1 100.6 180)
-		(descr "SMD capacitor, aluminum electrolytic nonpolar, 6.3x5.8mm")
-		(tags "capacitor electrolytic nonpolar")
+		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x5.8mm")
+		(tags "capacitor electrolytic")
 		(property "Reference" "C76"
-			(at 6.5 -1.6 180)
+			(at 0 -4.35 0)
 			(layer "F.SilkS")
 			(uuid "1f73fd27-4e4f-4681-a5e1-f6c89d5fb4d4")
 			(effects
@@ -38518,7 +38518,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "capacitor/SMD/elec_round"
+		(property "KiLib_Generator" "capacitor/SMD/elec_round_polarized"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38535,7 +38535,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "138e6f17-94bb-472e-a30c-9d3705645fed")
+			(uuid "1018e03f-b068-4bc8-b0a8-821cf628d864")
 			(effects
 				(font
 					(size 1 1)
@@ -38548,7 +38548,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3cddae60-025c-4048-91d8-e65863794e85")
+			(uuid "3e319ae2-51af-4d16-9aa8-af9da3e3ca84")
 			(effects
 				(font
 					(size 1 1)
@@ -38561,7 +38561,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b928fec-75d1-471f-abb5-37fa1019da61")
+			(uuid "fd16589a-3545-4781-a7fd-929ed79a0efc")
 			(effects
 				(font
 					(size 1 1)
@@ -38574,7 +38574,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3bf0e8a7-ee47-432b-b065-62b4a9eb95ac")
+			(uuid "753a5012-efe5-444b-9407-7bb78abe2384")
 			(effects
 				(font
 					(size 1 1)
@@ -38587,7 +38587,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a7b7f035-b5ac-45e9-8069-5f55d610f746")
+			(uuid "276064ef-8d99-408a-b839-128248e4c0b8")
 			(effects
 				(font
 					(size 1 1)
@@ -38600,7 +38600,20 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "631419c5-2159-4457-8c53-af0599d1801e")
+			(uuid "a5ff6479-177f-415d-983d-99e60d68184b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd849416-6e70-46fe-9e22-bd46f5c884e1")
 			(effects
 				(font
 					(size 1 1)
@@ -38701,7 +38714,27 @@
 			(uuid "3cade4e6-f9a4-4520-b532-b765f0cbea19")
 		)
 		(fp_line
-			(start 4.45 1.05)
+			(start -4.04375 -2.24125)
+			(end -4.04375 -1.45375)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "181c14e7-aef9-40c7-964c-5cef69cc8605")
+		)
+		(fp_line
+			(start -4.4375 -1.8475)
+			(end -3.65 -1.8475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4fd9f2f1-600b-4e06-a832-5d7ec637c750")
+		)
+		(fp_line
+			(start 4.7 1.05)
 			(end 3.55 1.05)
 			(stroke
 				(width 0.05)
@@ -38711,14 +38744,14 @@
 			(uuid "724ac91b-eb09-4a4a-96a6-f73403c66fa2")
 		)
 		(fp_line
-			(start 4.45 -1.05)
-			(end 4.45 1.05)
+			(start 4.7 -1.05)
+			(end 4.7 1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "7a439e44-58f3-4bf6-a0a6-af7e664f2d90")
+			(uuid "ef3b8154-52fa-4f46-ba19-b4674055e588")
 		)
 		(fp_line
 			(start 3.55 1.05)
@@ -38732,7 +38765,7 @@
 		)
 		(fp_line
 			(start 3.55 -1.05)
-			(end 4.45 -1.05)
+			(end 4.7 -1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -38792,7 +38825,7 @@
 		)
 		(fp_line
 			(start -3.55 -1.05)
-			(end -4.45 -1.05)
+			(end -4.7 -1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -38821,7 +38854,7 @@
 			(uuid "4f858529-76b7-4cf6-b85d-a4bdffe144cd")
 		)
 		(fp_line
-			(start -4.45 1.05)
+			(start -4.7 1.05)
 			(end -3.55 1.05)
 			(stroke
 				(width 0.05)
@@ -38831,14 +38864,14 @@
 			(uuid "011fd4a6-e4b3-430e-9619-9082b4f3374e")
 		)
 		(fp_line
-			(start -4.45 -1.05)
-			(end -4.45 1.05)
+			(start -4.7 -1.05)
+			(end -4.7 1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "ef3b8154-52fa-4f46-ba19-b4674055e588")
+			(uuid "7a439e44-58f3-4bf6-a0a6-af7e664f2d90")
 		)
 		(fp_line
 			(start 3.3 -3.3)
@@ -38869,6 +38902,26 @@
 			)
 			(layer "F.Fab")
 			(uuid "cd97df28-c3d8-40e3-94ce-0d33f87f3a1f")
+		)
+		(fp_line
+			(start -2.389838 -1.645)
+			(end -2.389838 -1.015)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8a7d978b-11b5-4eee-857d-5174a98c61d9")
+		)
+		(fp_line
+			(start -2.704838 -1.33)
+			(end -2.074838 -1.33)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c7fa14d0-d214-4de1-8c71-5424ba1883da")
 		)
 		(fp_line
 			(start -3.3 2.3)
@@ -38923,8 +38976,8 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2.5375 0 180)
-			(size 3.325 1.6)
+			(at -2.7 0 180)
+			(size 3.5 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.15625)
 			(net "+5VA")
@@ -38932,8 +38985,8 @@
 			(uuid "6437a91b-c709-4a91-9007-e48672d6a565")
 		)
 		(pad "2" smd roundrect
-			(at 2.5375 0 180)
-			(size 3.325 1.6)
+			(at 2.7 0 180)
+			(size 3.5 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.15625)
 			(net "GND")
@@ -38941,7 +38994,7 @@
 			(uuid "1ee2b708-69f1-4a5b-abe1-d671075f4e1b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_Elec_6.3x5.8.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x5.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -232822,38 +232875,6 @@
 		(uuid "b1791682-fe64-4e57-ac2d-83df0f270a1a")
 	)
 	(segment
-		(start 121.275 198.7)
-		(end 123.55 198.7)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/controller/P2.5")
-		(uuid "13d168ad-d046-49fd-b34d-03bf5e69545a")
-	)
-	(segment
-		(start 130.02 197.8)
-		(end 131.13 196.69)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/controller/P2.5")
-		(uuid "4d852fa2-3de6-4b5a-9c9d-0d62d5743df8")
-	)
-	(segment
-		(start 123.55 198.7)
-		(end 124.45 197.8)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/controller/P2.5")
-		(uuid "54eadf23-aaae-447a-9e11-87e0c388ea3f")
-	)
-	(segment
-		(start 124.45 197.8)
-		(end 130.02 197.8)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/controller/P2.5")
-		(uuid "7a3f197b-17d6-4763-acc4-5bf36ce228b3")
-	)
-	(segment
 		(start 218.725 124.805)
 		(end 221.125 124.805)
 		(width 0.25)
@@ -236148,6 +236169,38 @@
 		(layer "B.Cu")
 		(net "/controller/VDD_AMP_ENABLE")
 		(uuid "f35df357-eadf-4491-a6ae-1d46f8419516")
+	)
+	(segment
+		(start 121.275 198.7)
+		(end 123.55 198.7)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/controller/P2.5")
+		(uuid "13d168ad-d046-49fd-b34d-03bf5e69545a")
+	)
+	(segment
+		(start 130.02 197.8)
+		(end 131.13 196.69)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/controller/P2.5")
+		(uuid "4d852fa2-3de6-4b5a-9c9d-0d62d5743df8")
+	)
+	(segment
+		(start 123.55 198.7)
+		(end 124.45 197.8)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/controller/P2.5")
+		(uuid "54eadf23-aaae-447a-9e11-87e0c388ea3f")
+	)
+	(segment
+		(start 124.45 197.8)
+		(end 130.02 197.8)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/controller/P2.5")
+		(uuid "7a3f197b-17d6-4763-acc4-5bf36ce228b3")
 	)
 	(segment
 		(start 125.12 140.33)
