@@ -3479,12 +3479,6 @@
 		(uuid "38c3a0f0-3dc8-4440-81c8-089db7e4569c")
 	)
 	(junction
-		(at 46.99 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3abdd3a8-7fad-45e2-864e-3e344fc0b597")
-	)
-	(junction
 		(at 226.06 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3965,12 +3959,6 @@
 		(uuid "ad462b45-2c89-4307-9018-79df73c4cbd1")
 	)
 	(junction
-		(at 41.91 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "adc78a5a-9e86-4cd4-a7e1-f302f00df2c6")
-	)
-	(junction
 		(at 48.26 198.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4199,12 +4187,6 @@
 		(uuid "e742a8d6-98ef-433b-aa52-a0f21ea73dd1")
 	)
 	(junction
-		(at 259.08 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7534a77-c6c3-47a0-aca3-717eceb6a1fb")
-	)
-	(junction
 		(at 160.02 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4376,16 +4358,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 151.13) (xy 57.15 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05263433-b1e0-4381-a0f1-4137fdc42ee3")
-	)
-	(wire
-		(pts
 			(xy 118.11 167.64) (xy 125.73 167.64)
 		)
 		(stroke
@@ -4433,16 +4405,6 @@
 			(type default)
 		)
 		(uuid "07a826cc-fd5c-419f-a1e9-fa31a53f9051")
-	)
-	(wire
-		(pts
-			(xy 261.62 153.67) (xy 259.08 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "085d7726-f70a-4eb0-a0bc-53078964ce25")
 	)
 	(wire
 		(pts
@@ -4763,6 +4725,16 @@
 			(type default)
 		)
 		(uuid "168be8a4-7bf6-4862-9c77-2fea5969a399")
+	)
+	(wire
+		(pts
+			(xy 260.35 153.67) (xy 260.35 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16903053-7b9c-4782-bacd-9fd1367464ff")
 	)
 	(wire
 		(pts
@@ -5816,16 +5788,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 137.16) (xy 251.46 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5355571c-6721-439c-b6ea-4167daa8d543")
-	)
-	(wire
-		(pts
 			(xy 209.55 97.79) (xy 212.09 97.79)
 		)
 		(stroke
@@ -6076,7 +6038,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 137.16) (xy 251.46 137.16)
+			(xy 255.27 148.59) (xy 251.46 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6483,6 +6445,16 @@
 			(type default)
 		)
 		(uuid "7245d98f-8768-4f00-bcb9-543617109a16")
+	)
+	(wire
+		(pts
+			(xy 44.45 156.21) (xy 44.45 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7324343e-3250-4688-ac50-67ffd4edcad0")
 	)
 	(wire
 		(pts
@@ -7306,16 +7278,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 156.21) (xy 41.91 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c9b0762-dafb-4a9f-9e44-910c0f850c28")
-	)
-	(wire
-		(pts
 			(xy 40.64 184.15) (xy 48.26 184.15)
 		)
 		(stroke
@@ -7726,16 +7688,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 148.59) (xy 254 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6284351-b5e8-48b6-a92c-2c7c8814dded")
-	)
-	(wire
-		(pts
 			(xy 60.96 40.64) (xy 60.96 41.91)
 		)
 		(stroke
@@ -8043,16 +7995,6 @@
 			(type default)
 		)
 		(uuid "c29263d4-d4b4-43bc-8c30-a23eb2b54e92")
-	)
-	(wire
-		(pts
-			(xy 261.62 142.24) (xy 261.62 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3b011e7-7e35-4ddb-b5bd-92ffbde1f19d")
 	)
 	(wire
 		(pts
@@ -8636,7 +8578,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 151.13) (xy 46.99 151.13)
+			(xy 49.53 151.13) (xy 57.15 151.13)
 		)
 		(stroke
 			(width 0)
@@ -12010,7 +11952,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 261.62 137.16 0)
+		(at 260.35 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12020,7 +11962,7 @@
 		(dnp no)
 		(uuid "18961859-e508-4c30-82f9-0a63770eebf5")
 		(property "Reference" "J5"
-			(at 261.3026 130.81 0)
+			(at 260.0326 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12030,7 +11972,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 261.3026 133.35 0)
+			(at 260.0326 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12039,8 +11981,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Molex_73251-2120_EdgeMount_Horizontal"
-			(at 261.62 137.16 0)
+		(property "Footprint" "DaveLibrary:SMA_Molex_73251-2120_EdgeMount_Horizontal"
+			(at 260.35 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12051,7 +11993,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 137.16 0)
+			(at 260.35 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12062,7 +12004,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 261.62 137.16 0)
+			(at 260.35 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16723,87 +16665,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 41.91 151.13 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "55c441c4-5380-4193-8f8d-0b58b1cf6f0c")
-		(property "Reference" "J2"
-			(at 42.2274 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_Coaxial"
-			(at 42.2274 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Coaxial:SMA_Wurth_60312002114503_Vertical"
-			(at 41.91 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 41.91 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e761d23a-e0e3-4d51-97d8-41835e833173")
-		)
-		(pin "2"
-			(uuid "51057ef6-e7fb-4547-aca7-cd026d6597d1")
-		)
-		(instances
-			(project "antenna_tuner"
-				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:0603,10nF")
 		(at 110.49 173.99 0)
 		(unit 1)
@@ -19287,86 +19148,6 @@
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 259.08 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "61efeff2-bbc2-4a82-ba5d-eb925af88ae0")
-		(property "Reference" "J3"
-			(at 258.7626 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_Coaxial"
-			(at 258.7626 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Coaxial:SMA_Wurth_60312002114503_Vertical"
-			(at 259.08 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 259.08 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd45aad8-b126-49b3-a79a-42468f4b85eb")
-		)
-		(pin "2"
-			(uuid "d27fc43c-bb48-4c4f-be24-dbe4a7ac8e62")
-		)
-		(instances
-			(project "antenna_tuner"
-				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -26144,7 +25925,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 24.13 151.13 0)
+		(at 44.45 151.13 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -26156,7 +25937,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba8b20d3-6d2d-4339-a5f9-441336f2a5dd")
 		(property "Reference" "J4"
-			(at 24.4474 144.78 0)
+			(at 44.7674 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26166,7 +25947,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 24.4474 147.32 0)
+			(at 44.7674 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26175,8 +25956,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Molex_73251-2120_EdgeMount_Horizontal"
-			(at 24.13 151.13 0)
+		(property "Footprint" "DaveLibrary:SMA_Molex_73251-2120_EdgeMount_Horizontal"
+			(at 44.45 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26187,7 +25968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 151.13 0)
+			(at 44.45 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26198,7 +25979,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 24.13 151.13 0)
+			(at 44.45 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27415,7 +27196,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 259.08 153.67 0)
+		(at 260.35 154.94 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -27426,7 +27207,7 @@
 		(dnp no)
 		(uuid "d33c7495-d920-458e-8143-8a865aeed660")
 		(property "Reference" "#PWR06"
-			(at 259.08 160.02 0)
+			(at 260.35 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27437,7 +27218,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 256.794 153.924 0)
+			(at 258.064 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27447,7 +27228,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 259.08 153.67 0)
+			(at 260.35 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27458,7 +27239,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 153.67 0)
+			(at 260.35 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27469,7 +27250,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 259.08 153.67 0)
+			(at 260.35 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30243,7 +30024,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 156.21 0)
+		(at 44.45 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30253,7 +30034,7 @@
 		(dnp no)
 		(uuid "ee8bd45c-7fca-424f-8821-9bc27b16f7cb")
 		(property "Reference" "#PWR01"
-			(at 41.91 162.56 0)
+			(at 44.45 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30264,7 +30045,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 44.196 156.464 0)
+			(at 46.736 159.004 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30274,7 +30055,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 156.21 0)
+			(at 44.45 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30285,7 +30066,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 156.21 0)
+			(at 44.45 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30296,7 +30077,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 156.21 0)
+			(at 44.45 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

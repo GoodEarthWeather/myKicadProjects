@@ -5304,6 +5304,146 @@
 		)
 		(uuid "ffffa8a4-58fd-499c-87d0-e9116d7aed43")
 	)
+	(label "RF_5"
+		(at 105.41 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "12cfe3c1-c87c-4c02-abe9-6cb02247b9fa")
+	)
+	(label "RF_3"
+		(at 35.56 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "274ae63b-70d0-4669-a813-9fd4243ea83f")
+	)
+	(label "CAP_3"
+		(at 137.16 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2bc5aca8-f18b-4406-bc5a-8170b1e592a5")
+	)
+	(label "CAP_4"
+		(at 132.08 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36d9dca4-1a58-4f53-abc8-866532c14c16")
+	)
+	(label "CAP_2"
+		(at 130.81 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ea62b02-9ecc-4abd-bbf5-d60861e54451")
+	)
+	(label "RF_7"
+		(at 107.95 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fc126b2-0ece-41e9-8308-6eda61b15244")
+	)
+	(label "RF_2"
+		(at 59.69 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d83d31c-7e17-4f21-a774-7d8dbacf55c4")
+	)
+	(label "RF_1"
+		(at 35.56 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6aea6fc7-6b66-42e1-95a7-b95f7012465d")
+	)
+	(label "RF_6"
+		(at 81.28 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "723611a4-3e1a-4cfa-8d1f-c9dbf4b0cf37")
+	)
+	(label "RF_4"
+		(at 59.69 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7666966a-9b6c-42d6-a155-7b82d519a476")
+	)
+	(label "CAP_6"
+		(at 243.84 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "76be17e2-2834-4b4a-8338-cf4ea9585dcf")
+	)
+	(label "RF_CBUS"
+		(at 189.23 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9871150e-7371-4dff-bca9-c7bc50729f54")
+	)
+	(label "CAP_5"
+		(at 241.3 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aec92f78-74d7-4fe8-b2ce-c09ae3a81cac")
+	)
+	(label "CAP_7"
+		(at 241.3 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b25d6b12-7131-499e-bdbb-f68ddc7c43a0")
+	)
 	(label "RF_IN"
 		(at 184.15 101.6 0)
 		(effects
@@ -5313,6 +5453,16 @@
 			(justify left bottom)
 		)
 		(uuid "c803c4f6-7839-42b7-9841-1a835c662e6b")
+	)
+	(label "CAP_1"
+		(at 137.16 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca0f1efa-f651-4be7-9a1b-d162e0323157")
 	)
 	(label "RF_OUT"
 		(at 182.88 43.18 0)

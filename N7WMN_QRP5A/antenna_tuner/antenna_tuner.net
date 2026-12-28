@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/david/Documents/kicad_projects/myKicadProjects/N7WMN_QRP5A/antenna_tuner/antenna_tuner.kicad_sch")
-		(date "2026-12-26T14:54:21")
+		(date "2026-12-28T12:30:23")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -3319,6 +3319,2150 @@
 			)
 		)
 		(comp
+			(ref "C28")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "07467539-3f16-46d0-949f-eca681797490")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C29")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "560f674a-2124-4452-b3fd-e95e18cfd575")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C30")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f549bb5c-9f32-41e4-b53e-1c3647887ed0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C31")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f38cc21f-af43-4cea-99fb-3eebb944961b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C32")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6f7c5e6b-e5a6-4ea7-aaf5-f5603699dfc3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C33")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "20e92d93-e82a-45f8-b46e-9a7fad40f2bf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C34")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c3c300c-859c-46b0-8856-0ac7208b5d4e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C35")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "929dbf57-ff38-4024-b31f-f3a703c8d674")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C36")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5cd1f8c0-5b2a-4b0b-a000-30a74713358f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C37")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ed5cda46-3375-4d2b-ad58-4e2b5fa47805")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C38")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d21ca959-8445-47fc-a27c-1ba9eb31729b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C39")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3b935828-c1d6-4302-9941-15ed592e7f64")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C40")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d8627bac-dcf0-4738-b88b-31b2033d5bac")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C41")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5df147ed-627c-4b34-8766-2c49f4cb9875")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C42")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ff167162-79f1-47e2-aa48-91c49ff2423b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C43")
+			(value "10nF")
+			(footprint "PCM_JLCPCB:C_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+			(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C57112")
+				(field
+					(name "Stock") "5921160")
+				(field
+					(name "Price") "0.005USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+				(field
+					(name "Manufacturer") "FH(Guangdong Fenghua Advanced Tech)")
+				(field
+					(name "Part") "0603B103K500NT")
+				(field
+					(name "Voltage Rated") "50V")
+				(field
+					(name "Tolerance") "±10%")
+				(field
+					(name "Capacitance") "10nF")
+				(field
+					(name "Temperature Coefficient") "X7R")
+				(field
+					(name "Footprint") "PCM_JLCPCB:C_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf")
+				(field
+					(name "Description") "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Capacitors")
+				(part "0603,10nF")
+				(description "50V 10nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C57112")
+			)
+			(property
+				(name "Stock")
+				(value "5921160")
+			)
+			(property
+				(name "Price")
+				(value "0.005USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "FH(Guangdong Fenghua Advanced Tech)")
+			)
+			(property
+				(name "Part")
+				(value "0603B103K500NT")
+			)
+			(property
+				(name "Voltage Rated")
+				(value "50V")
+			)
+			(property
+				(name "Tolerance")
+				(value "±10%")
+			)
+			(property
+				(name "Capacitance")
+				(value "10nF")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "X7R")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9bd12364-3365-4392-95d9-1faaf4c2be59")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "C76")
 			(value "100uF")
 			(footprint "Capacitor_SMD:CP_Elec_6.3x5.8")
@@ -3476,121 +5620,13 @@
 			)
 		)
 		(comp
-			(ref "J2")
-			(value "Conn_Coaxial")
-			(footprint "Connector_Coaxial:SMA_Wurth_60312002114503_Vertical")
-			(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
-			(fields
-				(field
-					(name "Footprint") "Connector_Coaxial:SMA_Wurth_60312002114503_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
-			)
-			(libsource
-				(lib "Connector")
-				(part "Conn_Coaxial")
-				(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "antenna_tuner.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "55c441c4-5380-4193-8f8d-0b58b1cf6f0c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J3")
-			(value "Conn_Coaxial")
-			(footprint "Connector_Coaxial:SMA_Wurth_60312002114503_Vertical")
-			(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
-			(fields
-				(field
-					(name "Footprint") "Connector_Coaxial:SMA_Wurth_60312002114503_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
-			)
-			(libsource
-				(lib "Connector")
-				(part "Conn_Coaxial")
-				(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "antenna_tuner.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "61efeff2-bbc2-4a82-ba5d-eb925af88ae0")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "J4")
 			(value "Conn_Coaxial")
-			(footprint "Connector_Coaxial:SMA_Molex_73251-2120_EdgeMount_Horizontal")
+			(footprint "DaveLibrary:SMA_Molex_73251-2120_EdgeMount_Horizontal")
 			(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
 			(fields
 				(field
-					(name "Footprint") "Connector_Coaxial:SMA_Molex_73251-2120_EdgeMount_Horizontal")
+					(name "Footprint") "DaveLibrary:SMA_Molex_73251-2120_EdgeMount_Horizontal")
 				(field
 					(name "Datasheet")
 				)
@@ -3640,11 +5676,11 @@
 		(comp
 			(ref "J5")
 			(value "Conn_Coaxial")
-			(footprint "Connector_Coaxial:SMA_Molex_73251-2120_EdgeMount_Horizontal")
+			(footprint "DaveLibrary:SMA_Molex_73251-2120_EdgeMount_Horizontal")
 			(description "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
 			(fields
 				(field
-					(name "Footprint") "Connector_Coaxial:SMA_Molex_73251-2120_EdgeMount_Horizontal")
+					(name "Footprint") "DaveLibrary:SMA_Molex_73251-2120_EdgeMount_Horizontal")
 				(field
 					(name "Datasheet")
 				)
@@ -9620,6 +11656,462 @@
 			)
 		)
 		(comp
+			(ref "R40")
+			(value "10kΩ")
+			(footprint "PCM_JLCPCB:R_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+			(description "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "Stock") "51181774")
+				(field
+					(name "Price") "0.004USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Resistors,Chip Resistor - Surface Mount")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Part") "0603WAF1002T5E")
+				(field
+					(name "Resistance") "10kΩ")
+				(field
+					(name "Power(Watts)") "100mW")
+				(field
+					(name "Type") "Thick Film Resistors")
+				(field
+					(name "Overload Voltage (Max)") "75V")
+				(field
+					(name "Operating Temperature Range") "-55°C~+155°C")
+				(field
+					(name "Tolerance") "±1%")
+				(field
+					(name "Temperature Coefficient") "±100ppm/°C")
+				(field
+					(name "Footprint") "PCM_JLCPCB:R_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+				(field
+					(name "Description") "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Resistors")
+				(part "0603,10kΩ")
+				(description "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "Stock")
+				(value "51181774")
+			)
+			(property
+				(name "Price")
+				(value "0.004USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Resistors,Chip Resistor - Surface Mount")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Part")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Resistance")
+				(value "10kΩ")
+			)
+			(property
+				(name "Power(Watts)")
+				(value "100mW")
+			)
+			(property
+				(name "Type")
+				(value "Thick Film Resistors")
+			)
+			(property
+				(name "Overload Voltage (Max)")
+				(value "75V")
+			)
+			(property
+				(name "Operating Temperature Range")
+				(value "-55°C~+155°C")
+			)
+			(property
+				(name "Tolerance")
+				(value "±1%")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "±100ppm/°C")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bac0fc9c-c711-4498-afa5-c77c7c875f08")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R41")
+			(value "10kΩ")
+			(footprint "PCM_JLCPCB:R_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+			(description "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "Stock") "51181774")
+				(field
+					(name "Price") "0.004USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Resistors,Chip Resistor - Surface Mount")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Part") "0603WAF1002T5E")
+				(field
+					(name "Resistance") "10kΩ")
+				(field
+					(name "Power(Watts)") "100mW")
+				(field
+					(name "Type") "Thick Film Resistors")
+				(field
+					(name "Overload Voltage (Max)") "75V")
+				(field
+					(name "Operating Temperature Range") "-55°C~+155°C")
+				(field
+					(name "Tolerance") "±1%")
+				(field
+					(name "Temperature Coefficient") "±100ppm/°C")
+				(field
+					(name "Footprint") "PCM_JLCPCB:R_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+				(field
+					(name "Description") "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Resistors")
+				(part "0603,10kΩ")
+				(description "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "Stock")
+				(value "51181774")
+			)
+			(property
+				(name "Price")
+				(value "0.004USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Resistors,Chip Resistor - Surface Mount")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Part")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Resistance")
+				(value "10kΩ")
+			)
+			(property
+				(name "Power(Watts)")
+				(value "100mW")
+			)
+			(property
+				(name "Type")
+				(value "Thick Film Resistors")
+			)
+			(property
+				(name "Overload Voltage (Max)")
+				(value "75V")
+			)
+			(property
+				(name "Operating Temperature Range")
+				(value "-55°C~+155°C")
+			)
+			(property
+				(name "Tolerance")
+				(value "±1%")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "±100ppm/°C")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1bf4b347-be78-4627-89a8-d1a72a7a1c91")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R42")
+			(value "10kΩ")
+			(footprint "PCM_JLCPCB:R_0603")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+			(description "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "Stock") "51181774")
+				(field
+					(name "Price") "0.004USD")
+				(field
+					(name "Process") "SMT")
+				(field
+					(name "Minimum Qty") "20")
+				(field
+					(name "Attrition Qty") "10")
+				(field
+					(name "Class") "Basic Component")
+				(field
+					(name "Category") "Resistors,Chip Resistor - Surface Mount")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Part") "0603WAF1002T5E")
+				(field
+					(name "Resistance") "10kΩ")
+				(field
+					(name "Power(Watts)") "100mW")
+				(field
+					(name "Type") "Thick Film Resistors")
+				(field
+					(name "Overload Voltage (Max)") "75V")
+				(field
+					(name "Operating Temperature Range") "-55°C~+155°C")
+				(field
+					(name "Tolerance") "±1%")
+				(field
+					(name "Temperature Coefficient") "±100ppm/°C")
+				(field
+					(name "Footprint") "PCM_JLCPCB:R_0603")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+				(field
+					(name "Description") "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "PCM_JLCPCB-Resistors")
+				(part "0603,10kΩ")
+				(description "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "Stock")
+				(value "51181774")
+			)
+			(property
+				(name "Price")
+				(value "0.004USD")
+			)
+			(property
+				(name "Process")
+				(value "SMT")
+			)
+			(property
+				(name "Minimum Qty")
+				(value "20")
+			)
+			(property
+				(name "Attrition Qty")
+				(value "10")
+			)
+			(property
+				(name "Class")
+				(value "Basic Component")
+			)
+			(property
+				(name "Category")
+				(value "Resistors,Chip Resistor - Surface Mount")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Part")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Resistance")
+				(value "10kΩ")
+			)
+			(property
+				(name "Power(Watts)")
+				(value "100mW")
+			)
+			(property
+				(name "Type")
+				(value "Thick Film Resistors")
+			)
+			(property
+				(name "Overload Voltage (Max)")
+				(value "75V")
+			)
+			(property
+				(name "Operating Temperature Range")
+				(value "-55°C~+155°C")
+			)
+			(property
+				(name "Tolerance")
+				(value "±1%")
+			)
+			(property
+				(name "Temperature Coefficient")
+				(value "±100ppm/°C")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "antenna_tuner.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "401e9d9a-d6a7-4d6e-aaab-0774a45b0646")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "U1")
 			(value "74HCT595")
 			(footprint "Package_SO:TSSOP-16_4.4x5mm_P0.65mm")
@@ -14043,7 +16535,87 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C31")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C32")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C33")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C34")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C35")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C36")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C37")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C38")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C39")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C40")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C41")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C42")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C43")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -14245,12 +16817,27 @@
 			)
 			(node
 				(ref "R1")
-				(pin "1")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "R34")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R40")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R41")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R42")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -14373,14 +16960,562 @@
 		)
 		(net
 			(code "3")
-			(name "/relays/RF_IN")
-			(class "Default")
+			(name "/relays/CAP_1")
+			(class "RF_CAP,Default")
 			(node
-				(ref "J2")
+				(ref "C1")
 				(pin "1")
-				(pinfunction "In_1")
 				(pintype "passive")
 			)
+			(node
+				(ref "K9")
+				(pin "8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/relays/CAP_2")
+			(class "RF_CAP,Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2A1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K10")
+				(pin "5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/relays/CAP_3")
+			(class "RF_CAP,Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K11")
+				(pin "5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/relays/CAP_4")
+			(class "RF_CAP,Default")
+			(node
+				(ref "C4A1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4B1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K12")
+				(pin "5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/relays/CAP_5")
+			(class "RF_CAP,Default")
+			(node
+				(ref "C5A1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5A2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K13")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K13")
+				(pin "8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/relays/CAP_6")
+			(class "RF_CAP,Default")
+			(node
+				(ref "C6A1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6A2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6A3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6A4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K14")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K14")
+				(pin "8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/relays/CAP_7")
+			(class "RF_CAP,Default")
+			(node
+				(ref "C7A1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7A2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7A3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K15")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K15")
+				(pin "8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/relays/RF_1")
+			(class "RF,Default")
+			(node
+				(ref "K1")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/relays/RF_2")
+			(class "RF,Default")
+			(node
+				(ref "K2")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/relays/RF_3")
+			(class "RF,Default")
+			(node
+				(ref "K3")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/relays/RF_4")
+			(class "RF,Default")
+			(node
+				(ref "K4")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K5")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K5")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K5")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "K5")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/relays/RF_5")
+			(class "RF,Default")
+			(node
+				(ref "K5")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K5")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K6")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K6")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K6")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "K6")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/relays/RF_6")
+			(class "RF,Default")
+			(node
+				(ref "K6")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K6")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K7")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K7")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K7")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "K7")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/relays/RF_7")
+			(class "RF,Default")
+			(node
+				(ref "K7")
+				(pin "10")
+				(pintype "passive")
+			)
+			(node
+				(ref "K7")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "K8")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K8")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K8")
+				(pin "8")
+				(pintype "passive")
+			)
+			(node
+				(ref "K8")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "L7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "/relays/RF_CBUS")
+			(class "RF,Default")
+			(node
+				(ref "K10")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K11")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K12")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K13")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K13")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "K14")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K14")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "K15")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K15")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "K16")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K16")
+				(pin "9")
+				(pintype "passive")
+			)
+			(node
+				(ref "K9")
+				(pin "9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/relays/RF_IN")
+			(class "RF,Default")
 			(node
 				(ref "J4")
 				(pin "1")
@@ -14390,6 +17525,16 @@
 			(node
 				(ref "K1")
 				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "8")
 				(pintype "passive")
 			)
 			(node
@@ -14415,15 +17560,9 @@
 			)
 		)
 		(net
-			(code "4")
+			(code "19")
 			(name "/relays/RF_OUT")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "1")
-				(pinfunction "In_1")
-				(pintype "passive")
-			)
+			(class "RF,Default")
 			(node
 				(ref "J5")
 				(pin "1")
@@ -14468,7 +17607,7 @@
 			)
 		)
 		(net
-			(code "5")
+			(code "20")
 			(name "/relays/k1Reset")
 			(class "Default")
 			(node
@@ -14484,7 +17623,7 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "21")
 			(name "/relays/k1Set")
 			(class "Default")
 			(node
@@ -14500,7 +17639,7 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "22")
 			(name "/relays/k2Reset")
 			(class "Default")
 			(node
@@ -14516,7 +17655,7 @@
 			)
 		)
 		(net
-			(code "8")
+			(code "23")
 			(name "/relays/k2Set")
 			(class "Default")
 			(node
@@ -14532,7 +17671,7 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "24")
 			(name "/relays/k3Reset")
 			(class "Default")
 			(node
@@ -14548,7 +17687,7 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "25")
 			(name "/relays/k3Set")
 			(class "Default")
 			(node
@@ -14564,7 +17703,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "26")
 			(name "/relays/k4Reset")
 			(class "Default")
 			(node
@@ -14580,7 +17719,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "27")
 			(name "/relays/k4Set")
 			(class "Default")
 			(node
@@ -14596,7 +17735,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "28")
 			(name "/relays/k5Reset")
 			(class "Default")
 			(node
@@ -14612,7 +17751,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "29")
 			(name "/relays/k5Set")
 			(class "Default")
 			(node
@@ -14628,7 +17767,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "30")
 			(name "/relays/k6Reset")
 			(class "Default")
 			(node
@@ -14644,7 +17783,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "31")
 			(name "/relays/k6Set")
 			(class "Default")
 			(node
@@ -14660,7 +17799,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "32")
 			(name "/relays/k7Reset")
 			(class "Default")
 			(node
@@ -14676,7 +17815,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "33")
 			(name "/relays/k7Set")
 			(class "Default")
 			(node
@@ -14692,7 +17831,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "34")
 			(name "/relays/k8Reset")
 			(class "Default")
 			(node
@@ -14708,7 +17847,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "35")
 			(name "/relays/k8Set")
 			(class "Default")
 			(node
@@ -14724,7 +17863,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "36")
 			(name "/relays/k9Reset")
 			(class "Default")
 			(node
@@ -14740,7 +17879,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "37")
 			(name "/relays/k9Set")
 			(class "Default")
 			(node
@@ -14756,7 +17895,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "38")
 			(name "/relays/k10Reset")
 			(class "Default")
 			(node
@@ -14772,7 +17911,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "39")
 			(name "/relays/k10Set")
 			(class "Default")
 			(node
@@ -14788,7 +17927,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "40")
 			(name "/relays/k11Reset")
 			(class "Default")
 			(node
@@ -14804,7 +17943,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "41")
 			(name "/relays/k11Set")
 			(class "Default")
 			(node
@@ -14820,7 +17959,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "42")
 			(name "/relays/k12Reset")
 			(class "Default")
 			(node
@@ -14836,7 +17975,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "43")
 			(name "/relays/k12Set")
 			(class "Default")
 			(node
@@ -14852,7 +17991,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "44")
 			(name "/relays/k13Reset")
 			(class "Default")
 			(node
@@ -14868,7 +18007,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "45")
 			(name "/relays/k13Set")
 			(class "Default")
 			(node
@@ -14884,7 +18023,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "46")
 			(name "/relays/k14Reset")
 			(class "Default")
 			(node
@@ -14900,7 +18039,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "47")
 			(name "/relays/k14Set")
 			(class "Default")
 			(node
@@ -14916,7 +18055,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "48")
 			(name "/relays/k15Reset")
 			(class "Default")
 			(node
@@ -14932,7 +18071,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "49")
 			(name "/relays/k15Set")
 			(class "Default")
 			(node
@@ -14948,7 +18087,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "50")
 			(name "/relays/k16Reset")
 			(class "Default")
 			(node
@@ -14964,7 +18103,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "51")
 			(name "/relays/k16Set")
 			(class "Default")
 			(node
@@ -14980,7 +18119,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "52")
 			(name "/serial_clk")
 			(class "Default")
 			(node
@@ -15015,7 +18154,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "53")
 			(name "/serial_data_in")
 			(class "Default")
 			(node
@@ -15032,7 +18171,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "54")
 			(name "GND")
 			(class "Default")
 			(node
@@ -15136,6 +18275,16 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C28")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C2A1")
 				(pin "2")
 				(pintype "passive")
@@ -15146,7 +18295,77 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C30")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C31")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C32")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C33")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C34")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C35")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C36")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C37")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C38")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C39")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C40")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C41")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C42")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C43")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -15239,18 +18458,6 @@
 				(ref "J1")
 				(pin "2")
 				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J2")
-				(pin "2")
-				(pinfunction "Ext_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "2")
-				(pinfunction "Ext_2")
 				(pintype "passive")
 			)
 			(node
@@ -15487,490 +18694,6 @@
 				(pin "9")
 				(pinfunction "GND_9")
 				(pintype "power_in")
-			)
-		)
-		(net
-			(code "40")
-			(name "Net-(C1-Pad1)")
-			(class "Default")
-			(node
-				(ref "C1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "K9")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "41")
-			(name "Net-(C2-Pad1)")
-			(class "Default")
-			(node
-				(ref "C2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C2A1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "K10")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "42")
-			(name "Net-(C3-Pad1)")
-			(class "Default")
-			(node
-				(ref "C3")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "K11")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "43")
-			(name "Net-(C4A1-Pad1)")
-			(class "Default")
-			(node
-				(ref "C4A1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C4B1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "K12")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "44")
-			(name "Net-(C5A1-Pad1)")
-			(class "Default")
-			(node
-				(ref "C5A1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C5A2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "K13")
-				(pin "5")
-				(pintype "passive")
-			)
-			(node
-				(ref "K13")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "45")
-			(name "Net-(C6A1-Pad1)")
-			(class "Default")
-			(node
-				(ref "C6A1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C6A2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C6A3")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C6A4")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "K14")
-				(pin "5")
-				(pintype "passive")
-			)
-			(node
-				(ref "K14")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "46")
-			(name "Net-(C7A1-Pad1)")
-			(class "Default")
-			(node
-				(ref "C7A1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C7A2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C7A3")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "K15")
-				(pin "5")
-				(pintype "passive")
-			)
-			(node
-				(ref "K15")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "47")
-			(name "Net-(K1-Pad10)")
-			(class "Default")
-			(node
-				(ref "K1")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K1")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "K2")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K2")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "L1")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "L2")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "48")
-			(name "Net-(K2-Pad10)")
-			(class "Default")
-			(node
-				(ref "K2")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K2")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "K3")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K3")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "L2")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "L3")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "49")
-			(name "Net-(K3-Pad10)")
-			(class "Default")
-			(node
-				(ref "K3")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K3")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "K4")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K4")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "L3")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "L4")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "50")
-			(name "Net-(K4-Pad10)")
-			(class "Default")
-			(node
-				(ref "K4")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K4")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "K5")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K5")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "L4")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "L5")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "51")
-			(name "Net-(K5-Pad10)")
-			(class "Default")
-			(node
-				(ref "K5")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K5")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "K6")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K6")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "L5")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "L6")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "52")
-			(name "Net-(K6-Pad10)")
-			(class "Default")
-			(node
-				(ref "K6")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K6")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "K7")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K7")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "L6")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "L7")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "53")
-			(name "Net-(K7-Pad10)")
-			(class "Default")
-			(node
-				(ref "K7")
-				(pin "10")
-				(pintype "passive")
-			)
-			(node
-				(ref "K7")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "K8")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K8")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "L7")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "L8")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "54")
-			(name "Net-(K10-Pad4)")
-			(class "Default")
-			(node
-				(ref "K10")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K11")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K12")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K13")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K13")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K14")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K14")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K15")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K15")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K16")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "K16")
-				(pin "9")
-				(pintype "passive")
-			)
-			(node
-				(ref "K9")
-				(pin "4")
-				(pintype "passive")
 			)
 		)
 		(net
@@ -16197,29 +18920,11 @@
 			(class "Default")
 			(node
 				(ref "R1")
-				(pin "2")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
 				(ref "U1")
-				(pin "10")
-				(pinfunction "~{SRCLR}_10")
-				(pintype "input")
-			)
-			(node
-				(ref "U3")
-				(pin "10")
-				(pinfunction "~{SRCLR}_10")
-				(pintype "input")
-			)
-			(node
-				(ref "U5")
-				(pin "10")
-				(pinfunction "~{SRCLR}_10")
-				(pintype "input")
-			)
-			(node
-				(ref "U7")
 				(pin "10")
 				(pinfunction "~{SRCLR}_10")
 				(pintype "input")
@@ -16420,6 +19125,22 @@
 		)
 		(net
 			(code "75")
+			(name "Net-(U3-~{SRCLR})")
+			(class "Default")
+			(node
+				(ref "R40")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "~{SRCLR}_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "76")
 			(name "Net-(U5-QA)")
 			(class "Default")
 			(node
@@ -16441,7 +19162,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "77")
 			(name "Net-(U5-QB)")
 			(class "Default")
 			(node
@@ -16463,7 +19184,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "78")
 			(name "Net-(U5-QC)")
 			(class "Default")
 			(node
@@ -16485,7 +19206,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "79")
 			(name "Net-(U5-QD)")
 			(class "Default")
 			(node
@@ -16507,7 +19228,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "80")
 			(name "Net-(U5-QE)")
 			(class "Default")
 			(node
@@ -16529,7 +19250,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "81")
 			(name "Net-(U5-QF)")
 			(class "Default")
 			(node
@@ -16551,7 +19272,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "82")
 			(name "Net-(U5-QG)")
 			(class "Default")
 			(node
@@ -16573,7 +19294,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "83")
 			(name "Net-(U5-QH')")
 			(class "Default")
 			(node
@@ -16590,7 +19311,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "84")
 			(name "Net-(U5-QH)")
 			(class "Default")
 			(node
@@ -16612,7 +19333,23 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "85")
+			(name "Net-(U5-~{SRCLR})")
+			(class "Default")
+			(node
+				(ref "R41")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "10")
+				(pinfunction "~{SRCLR}_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "86")
 			(name "Net-(U7-QA)")
 			(class "Default")
 			(node
@@ -16634,7 +19371,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "87")
 			(name "Net-(U7-QB)")
 			(class "Default")
 			(node
@@ -16656,7 +19393,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "88")
 			(name "Net-(U7-QC)")
 			(class "Default")
 			(node
@@ -16678,7 +19415,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "89")
 			(name "Net-(U7-QD)")
 			(class "Default")
 			(node
@@ -16700,7 +19437,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "90")
 			(name "Net-(U7-QE)")
 			(class "Default")
 			(node
@@ -16722,7 +19459,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "91")
 			(name "Net-(U7-QF)")
 			(class "Default")
 			(node
@@ -16744,7 +19481,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "92")
 			(name "Net-(U7-QG)")
 			(class "Default")
 			(node
@@ -16766,7 +19503,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "93")
 			(name "Net-(U7-QH)")
 			(class "Default")
 			(node
@@ -16788,387 +19525,243 @@
 			)
 		)
 		(net
-			(code "92")
-			(name "unconnected-(K1-Pad5)")
-			(class "Default")
-			(node
-				(ref "K1")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "93")
-			(name "unconnected-(K1-Pad8)")
-			(class "Default")
-			(node
-				(ref "K1")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
 			(code "94")
-			(name "unconnected-(K2-Pad5)")
+			(name "Net-(U7-~{SRCLR})")
 			(class "Default")
 			(node
-				(ref "K2")
-				(pin "5")
+				(ref "R42")
+				(pin "1")
 				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "10")
+				(pinfunction "~{SRCLR}_10")
+				(pintype "input")
 			)
 		)
 		(net
 			(code "95")
-			(name "unconnected-(K2-Pad8)")
-			(class "Default")
-			(node
-				(ref "K2")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "96")
-			(name "unconnected-(K3-Pad5)")
-			(class "Default")
-			(node
-				(ref "K3")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "97")
-			(name "unconnected-(K3-Pad8)")
-			(class "Default")
-			(node
-				(ref "K3")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "98")
-			(name "unconnected-(K4-Pad5)")
-			(class "Default")
-			(node
-				(ref "K4")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "99")
-			(name "unconnected-(K4-Pad8)")
-			(class "Default")
-			(node
-				(ref "K4")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "100")
-			(name "unconnected-(K5-Pad5)")
-			(class "Default")
-			(node
-				(ref "K5")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "101")
-			(name "unconnected-(K5-Pad8)")
-			(class "Default")
-			(node
-				(ref "K5")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "102")
-			(name "unconnected-(K6-Pad5)")
-			(class "Default")
-			(node
-				(ref "K6")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "103")
-			(name "unconnected-(K6-Pad8)")
-			(class "Default")
-			(node
-				(ref "K6")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "104")
-			(name "unconnected-(K7-Pad5)")
-			(class "Default")
-			(node
-				(ref "K7")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "105")
-			(name "unconnected-(K7-Pad8)")
-			(class "Default")
-			(node
-				(ref "K7")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "106")
-			(name "unconnected-(K8-Pad5)")
-			(class "Default")
-			(node
-				(ref "K8")
-				(pin "5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "107")
-			(name "unconnected-(K8-Pad8)")
-			(class "Default")
-			(node
-				(ref "K8")
-				(pin "8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "108")
 			(name "unconnected-(K9-Pad3)")
 			(class "Default")
 			(node
 				(ref "K9")
 				(pin "3")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "109")
-			(name "unconnected-(K9-Pad8)")
+			(code "96")
+			(name "unconnected-(K9-Pad4)")
 			(class "Default")
 			(node
 				(ref "K9")
-				(pin "8")
-				(pintype "passive")
+				(pin "4")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "110")
-			(name "unconnected-(K9-Pad9)")
+			(code "97")
+			(name "unconnected-(K9-Pad5)")
 			(class "Default")
 			(node
 				(ref "K9")
-				(pin "9")
-				(pintype "passive")
+				(pin "5")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "111")
+			(code "98")
 			(name "unconnected-(K9-Pad10)")
 			(class "Default")
 			(node
 				(ref "K9")
 				(pin "10")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "112")
+			(code "99")
 			(name "unconnected-(K10-Pad3)")
 			(class "Default")
 			(node
 				(ref "K10")
 				(pin "3")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "113")
+			(code "100")
 			(name "unconnected-(K10-Pad8)")
 			(class "Default")
 			(node
 				(ref "K10")
 				(pin "8")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "114")
+			(code "101")
 			(name "unconnected-(K10-Pad9)")
 			(class "Default")
 			(node
 				(ref "K10")
 				(pin "9")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "115")
+			(code "102")
 			(name "unconnected-(K10-Pad10)")
 			(class "Default")
 			(node
 				(ref "K10")
 				(pin "10")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "116")
+			(code "103")
 			(name "unconnected-(K11-Pad3)")
 			(class "Default")
 			(node
 				(ref "K11")
 				(pin "3")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "117")
+			(code "104")
 			(name "unconnected-(K11-Pad8)")
 			(class "Default")
 			(node
 				(ref "K11")
 				(pin "8")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "118")
+			(code "105")
 			(name "unconnected-(K11-Pad9)")
 			(class "Default")
 			(node
 				(ref "K11")
 				(pin "9")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "119")
+			(code "106")
 			(name "unconnected-(K11-Pad10)")
 			(class "Default")
 			(node
 				(ref "K11")
 				(pin "10")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "120")
+			(code "107")
 			(name "unconnected-(K12-Pad3)")
 			(class "Default")
 			(node
 				(ref "K12")
 				(pin "3")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "121")
+			(code "108")
 			(name "unconnected-(K12-Pad8)")
 			(class "Default")
 			(node
 				(ref "K12")
 				(pin "8")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "122")
+			(code "109")
 			(name "unconnected-(K12-Pad9)")
 			(class "Default")
 			(node
 				(ref "K12")
 				(pin "9")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "123")
+			(code "110")
 			(name "unconnected-(K12-Pad10)")
 			(class "Default")
 			(node
 				(ref "K12")
 				(pin "10")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "124")
+			(code "111")
 			(name "unconnected-(K13-Pad3)")
 			(class "Default")
 			(node
 				(ref "K13")
 				(pin "3")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "125")
+			(code "112")
 			(name "unconnected-(K13-Pad10)")
 			(class "Default")
 			(node
 				(ref "K13")
 				(pin "10")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "126")
+			(code "113")
 			(name "unconnected-(K14-Pad3)")
 			(class "Default")
 			(node
 				(ref "K14")
 				(pin "3")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "127")
+			(code "114")
 			(name "unconnected-(K14-Pad10)")
 			(class "Default")
 			(node
 				(ref "K14")
 				(pin "10")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "128")
+			(code "115")
 			(name "unconnected-(K15-Pad3)")
 			(class "Default")
 			(node
 				(ref "K15")
 				(pin "3")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "129")
+			(code "116")
 			(name "unconnected-(K15-Pad10)")
 			(class "Default")
 			(node
 				(ref "K15")
 				(pin "10")
-				(pintype "passive")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "130")
+			(code "117")
 			(name "unconnected-(U7-QH'-Pad9)")
 			(class "Default")
 			(node
