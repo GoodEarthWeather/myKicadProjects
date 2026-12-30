@@ -149,7 +149,7 @@
         "max_error": 0.005,
         "min_clearance": 0.15,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.0,
+        "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.2,
         "min_hole_to_hole": 0.25,
@@ -549,35 +549,44 @@
       {
         "name": "+5VA",
         "pcb_color": "rgb(255, 97, 27)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.5,
+        "name": "RF",
+        "pcb_color": "rgb(173, 255, 155)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.35,
         "tuning_profile": ""
       },
       {
         "name": "VBIAS",
         "pcb_color": "rgb(27, 255, 244)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "VDD12",
         "pcb_color": "rgb(88, 255, 44)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "VDD3.3",
         "pcb_color": "rgb(255, 255, 43)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
         "name": "VDD5",
         "pcb_color": "rgb(255, 245, 251)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -607,6 +616,26 @@
       {
         "netclass": "VDD5",
         "pattern": "VDD5"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/LPF/lp*"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/TRSwitch/tr*"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/SWR_PWR/rf*"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/LPF/hp*"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/qsd/rf_in"
       }
     ]
   },

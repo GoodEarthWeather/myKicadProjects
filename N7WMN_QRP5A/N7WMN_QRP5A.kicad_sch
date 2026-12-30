@@ -444,6 +444,205 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Audio:AudioJack3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AudioJack3"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jack*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AudioJack3_0_1"
+				(rectangle
+					(start -5.08 -5.08)
+					(end -6.35 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -2.54) (xy -1.27 -3.175) (xy -0.635 -2.54) (xy -0.635 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0.635 -3.175) (xy 1.27 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.54 3.81)
+					(end -5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy -3.175 -3.175) (xy -3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AudioJack3_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "R"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "T"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Audio:AudioJack3_Switch"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1965,13 +2164,25 @@
 		(uuid "071dabbd-4b9e-414f-a6e9-0c8f4a45ed8d")
 	)
 	(junction
+		(at 145.415 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a3e2cb0-b57a-4842-9fd9-a79f51a33e74")
+	)
+	(junction
+		(at 153.67 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "343982ca-9a97-4ce1-af45-2648549cc374")
+	)
+	(junction
 		(at 204.47 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3db727f5-b4bf-426b-968b-f70ccecb96b8")
 	)
 	(junction
-		(at 158.75 187.96)
+		(at 133.35 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "48e62c49-d16f-405a-aaea-823e3fab7e09")
@@ -1983,10 +2194,22 @@
 		(uuid "4ac56d8b-deea-4240-9e74-b22f88f2720b")
 	)
 	(junction
+		(at 257.81 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cd3674d-a950-451f-8a55-5e94b5d8df99")
+	)
+	(junction
 		(at 179.07 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "617a0621-d921-4e7f-92f3-4c41c2b221d4")
+	)
+	(junction
+		(at 145.415 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61873520-b9dd-47f5-975d-ce6d1446c199")
 	)
 	(junction
 		(at 125.73 116.84)
@@ -2001,10 +2224,22 @@
 		(uuid "6f54d41d-8065-4cc6-bf5e-8a69d52a919e")
 	)
 	(junction
+		(at 145.415 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71d78004-3404-4ee7-9c89-c782d3846222")
+	)
+	(junction
 		(at 116.84 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "864fa1cb-da16-431c-a6a4-69f67526cf39")
+	)
+	(junction
+		(at 251.46 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88a20763-3aa0-4bcb-a217-058f552da788")
 	)
 	(junction
 		(at 116.84 102.87)
@@ -2031,6 +2266,12 @@
 		(uuid "c7e86fb8-7656-46d7-a24b-5de6681ae12e")
 	)
 	(junction
+		(at 133.35 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb0938f6-f314-4ffd-861c-fbb3e2693b9f")
+	)
+	(junction
 		(at 257.81 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2043,6 +2284,12 @@
 		(uuid "dd716598-3bd5-41b8-81fd-f5bb5f5dceb5")
 	)
 	(junction
+		(at 255.27 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea071d0b-ca4f-4dde-9fa6-22329e42100c")
+	)
+	(junction
 		(at 176.53 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2053,11 +2300,11 @@
 		(uuid "0ed32228-b6a1-4641-8824-37c020794ff2")
 	)
 	(no_connect
-		(at 152.4 180.34)
+		(at 127 179.07)
 		(uuid "190dc242-9613-4072-88b9-0b6ce69d6158")
 	)
 	(no_connect
-		(at 152.4 185.42)
+		(at 127 184.15)
 		(uuid "280d3696-5fc7-4887-a683-6efb4d7b77a5")
 	)
 	(no_connect
@@ -2069,19 +2316,19 @@
 		(uuid "7216667b-235f-47ff-b6d4-3e73a034599b")
 	)
 	(no_connect
-		(at 154.305 163.83)
+		(at 128.905 162.56)
 		(uuid "9c43804a-86e8-48e6-8e99-31830df283ce")
 	)
 	(no_connect
-		(at 154.305 168.91)
+		(at 128.905 167.64)
 		(uuid "c450ddb8-4f15-4340-83b0-e309968d1aca")
 	)
 	(no_connect
-		(at 154.305 173.99)
+		(at 128.905 172.72)
 		(uuid "ee51a69e-25fc-4951-b07a-a2fc1dd337d4")
 	)
 	(bus_entry
-		(at 173.355 180.34)
+		(at 147.955 179.07)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2090,7 +2337,7 @@
 		(uuid "08c5669d-7002-46fd-bf90-a09c3312d297")
 	)
 	(bus_entry
-		(at 173.355 163.83)
+		(at 147.955 162.56)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2099,7 +2346,7 @@
 		(uuid "353f35f4-5247-4ec2-af4e-d6261ec84764")
 	)
 	(bus_entry
-		(at 173.355 168.91)
+		(at 147.955 167.64)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2136,7 +2383,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 34.29) (xy 252.73 48.26)
+			(xy 251.46 34.29) (xy 251.46 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2166,7 +2413,7 @@
 	)
 	(bus
 		(pts
-			(xy 176.53 154.305) (xy 173.355 157.48)
+			(xy 151.13 154.305) (xy 147.955 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2216,7 +2463,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 161.29) (xy 158.75 187.96)
+			(xy 133.35 160.02) (xy 133.35 186.69)
 		)
 		(stroke
 			(width 0)
@@ -2353,6 +2600,16 @@
 			(type default)
 		)
 		(uuid "1a8049ab-9ae9-4be9-b6f4-5ab94b3c3448")
+	)
+	(wire
+		(pts
+			(xy 133.35 160.02) (xy 157.48 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b3721d9-feff-4570-9c85-e3ae0efda1b5")
 	)
 	(wire
 		(pts
@@ -2506,6 +2763,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 165.1) (xy 157.48 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2be21c2a-ce1e-4653-8fc5-2f2f60f0a22c")
+	)
+	(wire
+		(pts
 			(xy 115.57 109.22) (xy 115.57 100.33)
 		)
 		(stroke
@@ -2566,6 +2833,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 39.37) (xy 261.62 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30bb098d-5d9b-4e4a-84e2-8717ae4169ef")
+	)
+	(wire
+		(pts
 			(xy 27.94 76.2) (xy 16.51 76.2)
 		)
 		(stroke
@@ -2623,6 +2900,16 @@
 			(type default)
 		)
 		(uuid "39081810-de7d-447b-9bd0-5fbf80441e51")
+	)
+	(wire
+		(pts
+			(xy 261.62 58.42) (xy 257.81 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "397e1b2d-2ca1-42cf-b7d5-da9b5a97f9d9")
 	)
 	(wire
 		(pts
@@ -2736,7 +3023,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 44.45) (xy 261.62 44.45)
+			(xy 243.84 44.45) (xy 255.27 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3046,6 +3333,26 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 55.88) (xy 261.62 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eef349f-8991-41a0-b556-3cd820df34ca")
+	)
+	(wire
+		(pts
+			(xy 145.415 170.18) (xy 157.48 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f6ab3cd-5854-4852-aaed-b5dd34b3c0fc")
+	)
+	(wire
+		(pts
 			(xy 212.09 137.16) (xy 261.62 137.16)
 		)
 		(stroke
@@ -3063,6 +3370,16 @@
 			(type default)
 		)
 		(uuid "61f9adee-cee7-4617-a693-c92d67a46b46")
+	)
+	(wire
+		(pts
+			(xy 255.27 60.96) (xy 255.27 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62043a81-c1a9-45f9-8cf0-a6880ba70943")
 	)
 	(wire
 		(pts
@@ -3126,6 +3443,16 @@
 	)
 	(wire
 		(pts
+			(xy 145.415 181.61) (xy 157.48 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69834beb-c262-4aef-a0f8-148b51a9f520")
+	)
+	(wire
+		(pts
 			(xy 58.42 135.89) (xy 58.42 66.04)
 		)
 		(stroke
@@ -3156,7 +3483,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.305 171.45) (xy 170.815 171.45)
+			(xy 128.905 170.18) (xy 145.415 170.18)
 		)
 		(stroke
 			(width 0)
@@ -3183,6 +3510,26 @@
 			(type default)
 		)
 		(uuid "71855ed7-7451-4077-9595-5b5773b56049")
+	)
+	(wire
+		(pts
+			(xy 133.35 186.69) (xy 153.67 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73092193-babb-4e9e-a829-2ec971f5f3d7")
+	)
+	(wire
+		(pts
+			(xy 152.4 162.56) (xy 152.4 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73ec27c6-48a7-430d-ad68-bbf18eb67119")
 	)
 	(wire
 		(pts
@@ -3236,7 +3583,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 182.88) (xy 170.815 182.88)
+			(xy 127 181.61) (xy 145.415 181.61)
 		)
 		(stroke
 			(width 0)
@@ -3266,7 +3613,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 39.37) (xy 261.62 39.37)
+			(xy 246.38 39.37) (xy 257.81 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3436,7 +3783,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.305 166.37) (xy 170.815 166.37)
+			(xy 128.905 165.1) (xy 145.415 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3476,7 +3823,7 @@
 	)
 	(bus
 		(pts
-			(xy 173.355 168.91) (xy 173.355 180.34)
+			(xy 147.955 167.64) (xy 147.955 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3646,7 +3993,7 @@
 	)
 	(bus
 		(pts
-			(xy 173.355 157.48) (xy 173.355 163.83)
+			(xy 147.955 156.21) (xy 147.955 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3706,6 +4053,16 @@
 	)
 	(wire
 		(pts
+			(xy 145.415 165.1) (xy 152.4 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6914acb-25de-46d5-89a0-a5f1e6d1e3f9")
+	)
+	(wire
+		(pts
 			(xy 16.51 88.9) (xy 30.48 88.9)
 		)
 		(stroke
@@ -3736,7 +4093,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 187.96) (xy 158.75 187.96)
+			(xy 127 186.69) (xy 133.35 186.69)
 		)
 		(stroke
 			(width 0)
@@ -3766,13 +4123,43 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 187.96) (xy 158.75 190.5)
+			(xy 153.67 176.53) (xy 157.48 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bca95b5e-acae-4ae2-9d72-51f7f8daf81f")
+	)
+	(wire
+		(pts
+			(xy 153.67 186.69) (xy 153.67 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd0071de-eab3-4c6d-aafa-d8b7299921b4")
+	)
+	(wire
+		(pts
+			(xy 133.35 186.69) (xy 133.35 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bd2c0f49-619e-4088-be77-0e9f802ebbfe")
+	)
+	(wire
+		(pts
+			(xy 153.67 179.07) (xy 153.67 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd859b02-50c8-472c-903c-64fae42abdec")
 	)
 	(wire
 		(pts
@@ -3783,6 +4170,16 @@
 			(type default)
 		)
 		(uuid "beba5b69-ce6f-4eb9-9245-efafa87cdc8b")
+	)
+	(wire
+		(pts
+			(xy 153.67 179.07) (xy 157.48 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c012dfde-e4df-4963-a880-29e509325d2b")
 	)
 	(wire
 		(pts
@@ -3806,6 +4203,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 60.96) (xy 255.27 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c246ff3f-8b6a-46bd-a625-8ab57755bccc")
+	)
+	(wire
+		(pts
 			(xy 125.73 77.47) (xy 125.73 116.84)
 		)
 		(stroke
@@ -3816,7 +4223,7 @@
 	)
 	(bus
 		(pts
-			(xy 224.79 154.305) (xy 176.53 154.305)
+			(xy 224.79 154.305) (xy 151.13 154.305)
 		)
 		(stroke
 			(width 0)
@@ -3844,9 +4251,19 @@
 		)
 		(uuid "c49e9cc1-63f6-4691-9b6e-3a03f0eb933c")
 	)
+	(wire
+		(pts
+			(xy 257.81 58.42) (xy 257.81 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c569da4b-c6e9-40a2-92ca-39f8ae045c6a")
+	)
 	(bus
 		(pts
-			(xy 173.355 163.83) (xy 173.355 168.91)
+			(xy 147.955 162.56) (xy 147.955 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4036,6 +4453,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 44.45) (xy 261.62 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2e9afa8-384e-467b-bc49-49a77d8e24d7")
+	)
+	(wire
+		(pts
 			(xy 270.51 105.41) (xy 270.51 90.17)
 		)
 		(stroke
@@ -4043,6 +4470,16 @@
 			(type default)
 		)
 		(uuid "e3bbc8ef-05e0-414a-bd33-f3709f2ae461")
+	)
+	(wire
+		(pts
+			(xy 251.46 55.88) (xy 251.46 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4ccb079-1195-45d8-a72e-66ba02c4332c")
 	)
 	(wire
 		(pts
@@ -4073,6 +4510,16 @@
 			(type default)
 		)
 		(uuid "e59a241f-e862-4553-9a07-adf58ae3de50")
+	)
+	(wire
+		(pts
+			(xy 157.48 162.56) (xy 152.4 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e1951c-0ca8-4804-805a-ddcd17ba663f")
 	)
 	(wire
 		(pts
@@ -4126,7 +4573,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 34.29) (xy 252.73 34.29)
+			(xy 261.62 34.29) (xy 251.46 34.29)
 		)
 		(stroke
 			(width 0)
@@ -4216,7 +4663,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.305 161.29) (xy 158.75 161.29)
+			(xy 128.905 160.02) (xy 133.35 160.02)
 		)
 		(stroke
 			(width 0)
@@ -4275,7 +4722,7 @@
 		(uuid "fea94d01-136d-44e8-9d0d-462f8475ec6d")
 	)
 	(label "STRAIGHT_KEY"
-		(at 159.385 182.88 0)
+		(at 133.985 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4535,7 +4982,7 @@
 		(uuid "c7c94cc2-1a5d-4a01-9d4c-1508151e6e84")
 	)
 	(label "PADDLE_RIGHT"
-		(at 160.655 166.37 0)
+		(at 135.255 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4615,7 +5062,7 @@
 		(uuid "e69583c9-9f7a-40ef-a2f7-a80402adc713")
 	)
 	(label "PADDLE_LEFT"
-		(at 160.02 171.45 0)
+		(at 134.62 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4837,7 +5284,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:AudioJack3_Switch")
-		(at 149.225 166.37 0)
+		(at 123.825 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4848,7 +5295,7 @@
 		(fields_autoplaced yes)
 		(uuid "1eccbd05-9f7a-41f0-b5f6-12a55ebc6c2b")
 		(property "Reference" "J6"
-			(at 147.32 154.94 0)
+			(at 121.92 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4858,7 +5305,7 @@
 			)
 		)
 		(property "Value" "AudioJack3_Switch"
-			(at 147.32 157.48 0)
+			(at 121.92 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4868,7 +5315,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
-			(at 149.225 166.37 0)
+			(at 123.825 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4879,7 +5326,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.225 166.37 0)
+			(at 123.825 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4890,7 +5337,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.225 166.37 0)
+			(at 123.825 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4900,7 +5347,7 @@
 			)
 		)
 		(property "Mouser Part Number" "550-20301"
-			(at 149.225 166.37 0)
+			(at 123.825 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5009,6 +5456,102 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack3")
+		(at 266.7 58.42 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56c80568-561d-445e-a155-47a488a72060")
+		(property "Reference" "J1"
+			(at 267.716 51.562 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AudioJack3"
+			(at 265.43 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3513N_Horizontal"
+			(at 266.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+			(at 266.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "490-SJ1-3513N "
+			(at 266.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "S"
+			(uuid "5681d49d-c99a-43c7-a42b-4563a75bec5d")
+		)
+		(pin "R"
+			(uuid "573b6221-3013-458e-9313-51ade58d265b")
+		)
+		(pin "T"
+			(uuid "5b21e6d4-69f4-42f4-83a1-aa1fc86fcf41")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -5448,7 +5991,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:AudioJack2_Switch")
-		(at 147.32 182.88 0)
+		(at 121.92 181.61 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5459,7 +6002,7 @@
 		(dnp no)
 		(uuid "6e8f8b6b-ed88-427f-874b-b6c7298fe8f3")
 		(property "Reference" "J5"
-			(at 147.32 177.165 0)
+			(at 121.92 175.895 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5469,7 +6012,7 @@
 			)
 		)
 		(property "Value" "AudioJack2_Switch"
-			(at 146.685 191.135 0)
+			(at 121.285 189.865 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5479,7 +6022,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ4HFD3_Horizontal"
-			(at 147.32 187.96 0)
+			(at 121.92 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5490,7 +6033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 187.96 0)
+			(at 121.92 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5501,7 +6044,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 182.88 0)
+			(at 121.92 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5511,7 +6054,7 @@
 			)
 		)
 		(property "Mouser Part Number" "568-NMJ4HFD3"
-			(at 147.32 182.88 0)
+			(at 121.92 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5789,7 +6332,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 252.73 48.26 0)
+		(at 251.46 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5800,7 +6343,7 @@
 		(fields_autoplaced yes)
 		(uuid "98cf2791-a910-4146-b0cd-8c3179825225")
 		(property "Reference" "#PWR07"
-			(at 252.73 54.61 0)
+			(at 251.46 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5811,7 +6354,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 252.73 52.705 0)
+			(at 251.46 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5821,7 +6364,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 48.26 0)
+			(at 251.46 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5832,7 +6375,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 48.26 0)
+			(at 251.46 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5843,7 +6386,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 252.73 48.26 0)
+			(at 251.46 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5859,6 +6402,198 @@
 			(project "N7WMN_QRP5A"
 				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack3")
+		(at 162.56 179.07 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8d49166-5a6f-4afb-a9ad-d2a4eaa0f04f")
+		(property "Reference" "J23"
+			(at 163.576 172.212 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AudioJack3"
+			(at 161.29 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3513N_Horizontal"
+			(at 162.56 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+			(at 162.56 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "490-SJ1-3513N "
+			(at 162.56 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "S"
+			(uuid "ec24c8f5-976a-4119-8e71-252e3bb0c908")
+		)
+		(pin "R"
+			(uuid "04c9c34d-6852-4fb5-aeea-9018e55f3294")
+		)
+		(pin "T"
+			(uuid "4aa90bf8-6781-4e80-be21-b05ab622146a")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
+					(reference "J23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack3")
+		(at 162.56 162.56 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bee173fd-cb34-435d-b5af-18738354fa02")
+		(property "Reference" "J22"
+			(at 163.576 155.702 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AudioJack3"
+			(at 161.29 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3513N_Horizontal"
+			(at 162.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+			(at 162.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "490-SJ1-3513N "
+			(at 162.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "S"
+			(uuid "37a0592b-c836-4a94-9e3f-5fd6581a2cf0")
+		)
+		(pin "R"
+			(uuid "cb7204f9-28cc-4a86-a54f-555069b6a15e")
+		)
+		(pin "T"
+			(uuid "5e023dcd-16c8-499e-8bee-55794fb3ec62")
+		)
+		(instances
+			(project "N7WMN_QRP5A"
+				(path "/a1d1b2b0-2f27-4dc0-94ba-bb0e02933617"
+					(reference "J22")
 					(unit 1)
 				)
 			)
@@ -6156,7 +6891,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 158.75 190.5 0)
+		(at 133.35 189.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6167,7 +6902,7 @@
 		(fields_autoplaced yes)
 		(uuid "f96fa605-a49d-406e-9073-9de5db533475")
 		(property "Reference" "#PWR04"
-			(at 158.75 196.85 0)
+			(at 133.35 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6178,7 +6913,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.75 194.945 0)
+			(at 133.35 193.675 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6188,7 +6923,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 190.5 0)
+			(at 133.35 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,7 +6934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 190.5 0)
+			(at 133.35 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6210,7 +6945,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 190.5 0)
+			(at 133.35 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

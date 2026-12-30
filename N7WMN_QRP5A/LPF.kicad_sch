@@ -4875,7 +4875,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 148.59) (xy 288.29 148.59)
+			(xy 270.51 148.59) (xy 280.67 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5445,7 +5445,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 161.29) (xy 288.29 161.29)
+			(xy 237.49 161.29) (xy 280.67 161.29)
 		)
 		(stroke
 			(width 0)
@@ -7035,7 +7035,7 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 161.29) (xy 288.29 148.59)
+			(xy 280.67 161.29) (xy 280.67 148.59)
 		)
 		(stroke
 			(width 0)
@@ -7843,6 +7843,26 @@
 		)
 		(uuid "14bac91c-c801-4269-bed5-d143c9230957")
 	)
+	(label "lp3"
+		(at 274.32 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "198d5aca-ec6f-4013-b999-189e7301743d")
+	)
+	(label "hp9"
+		(at 323.85 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "201730fd-9e8b-4b32-9500-42300295a1c6")
+	)
 	(label "LP40M-"
 		(at 241.3 52.07 0)
 		(effects
@@ -7852,6 +7872,26 @@
 			(justify left bottom)
 		)
 		(uuid "293c0d62-ad1e-4e4c-98cd-d05c98873c1c")
+	)
+	(label "hp8"
+		(at 361.95 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c6db15c-cb7c-4927-8823-238c7b054414")
+	)
+	(label "lp2"
+		(at 255.27 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2fa5b973-527b-4dc9-a2ae-569274c37550")
 	)
 	(label "QA"
 		(at 146.05 76.2 0)
@@ -7873,6 +7913,16 @@
 		)
 		(uuid "35172726-8d3c-431a-a06d-6c1ffad51b12")
 	)
+	(label "hp11"
+		(at 350.52 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "367b96fb-7e19-42d6-95de-331bd3bc2a45")
+	)
 	(label "LP40M-"
 		(at 128.27 161.29 0)
 		(effects
@@ -7892,6 +7942,16 @@
 			(justify left bottom)
 		)
 		(uuid "3f5e6c25-e54c-4826-896c-090f785101a7")
+	)
+	(label "lp9"
+		(at 274.32 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "403423c7-9e67-4ac7-b51f-326511a7b0be")
 	)
 	(label "HP2030M+"
 		(at 179.07 49.53 0)
@@ -7933,6 +7993,26 @@
 		)
 		(uuid "481835fd-f8d9-47eb-9a19-73518628688a")
 	)
+	(label "lp5"
+		(at 255.27 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "494e7d2e-e000-4674-9df4-cbd546bee600")
+	)
+	(label "hp7"
+		(at 349.25 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "502f41ac-d076-48b6-ab5b-c02f347d89fe")
+	)
 	(label "HP40M+"
 		(at 186.69 91.44 0)
 		(effects
@@ -7953,6 +8033,36 @@
 		)
 		(uuid "607247da-2971-46e0-b32b-422784b06706")
 	)
+	(label "hp4"
+		(at 363.22 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62b29084-a192-4e10-96e2-a5c6abef8e3c")
+	)
+	(label "lp4"
+		(at 240.03 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69c36a3a-d3db-41e4-afaa-91ba6e275a41")
+	)
+	(label "hp1"
+		(at 323.85 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e488201-d7c5-440a-b584-468d94cae6d3")
+	)
 	(label "HP2030M-"
 		(at 170.18 189.23 0)
 		(effects
@@ -7962,6 +8072,16 @@
 			(justify left bottom)
 		)
 		(uuid "75099e24-8c45-4c65-84e7-6901d757fe78")
+	)
+	(label "hp2"
+		(at 340.36 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7abe7c6c-dc95-4847-b4c5-9a73698bcbed")
 	)
 	(label "LP40M+"
 		(at 128.27 147.32 0)
@@ -8013,6 +8133,16 @@
 		)
 		(uuid "9304da10-14fc-4708-b93c-1c1cf4966007")
 	)
+	(label "lp8"
+		(at 256.54 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93e4bc78-8248-4138-a8ba-4d63a3f30d96")
+	)
 	(label "LP1517M+"
 		(at 218.44 140.97 180)
 		(effects
@@ -8022,6 +8152,26 @@
 			(justify right bottom)
 		)
 		(uuid "9c01f3ec-83c0-45a9-b02f-d4cc1c45dea6")
+	)
+	(label "lp7"
+		(at 241.3 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f4593e7-e144-4db3-bfc3-570de1c57ea7")
+	)
+	(label "hp3"
+		(at 347.98 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a66b521e-fbc0-4552-99e3-711ec4a5128a")
 	)
 	(label "HP1517M-"
 		(at 180.34 123.19 0)
@@ -8033,6 +8183,16 @@
 		)
 		(uuid "a6b35ad9-b3d7-4728-9961-1b4f877fbf29")
 	)
+	(label "lp6"
+		(at 273.05 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "afc2f82c-087f-4888-a4bb-98bbfdcaa81c")
+	)
 	(label "HP1517M+"
 		(at 189.23 113.03 0)
 		(effects
@@ -8042,6 +8202,16 @@
 			(justify left bottom)
 		)
 		(uuid "afd839d6-2d1f-4a02-902b-02b649b29e19")
+	)
+	(label "hp6"
+		(at 335.28 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3435c5c-4596-4ab3-b8ae-5d80cec6b8f1")
 	)
 	(label "LP2030M-"
 		(at 241.3 97.79 0)
@@ -8083,6 +8253,16 @@
 		)
 		(uuid "bd67ff61-89cf-47b2-ac30-35137372ca21")
 	)
+	(label "hp12"
+		(at 360.68 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be6880f4-f009-4d77-8b84-44045b0f486e")
+	)
 	(label "HP2030M+"
 		(at 170.18 175.26 0)
 		(effects
@@ -8092,6 +8272,36 @@
 			(justify left bottom)
 		)
 		(uuid "bf68d882-3320-4463-8fc1-8cc82b19c639")
+	)
+	(label "hp10"
+		(at 334.01 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c020ab57-e6a1-4fe0-b4e3-c886ec92bd44")
+	)
+	(label "hp5"
+		(at 325.12 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6a58033-80f2-469b-90e9-0f27ebe2591d")
+	)
+	(label "lp1"
+		(at 238.76 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c76a0dca-28d2-4898-8f6a-97ff44c41db6")
 	)
 	(label "QF"
 		(at 146.05 88.9 0)
@@ -15964,7 +16174,7 @@
 		(dnp no)
 		(uuid "9c0f4e30-119d-4523-bfd0-871302c54955")
 		(property "Reference" "C43"
-			(at 328.676 59.944 90)
+			(at 331.978 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19688,7 +19898,7 @@
 		(dnp no)
 		(uuid "f551b070-ea77-40f9-8c22-bdef4b4ee797")
 		(property "Reference" "C49"
-			(at 355.346 59.944 90)
+			(at 358.14 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

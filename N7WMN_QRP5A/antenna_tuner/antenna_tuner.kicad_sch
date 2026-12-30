@@ -1539,6 +1539,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_JLCPCB-Capacitors:0603,100nF"
 			(pin_numbers
 				(hide yes)
@@ -3587,6 +3710,12 @@
 		(uuid "58aa5e87-d629-47b4-b7a1-8596307ae578")
 	)
 	(junction
+		(at 25.4 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "598ebfb6-2237-401c-abbf-3db71ea17dd4")
+	)
+	(junction
 		(at 60.96 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3689,6 +3818,12 @@
 		(uuid "6abb33d1-03a4-4321-aec4-04d53f51a52d")
 	)
 	(junction
+		(at 25.4 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b7dd5f1-9d5f-4661-8503-1c7049c680aa")
+	)
+	(junction
 		(at 110.49 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3723,6 +3858,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7363dc7e-f0ad-483c-98b1-1b2a227777dc")
+	)
+	(junction
+		(at 44.45 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75a1ba24-67b3-47cc-a874-81f84a716bae")
 	)
 	(junction
 		(at 160.02 40.64)
@@ -4203,6 +4344,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eeb643e4-475d-4fea-b008-e13177986d7f")
+	)
+	(junction
+		(at 25.4 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eed85652-9690-4b00-b5c8-ce5e79afc833")
 	)
 	(junction
 		(at 46.99 167.64)
@@ -4845,6 +4992,16 @@
 			(type default)
 		)
 		(uuid "1b4431bb-73b7-4779-be64-e6dc0972ce12")
+	)
+	(wire
+		(pts
+			(xy 17.78 119.38) (xy 25.4 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c5a23be-d8ab-4fb2-bd65-741e18df19db")
 	)
 	(wire
 		(pts
@@ -5598,6 +5755,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 119.38) (xy 25.4 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4775ac07-0109-4207-b274-2843ffa69a49")
+	)
+	(wire
+		(pts
 			(xy 207.01 167.64) (xy 207.01 170.18)
 		)
 		(stroke
@@ -5685,6 +5852,16 @@
 			(type default)
 		)
 		(uuid "4ba8ca19-775d-4848-8cca-c8e5d5c2214b")
+	)
+	(wire
+		(pts
+			(xy 25.4 134.62) (xy 25.4 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bc89798-65ea-43c2-94f0-c033b64fd2b5")
 	)
 	(wire
 		(pts
@@ -6475,6 +6652,16 @@
 			(type default)
 		)
 		(uuid "73ab9599-a802-40a3-a6a8-a0c0dfb666d9")
+	)
+	(wire
+		(pts
+			(xy 17.78 142.24) (xy 25.4 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74abc00f-b36d-4c12-9817-5fdd7e29180b")
 	)
 	(wire
 		(pts
@@ -8758,6 +8945,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 156.21) (xy 44.45 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5b80ab1-90c4-4a70-b4e7-b5ddc0320f4c")
+	)
+	(wire
+		(pts
 			(xy 241.3 163.83) (xy 251.46 163.83)
 		)
 		(stroke
@@ -8835,6 +9032,26 @@
 			(type default)
 		)
 		(uuid "e9e266a2-4194-40ea-90ef-3a6bb2ef76bd")
+	)
+	(wire
+		(pts
+			(xy 17.78 134.62) (xy 25.4 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea394bdf-a79c-4fbd-b809-ec114f7598a2")
+	)
+	(wire
+		(pts
+			(xy 17.78 127) (xy 25.4 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eab1aa48-5b46-4081-ad5c-24cc75da0ccf")
 	)
 	(wire
 		(pts
@@ -8965,6 +9182,16 @@
 			(type default)
 		)
 		(uuid "f2fce02e-2f97-4896-8f44-93fe9c43c966")
+	)
+	(wire
+		(pts
+			(xy 25.4 142.24) (xy 25.4 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f39c8fd0-5be2-4fc7-a7b2-7f2689418644")
 	)
 	(wire
 		(pts
@@ -9145,6 +9372,16 @@
 			(type default)
 		)
 		(uuid "fae99429-5f2f-4073-b888-44a17fecd066")
+	)
+	(wire
+		(pts
+			(xy 25.4 127) (xy 25.4 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faf5b959-5146-46d6-b064-fe5fdb93ff74")
 	)
 	(wire
 		(pts
@@ -9557,6 +9794,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f0541fed-f5e4-488c-b4b1-de7940264df4")
 		)
@@ -9823,6 +10071,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1ea8ea15-16db-4cc3-83c6-1c8548e41363")
 		)
@@ -10048,6 +10307,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 74.93 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
 			(at 74.93 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10293,6 +10563,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C14663"
+			(at 33.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e187556f-5a1e-4016-8648-8646f7b5220c")
 		)
@@ -10518,6 +10799,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 102.87 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 102.87 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10785,6 +11077,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 215.9 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11137,6 +11440,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25810"
+			(at 55.88 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c3928ecf-7c51-4268-9d70-564854fa6a32")
 		)
@@ -11394,6 +11708,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 224.79 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C17900"
+			(at 224.79 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11669,6 +11994,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9c3643a0-72f2-4a2f-b4a6-37082fc15563")
 		)
@@ -11935,6 +12271,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9368bf5f-fa0f-4a7d-89f3-3b57252bca89")
 		)
@@ -11956,10 +12303,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "18961859-e508-4c30-82f9-0a63770eebf5")
 		(property "Reference" "J5"
 			(at 260.0326 142.24 0)
@@ -12280,6 +12627,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a73ef627-48af-4439-8e81-ff615de751d8")
 		)
@@ -12537,6 +12895,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 147.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 147.32 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12812,6 +13181,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c8f9979a-0965-43ac-ac3b-82912f8a3cf9")
 		)
@@ -13037,6 +13417,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 25.4 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 25.4 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -13313,6 +13704,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "522072d5-9cac-4523-9118-d5385b41b0d4")
 		)
@@ -13538,6 +13940,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 48.26 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 48.26 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -13783,6 +14196,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 139.7 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "95988029-cf94-4a19-8272-2f8b1afd8d63")
 		)
@@ -13793,6 +14217,85 @@
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
 					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "2c0cc713-563f-4f49-806c-9732729daaae")
+		(property "Reference" "H2"
+			(at 20.32 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 17.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9df417ab-75cf-4f07-955b-179d087d7b7b")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -14008,6 +14511,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 54.61 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 54.61 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14243,6 +14757,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 100.33 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 100.33 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14519,6 +15044,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C17900"
+			(at 237.49 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d0705108-976a-4818-9187-e3b29b249396")
 		)
@@ -14785,6 +15321,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dfa3c983-6277-4407-b874-88fd1895e772")
 		)
@@ -14795,6 +15342,85 @@
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
 					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "38bc298e-9f48-47e4-97cf-6be41f708887")
+		(property "Reference" "H1"
+			(at 20.32 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 17.78 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a000abc-c6a7-41ea-8af7-4361d4840828")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -15051,6 +15677,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0065209b-77cd-4b39-8c8d-b497355ba856")
 		)
@@ -15286,6 +15923,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f7883c4e-aaeb-4b3a-ae74-79dda21943f9")
 		)
@@ -15511,6 +16159,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 69.85 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 69.85 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -15787,6 +16446,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 196.85 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "185f98a5-d0f1-4816-9437-fb17538fe068")
 		)
@@ -15872,6 +16542,17 @@
 		)
 		(property "JLCPCB" "C163229"
 			(at 184.15 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163229"
+			(at 184.15 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16091,6 +16772,17 @@
 		)
 		(property "JLCPCB" "C163229"
 			(at 233.68 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163229"
+			(at 233.68 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16414,6 +17106,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0fe469e9-6591-41ae-8d86-9aecb159fc3a")
 		)
@@ -16639,6 +17342,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 60.96 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
 			(at 60.96 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -16884,6 +17598,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 110.49 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf384aa6-6630-4d0a-a077-a23cd0ce3538")
 		)
@@ -17119,6 +17844,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C14663"
+			(at 39.37 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3feba24a-da59-4bb1-a40d-433b258e32ad")
 		)
@@ -17344,6 +18080,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 67.31 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
 			(at 67.31 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -17666,6 +18413,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 107.95 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ad5e09db-41cb-4648-9889-f108655e49ba")
 		)
@@ -17891,6 +18649,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 147.32 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 147.32 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -18167,6 +18936,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62bca7af-5b11-4028-88be-47fd2b917393")
 		)
@@ -18392,6 +19172,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 162.56 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 162.56 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -18637,6 +19428,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 199.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d5f70d1-24a5-4f4b-b76e-c78e4640c73e")
 		)
@@ -18862,6 +19664,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 40.64 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 40.64 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -19138,6 +19951,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f21c43b6-f848-412d-805a-fe31e821d791")
 		)
@@ -19395,6 +20219,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 67.31 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19670,6 +20505,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 45.72 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d7bf4331-515b-479e-b7e0-d60aeda88f37")
 		)
@@ -19905,6 +20751,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 132.08 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c9556076-8a3f-4758-8603-0648bf896345")
 		)
@@ -20130,6 +20987,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 129.54 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 129.54 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -20406,6 +21274,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "238d301b-a339-4140-939d-cb60da4a968b")
 		)
@@ -20641,6 +21520,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C14663"
+			(at 25.4 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7783c780-292e-426c-93b2-2d6ec5abc10d")
 		)
@@ -20726,6 +21616,17 @@
 		)
 		(property "JLCPCB" "C163229"
 			(at 134.62 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163229"
+			(at 134.62 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21049,6 +21950,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b524684-e9ac-4368-9116-3321d7a4b132")
 		)
@@ -21059,6 +21971,85 @@
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "81e76877-0051-47d8-bf87-140441b1c19e")
+		(property "Reference" "H3"
+			(at 20.32 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 17.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e27737d8-d426-45e6-987a-160d13d6dd56")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -21441,6 +22432,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "24ebd598-5a01-496f-8810-acdc55c653ee")
 		)
@@ -21753,6 +22755,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 77.47 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc0e5ddb-3f51-44fa-a84e-7c205139e8fb")
 		)
@@ -21978,6 +22991,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 33.02 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 33.02 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -22223,6 +23247,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 154.94 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73b3d0dc-cf18-4531-8a51-f8e19fa70822")
 		)
@@ -22448,6 +23483,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 92.71 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 92.71 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -22724,6 +23770,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "35c79c99-9097-485d-bae5-3b7ef77ed28e")
 		)
@@ -22828,7 +23885,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C7469933"
 			(at 87.63 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -22882,6 +23939,85 @@
 			(project "antenna_tuner"
 				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
 					(reference "C76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "98c7a23d-5e51-48b2-b04f-e1624d0f20e4")
+		(property "Reference" "H4"
+			(at 20.32 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 17.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf3a8ef9-2062-4929-a44b-878d61889773")
+		)
+		(instances
+			(project "antenna_tuner"
+				(path "/8a84fa17-b5df-4536-aa2d-69620c648b7a"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -23129,6 +24265,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 166.37 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23404,6 +24551,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d2fcb4ff-b80a-466d-8027-19c95aa49834")
 		)
@@ -23629,6 +24787,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 214.63 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 214.63 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -23874,6 +25043,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C14663"
+			(at 53.34 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1691d0d3-ef69-4005-93de-f0fe9f8091ae")
 		)
@@ -24109,6 +25289,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 121.92 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd0c851b-3035-4916-963e-49c6b5dee016")
 		)
@@ -24334,6 +25525,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 85.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 85.09 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -24687,6 +25889,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7604801a-358f-4c79-9401-27a92bd9566b")
 		)
@@ -24944,6 +26157,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 116.84 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25219,6 +26443,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 48.26 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "930a199c-e14e-4adc-a3e7-3a77504f6f41")
 		)
@@ -25476,6 +26711,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 166.37 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25908,6 +27154,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0cb56c99-8172-4921-97e1-c345ce106f8e")
 		)
@@ -25930,10 +27187,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ba8b20d3-6d2d-4339-a5f9-441336f2a5dd")
 		(property "Reference" "J4"
@@ -26246,6 +27503,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 97.79 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 97.79 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26678,6 +27946,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 67.31 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db11c0b4-5209-4c75-9c83-adfdc59264aa")
 		)
@@ -26944,6 +28223,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "332e83ea-6e32-4f47-bfe1-6759ea9b83c0")
 		)
@@ -27169,6 +28459,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 177.8 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 177.8 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -27492,6 +28793,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C14663"
+			(at 46.99 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a5625d77-9f3e-4c4e-aa75-ab030f18edf8")
 		)
@@ -27717,6 +29029,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 191.77 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 191.77 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -27984,6 +29307,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 215.9 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28336,6 +29670,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ef59c7ff-40cc-41b6-8c16-24321bc4f201")
 		)
@@ -28679,6 +30024,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0eef56ed-b225-4ec7-9a22-a77a7e9b2f72")
 		)
@@ -28904,6 +30260,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 62.23 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 62.23 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -29180,6 +30547,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5fc8c03f-b545-4177-89a0-f9c7540c18fc")
 		)
@@ -29405,6 +30783,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 114.3 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 114.3 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -29681,6 +31070,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C17900"
+			(at 224.79 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7022b6d7-8d2a-4496-8b78-2330bd8828de")
 		)
@@ -29703,10 +31103,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ebd31013-a2d3-41ba-8738-4486f7178d0c")
 		(property "Reference" "J1"
 			(at 20.32 101.5999 0)
@@ -29997,6 +31397,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 170.18 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 170.18 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -30319,6 +31730,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 125.73 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "526a4958-fe77-4cf4-8650-5d8b64fbbffe")
 		)
@@ -30404,6 +31826,17 @@
 		)
 		(property "JLCPCB" "C163229"
 			(at 85.09 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163229"
+			(at 85.09 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30696,6 +32129,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C57112"
+			(at 118.11 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "71538713-a70f-44dc-98b4-b502ae677a73")
 		)
@@ -30953,6 +32397,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 166.37 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 166.37 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31228,6 +32683,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 215.9 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e4c84c71-2d3f-45ec-8819-8342f7a72485")
 		)
@@ -31494,6 +32960,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C25804"
+			(at 116.84 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "72b2a84a-e4ad-468c-b9fe-5b721b097032")
 		)
@@ -31719,6 +33196,17 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
+			(at 207.01 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C57112"
 			(at 207.01 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -31986,6 +33474,17 @@
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 237.49 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C17900"
+			(at 237.49 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
