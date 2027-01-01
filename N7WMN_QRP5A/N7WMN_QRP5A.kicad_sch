@@ -2553,6 +2553,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 148.59) (xy 64.77 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "184351ba-8c97-42f7-aa99-e47abc26eca3")
+	)
+	(wire
+		(pts
 			(xy 116.84 82.55) (xy 116.84 92.71)
 		)
 		(stroke
@@ -3140,6 +3150,16 @@
 			(type default)
 		)
 		(uuid "4edbd2a7-3dd5-4202-9a12-f017780cd31e")
+	)
+	(wire
+		(pts
+			(xy 64.77 71.12) (xy 67.31 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc7f1c7-2665-4613-b621-fc55afb415fe")
 	)
 	(wire
 		(pts
@@ -3770,6 +3790,16 @@
 			(type default)
 		)
 		(uuid "99954787-81e9-4dc9-9d41-9976b44f7d03")
+	)
+	(wire
+		(pts
+			(xy 64.77 148.59) (xy 64.77 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9aba730d-5a70-487d-9456-4b8ca83e9750")
 	)
 	(wire
 		(pts
@@ -7574,7 +7604,7 @@
 	)
 	(sheet
 		(at 171.45 81.28)
-		(size 40.64 67.31)
+		(size 40.64 68.58)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7600,7 +7630,7 @@
 			)
 		)
 		(property "Sheetfile" "controller.kicad_sch"
-			(at 171.45 149.1746 0)
+			(at 171.45 150.4446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7963,6 +7993,16 @@
 		(pin "vrefLog" input
 			(at 171.45 146.05 180)
 			(uuid "7ef954c3-ab4e-491e-a1c4-c80a76475f21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "amp_temp" input
+			(at 171.45 148.59 180)
+			(uuid "4d4d1f90-e751-47d6-aabe-34ae1633eb8f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8395,6 +8435,16 @@
 		(pin "~{RF_ENABLE}" input
 			(at 67.31 73.66 180)
 			(uuid "169737dc-5d10-49ca-acfb-68d49a5f6978")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "amp_temp" output
+			(at 67.31 71.12 180)
+			(uuid "e88bafa5-07a1-4c36-86b7-a42989d75fee")
 			(effects
 				(font
 					(size 1.27 1.27)
